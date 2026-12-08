@@ -21,7 +21,7 @@ import {
 import Image from 'next/image'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 
 import {
   submitTikTokRiskCheckInquiry,
@@ -50,6 +50,8 @@ type FormState = {
   paymentStatus: string
   shipmentStage: string
   message: string
+  email: string
+  honeypot: string
 }
 
 type ScenarioOption = {
@@ -125,6 +127,8 @@ const initialForm: FormState = {
   paymentStatus: '',
   shipmentStage: '',
   message: '',
+  email: '',
+  honeypot: '',
 }
 
 function getScenario(id: RiskScenario) {
@@ -140,6 +144,7 @@ function FieldError({ message }: { message?: string }) {
 function TikTokRiskCheckLanding() {
   const router = useRouter()
   const formRef = useRef<HTMLElement>(null)
+  const startedAtRef = useRef(0)
   const [riskScenario, setRiskScenario] = useState<RiskScenario>('supplier_before_deposit')
   const [form, setForm] = useState<FormState>(initialForm)
   const [fieldErrors, setFieldErrors] = useState<TikTokRiskCheckFieldErrors>()
@@ -149,6 +154,10 @@ function TikTokRiskCheckLanding() {
     | null
   >(null)
   const [isSubmitting, setIsSubmitting] = useState(false)
+
+  useEffect(() => {
+    startedAtRef.current = Date.now()
+  }, [])
 
   const selectedScenario = getScenario(riskScenario)
   const emailHref = useMemo(() => {
@@ -186,6 +195,7 @@ Situation: ${form.message}
     const input = {
       ...form,
       riskScenario,
+      elapsedMs: Math.max(0, Math.round(Date.now() - startedAtRef.current)),
     }
 
     const clientParsed = tiktokRiskCheckInquirySchema.safeParse(input)
@@ -423,7 +433,7 @@ Situation: ${form.message}
               {[
                 {
                   title: 'Reply by email',
-                  body: 'Use the email button to send the details from your own inbox, so the reply comes straight back to you.',
+                  body: 'Leave your email and Agent Huang replies personally, usually within one business day.',
                   Icon: Mail,
                   className: 'text-emerald-600',
                 },
@@ -592,6 +602,41 @@ Situation: ${form.message}
               <FieldError message={fieldErrors?.message} />
             </div>
 
+            <div className="mt-5">
+              <Label className="text-sm font-extrabold text-slate-950" htmlFor="email">
+                Your email *
+              </Label>
+              <Input
+                aria-describedby="email-help"
+                aria-invalid={Boolean(fieldErrors?.email)}
+                autoComplete="email"
+                className="mt-2 h-12 border-slate-300 text-base focus-visible:ring-red-500 md:h-11 md:text-sm"
+                id="email"
+                inputMode="email"
+                maxLength={254}
+                onChange={(event) => updateField('email', event.target.value)}
+                placeholder="you@company.com"
+                required
+                type="email"
+                value={form.email}
+              />
+              <p className="mt-2 text-xs font-semibold leading-5 text-slate-500" id="email-help">
+                Agent Huang replies to this address, usually within one business day.
+              </p>
+              <FieldError message={fieldErrors?.email} />
+            </div>
+
+            <div aria-hidden className="hidden">
+              <Label htmlFor="fax-number">Fax number</Label>
+              <Input
+                autoComplete="off"
+                id="fax-number"
+                onChange={(event) => updateField('honeypot', event.target.value)}
+                tabIndex={-1}
+                value={form.honeypot}
+              />
+            </div>
+
             {status ? (
               <div
                 aria-live="polite"
@@ -637,7 +682,7 @@ Situation: ${form.message}
 
             <p className="mt-4 flex items-center justify-center gap-2 text-center text-xs font-semibold leading-5 text-slate-500">
               <LockKeyhole className="size-3.5 shrink-0" aria-hidden />
-              Your information is used only to review your risk-check request.
+              Your details are used only to review and reply to your request.
             </p>
           </form>
         </div>
