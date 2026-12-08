@@ -18,7 +18,6 @@ import {
   sampleReportPageHref,
   scopeLimitationsHref,
   termsBookingPolicyHref,
-  whatsappPhoneDisplay,
 } from '@/lib/site-links'
 
 type FooterLink = {
@@ -135,7 +134,6 @@ function SiteFooter() {
               />
               <div className="mt-1.5 grid gap-1.5 text-xs font-medium leading-5 text-[#7A818C]">
                 <FooterContactDetail label="Email" value={businessEmail} />
-                <FooterContactDetail label="WhatsApp" value={whatsappPhoneDisplay} />
                 <FooterContactDetail label="LinkedIn" value={linkedInProfileDisplay} />
               </div>
             </div>

@@ -99,7 +99,7 @@ export const uflpaChinaSupplierCheckArticle = {
     href: '#uflpa-checklist',
     label: 'See UFLPA Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side UFLPA supplier chain evidence check before shipment.
 

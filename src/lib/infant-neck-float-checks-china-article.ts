@@ -92,7 +92,7 @@ export const infantNeckFloatChecksChinaArticle = {
     href: '#release-checklist',
     label: 'See Release Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side infant neck float evidence check before shipment.
 

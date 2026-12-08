@@ -66,7 +66,7 @@ export const preShipmentBeforePickupArticle = {
     href: '#what-to-confirm',
     label: 'See what to confirm',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I want to book pre-shipment inspection before pickup.
 

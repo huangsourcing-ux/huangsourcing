@@ -64,7 +64,7 @@ export const productionVsPreShipmentInspectionArticle = {
     href: '#decision-table',
     label: 'Compare inspection timing',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need help deciding whether to inspect during production, before shipment, or both.
 

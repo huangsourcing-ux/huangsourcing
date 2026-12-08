@@ -79,7 +79,7 @@ export const supplierVerificationVsFactoryAuditArticle = {
     href: '#scope-comparison',
     label: 'Compare the scope',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need help deciding whether supplier verification or a factory audit is the right check.
 

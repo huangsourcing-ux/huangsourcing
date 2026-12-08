@@ -1,9 +1,8 @@
 import { en } from '@/content/en'
 import {
   businessEmail,
+  contactHref,
   publicLinkedInHref,
-  publicWhatsAppHref,
-  whatsappPhoneDisplay,
 } from '@/lib/site-links'
 import { companyDetails } from '@/lib/company-details'
 import { getAbsoluteUrl } from '@/lib/site-url'
@@ -92,9 +91,8 @@ export const organization = {
       '@type': 'ContactPoint',
       contactType: 'customer support',
       email: businessEmail,
-      telephone: whatsappPhoneDisplay,
       availableLanguage: ['English', 'Chinese'],
-      url: publicWhatsAppHref,
+      url: getAbsoluteUrl(contactHref),
     },
   ],
 }

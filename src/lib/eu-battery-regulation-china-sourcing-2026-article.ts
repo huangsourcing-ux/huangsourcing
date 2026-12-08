@@ -95,7 +95,7 @@ export const euBatteryRegulationChinaArticle = {
     href: '#battery-checklist',
     label: 'See Battery Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side EU Battery Regulation evidence check before shipment.
 

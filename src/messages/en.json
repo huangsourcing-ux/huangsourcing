@@ -12,7 +12,7 @@
     "about": "About",
     "resources": "Resources",
     "cta": "Discuss a Partnership",
-    "whatsapp": "WhatsApp Agent Huang",
+    "email": "Email Agent Huang",
     "mobileNote": "Based in Shanghai · Replies within one business day"
   },
   "About": {
@@ -23,7 +23,7 @@
     "badge": "About Huang Sourcing",
     "h1": "A buyer-side supply chain partner in China for studios and brands.",
     "tagline": "Huang Sourcing runs the China side for studios and brands that make products there but have no one on the ground: finding and managing suppliers, following purchase orders, checking quality, tracking stock and getting shipments out the door.",
-    "locationNote": "Based in Shanghai. Working in English and Chinese, in writing and on calls that fit your time zone.",
+    "locationNote": "Based in Shanghai. Working in English and Chinese, in writing by email.",
     "facts": [
       {
         "label": "Based in",
@@ -111,7 +111,7 @@
       "Sometimes the right answer is a quick desk check. Sometimes it is a sample round, a production visit or a pre-shipment inspection. And sometimes the safest advice is to slow down before the next payment."
     ],
     "s6Title": "How a first conversation works",
-    "s6ChecklistTitle": "Useful to share before a first call",
+    "s6ChecklistTitle": "Useful to include in your first email",
     "s6Items": [
       "Your studio or brand, and website",
       "The product: photos, specs or a tech pack",
@@ -120,7 +120,7 @@
       "What you want help with",
       "How you would like to work"
     ],
-    "s6NextStep": "Agent Huang replies with questions or a time for a short call, then suggests a first project with a fixed scope and price.",
+    "s6NextStep": "Agent Huang replies by email with a few questions, then suggests a first project with a fixed scope and price.",
     "s6Turnaround": "Active projects get a written update at least weekly. Standard inspection reports target a 24-hour turnaround after the onsite work is complete.",
     "scopeTitle": "Scope note",
     "scopeBody": [
@@ -138,7 +138,7 @@
     "ctaTitle": "Making something in China? Let’s talk.",
     "cta": "Share your product, suppliers and timeline. Agent Huang will reply within one business day.",
     "ctaPrimary": "Discuss a Partnership",
-    "ctaWhatsapp": "WhatsApp Agent Huang",
+    "ctaEmail": "Email Agent Huang",
     "backHome": "Back to Huang Sourcing",
     "portraitAlt": "Agent Huang, founder of Huang Sourcing, on a warehouse visit in China"
   }

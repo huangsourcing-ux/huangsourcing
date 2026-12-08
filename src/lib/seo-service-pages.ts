@@ -169,7 +169,7 @@ export const seoServicePages: Record<SeoServiceSlug, SeoServicePage> = {
           'It gives a practical buyer-side risk view, not a legal guarantee. The purpose is to make visible supplier risks clear enough for a better payment decision.',
       },
     ],
-    ctaLabel: 'Verify a supplier on WhatsApp',
+    ctaLabel: 'Verify a supplier by email',
     ctaMessage: `Hi Agent Huang,
 
 I need supplier verification in China.
@@ -291,7 +291,7 @@ Main concern:
           'No. You can send the order details, product requirements, factory contact, and inspection priorities remotely. Findings are shared with photo evidence.',
       },
     ],
-    ctaLabel: 'Book QC inspection on WhatsApp',
+    ctaLabel: 'Book a QC inspection by email',
     ctaMessage: `Hi Agent Huang,
 
 I need QC inspection in China.

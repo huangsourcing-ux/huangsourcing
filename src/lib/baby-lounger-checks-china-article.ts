@@ -61,7 +61,7 @@ export const babyLoungerChecksChinaArticle = {
     'Use three separate gates: qualified classification of the product route, qualified testing and certification for the exact model and production scope, and buyer-side inspection of sampled finished goods. A China-side inspection can document construction, dimensions, seams, visible firmness or angle comparisons, labels, packaging, workmanship, and lot mismatches, but it cannot replace prescribed performance testing, issue a Children’s Product Certificate, decide the legal route, or guarantee safety.',
   primaryCta: { label: 'Check Loungers Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side baby lounger evidence and quality check before shipment.
 

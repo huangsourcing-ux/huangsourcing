@@ -280,7 +280,7 @@ export function AboutAgentPage() {
               size="lg"
               variant="outline"
             >
-              {a.ctaWhatsapp}
+              {a.ctaEmail}
             </ContactAgentButton>
           </div>
         </Reveal>

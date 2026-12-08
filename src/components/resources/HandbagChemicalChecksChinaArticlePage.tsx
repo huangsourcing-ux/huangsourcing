@@ -11,7 +11,7 @@ import { SiteFooter } from '@/components/site/SiteFooter'
 import { SiteHeader } from '@/components/site/SiteHeader'
 import { Button } from '@/components/ui/button'
 import { handbagChemicalChecksChinaArticle, makeHandbagChemicalChecksChinaArticleJsonLd } from '@/lib/handbag-chemical-checks-china-article'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 
 function BulletList({ items }: { items: string[] }) {
   return <ul className="mt-4 grid gap-3 text-sm leading-6 text-[var(--hs-muted)]">{items.map((item) => (
@@ -21,7 +21,7 @@ function BulletList({ items }: { items: string[] }) {
 
 export function HandbagChemicalChecksChinaArticlePage() {
   const article = handbagChemicalChecksChinaArticle
-  const whatsappHref = buildWhatsAppHref(article.whatsappMessage)
+  const emailHref = buildEmailHref(article.emailMessage)
   const publicCase = article.publicCase
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
@@ -37,7 +37,7 @@ export function HandbagChemicalChecksChinaArticlePage() {
             <p className="hs-muted mt-4 text-base leading-7">{article.answerSummary}</p>
             <ArticleByline author={article.author} publishedDate={article.publishedDate} />
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <ContactAgentButton analyticsLabel={article.primaryCta.label} analyticsLocation="handbag_chemical_article_hero" className="hs-btn-primary min-h-12 px-6 text-sm" href={whatsappHref} size="lg" variant="default">{article.primaryCta.label}</ContactAgentButton>
+              <ContactAgentButton analyticsLabel={article.primaryCta.label} analyticsLocation="handbag_chemical_article_hero" className="hs-btn-primary min-h-12 px-6 text-sm" href={emailHref} size="lg" variant="default">{article.primaryCta.label}</ContactAgentButton>
               <Button asChild className="hs-btn-secondary min-h-12 px-6 text-sm" size="lg" variant="outline"><a href={article.secondaryCta.href}>{article.secondaryCta.label}</a></Button>
             </div>
           </Reveal>
@@ -87,7 +87,7 @@ export function HandbagChemicalChecksChinaArticlePage() {
       <section className="hs-section-soft scroll-mt-24" id="scope-limits"><div className="hs-container hs-section"><Reveal><h2 className="text-3xl font-extrabold text-[var(--hs-text)]">What this inspection cannot prove</h2><BulletList items={article.scopeLimits} /></Reveal></div></section>
       <section className="hs-section-white"><div className="hs-container hs-section"><Reveal><h2 className="text-3xl font-extrabold text-[var(--hs-text)]">Related buyer decisions</h2><div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">{article.relatedLinks.map((link) => <Link className="rounded-[var(--hs-radius)] border border-[var(--hs-border)] bg-[var(--hs-bg-soft)] p-5 hover:border-[var(--hs-accent)]" href={link.href} key={link.href}><span className="font-extrabold text-[var(--hs-text)]">{link.label}</span><span className="hs-muted mt-2 block text-sm leading-6">{link.note}</span></Link>)}</div></Reveal></div></section>
       <section className="bg-[var(--hs-navy)] text-white"><div className="hs-container hs-section"><Reveal className="grid items-center gap-8 lg:grid-cols-12"><div className="lg:col-span-8"><ShieldCheck aria-hidden className="size-7 text-[var(--hs-accent)]" /><h2 className="mt-4 text-3xl font-extrabold">Make the handbag release scope traceable.</h2><p className="mt-4 max-w-3xl text-base leading-7 text-white/75">Send the component map, approved references, complete evidence, production lots, carton map, and deadline. Huang Sourcing can scope a practical China-side comparison before balance payment or pickup.</p></div><div className="flex flex-col gap-3 lg:col-span-4">
-        <ContactAgentButton analyticsLabel="Check handbags before shipment" analyticsLocation="handbag_chemical_article_final_cta" className="hs-btn-primary min-h-12 px-6" href={whatsappHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton>
+        <ContactAgentButton analyticsLabel="Check handbags before shipment" analyticsLocation="handbag_chemical_article_final_cta" className="hs-btn-primary min-h-12 px-6" href={emailHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton>
         <Button asChild className="min-h-12 bg-white text-[var(--hs-navy)] hover:bg-white/90" size="lg"><Link href="/qc-inspection-china">View Inspection Service</Link></Button>
         <Button asChild className="min-h-12 border-white/30 bg-transparent text-white hover:bg-white/10" size="lg" variant="outline"><Link href="/free-china-sourcing-risk-check">Free Risk Check</Link></Button>
       </div></Reveal></div></section>

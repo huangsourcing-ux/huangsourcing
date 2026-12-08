@@ -112,7 +112,7 @@ export async function submitPartnershipInquiry(
   if (stored.status === 'rejected' && emailed.status === 'rejected') {
     return {
       ok: false,
-      message: `We could not send your inquiry just now. Please email ${businessEmail} or message us on WhatsApp.`,
+      message: `We could not send your inquiry just now. Please email ${businessEmail} directly.`,
     }
   }
 

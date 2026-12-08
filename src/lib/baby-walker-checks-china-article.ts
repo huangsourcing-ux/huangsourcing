@@ -65,7 +65,7 @@ export const babyWalkerChecksChinaArticle = {
     'Use three separate gates: importer-led classification and requirement review, qualified performance evidence for the exact walker, and buyer-side comparison of sampled production with approved references. A routine inspection can document identity, assembly, visible construction, workmanship, labels, quantities, and pack-out. It cannot reproduce the mandatory stability, structural-integrity, step-edge, parking, or entrapment tests, certify compliance, or guarantee safe use.',
   primaryCta: { label: 'Check Baby Walkers Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side baby walker evidence and quality check before shipment.
 

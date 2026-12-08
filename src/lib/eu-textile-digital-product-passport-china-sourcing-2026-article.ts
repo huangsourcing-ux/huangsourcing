@@ -96,7 +96,7 @@ export const euTextileDigitalProductPassportChinaArticle = {
     href: '#textile-dpp-checklist',
     label: 'See DPP Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side textile DPP supplier data check before payment or shipment.
 

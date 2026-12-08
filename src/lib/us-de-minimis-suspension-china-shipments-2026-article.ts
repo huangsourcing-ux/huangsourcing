@@ -88,7 +88,7 @@ export const usDeMinimisSuspensionChinaArticle = {
     href: '#de-minimis-checklist',
     label: 'See Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side U.S. low-value shipment evidence check before dispatch.
 

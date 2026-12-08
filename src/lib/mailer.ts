@@ -219,7 +219,7 @@ export async function sendPartnershipInquiryEmails(
   const replyText = [
     'Hi,',
     '',
-    'Thanks for getting in touch with Huang Sourcing. Your partnership inquiry has arrived, and Agent Huang will reply personally within one business day, usually with a few questions or a time for a short call.',
+    'Thanks for getting in touch with Huang Sourcing. Your partnership inquiry has arrived, and Agent Huang will reply personally within one business day, usually with a few questions.',
     '',
     'If you have a tech pack, product photos, supplier details or order quantities, reply to this email and attach them. It helps us prepare a useful first conversation.',
     '',
@@ -232,7 +232,7 @@ export async function sendPartnershipInquiryEmails(
   const replyHtml = `
     <div style="font-family:system-ui,Segoe UI,Arial,sans-serif;font-size:15px;color:#111;line-height:1.6">
       <p>Hi,</p>
-      <p>Thanks for getting in touch with <strong>Huang Sourcing</strong>. Your partnership inquiry has arrived, and Agent Huang will reply personally within one business day, usually with a few questions or a time for a short call.</p>
+      <p>Thanks for getting in touch with <strong>Huang Sourcing</strong>. Your partnership inquiry has arrived, and Agent Huang will reply personally within one business day, usually with a few questions.</p>
       <p>If you have a tech pack, product photos, supplier details or order quantities, reply to this email and attach them. It helps us prepare a useful first conversation.</p>
       <p style="margin-top:20px">Best regards,<br/>Agent Huang<br/>
         <span style="color:#555">Huang Sourcing — China supply chain partner for studios and brands</span><br/>

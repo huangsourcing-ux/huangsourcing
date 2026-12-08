@@ -66,7 +66,7 @@ export const forwarderPickupChinaRisksArticle = {
     href: '#decision-table',
     label: 'See pickup risks',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I want to check pickup risk before my forwarder collects goods in China.
 

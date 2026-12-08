@@ -74,7 +74,7 @@ export const alibabaSupplierVerificationPaymentArticle = {
     href: '#payment-checklist',
     label: 'See the checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need help checking an Alibaba supplier before payment.
 

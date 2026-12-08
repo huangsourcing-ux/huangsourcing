@@ -22,10 +22,11 @@ import {
   servicePricingGuideItems,
 } from '@/lib/service-pricing'
 import {
-  buildWhatsAppHref,
+  buildEmailHref,
   chinaSourcingPartnerHref,
   chinaSourcingServicesHref,
   contactHref,
+  freeRiskCheckPageHref,
   whatToSendBeforeChinaInspectionHref,
 } from '@/lib/site-links'
 
@@ -57,7 +58,7 @@ const quoteScopeItems = [
   },
 ]
 
-const pricingQuoteHref = buildWhatsAppHref(`Hi Agent Huang,
+const pricingQuoteHref = buildEmailHref(`Hi Agent Huang,
 
 I would like a price for China-side support.
 
@@ -120,7 +121,7 @@ function ChinaSourcingInspectionPricingPage() {
                 size="lg"
                 variant="outline"
               >
-                Ask on WhatsApp
+                Ask by email
               </ContactAgentButton>
             </div>
           </Reveal>
@@ -195,7 +196,14 @@ function ChinaSourcingInspectionPricingPage() {
             <p className="hs-muted mt-3 text-base leading-7">
               For one check at a time. These are practical quote starting points, not
               fixed package promises. Huang Sourcing confirms scope before paid work
-              starts.
+              starts. Not sure which check you need?{' '}
+              <Link
+                className="font-extrabold text-[var(--hs-accent)] underline-offset-4 hover:underline"
+                href={freeRiskCheckPageHref}
+              >
+                Start with a free sourcing risk check
+              </Link>
+              .
             </p>
           </Reveal>
 
@@ -387,7 +395,7 @@ function ChinaSourcingInspectionPricingPage() {
                 size="lg"
                 variant="outline"
               >
-                Ask on WhatsApp
+                Ask by email
               </ContactAgentButton>
             </div>
           </Reveal>

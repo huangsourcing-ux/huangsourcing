@@ -48,7 +48,7 @@ export const euToySafetyRegulationChinaArticle = {
     'Do not treat the future toy Digital Product Passport as a current substitute for the evidence required for a 2026 shipment. Use today’s applicable rules for immediate release, while building a stable product-data file for models expected to remain on sale into 2030. Hold payment or pickup when the qualified scope decision, laboratory or conformity route, technical file, warnings, model identity, or production match is unresolved.',
   primaryCta: { label: 'Check Toy Shipment Evidence' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side EU toy evidence and shipment check before final payment or pickup.
 

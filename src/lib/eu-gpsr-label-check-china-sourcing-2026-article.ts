@@ -92,7 +92,7 @@ export const euGpsrLabelCheckChinaArticle = {
     href: '#gpsr-checklist',
     label: 'See GPSR Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side EU GPSR label and packaging evidence check before shipment.
 

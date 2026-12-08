@@ -25,7 +25,7 @@ import {
   hairDryerBrushChecksChinaArticle,
   makeHairDryerBrushChecksChinaArticleJsonLd,
 } from '@/lib/hair-dryer-brush-checks-china-article'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 
 function BulletList({ items }: { items: string[] }) {
   return (
@@ -42,7 +42,7 @@ function BulletList({ items }: { items: string[] }) {
 
 export function HairDryerBrushChecksChinaArticlePage() {
   const article = hairDryerBrushChecksChinaArticle
-  const whatsappHref = buildWhatsAppHref(article.whatsappMessage)
+  const emailHref = buildEmailHref(article.emailMessage)
 
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
@@ -77,7 +77,7 @@ export function HairDryerBrushChecksChinaArticlePage() {
                 analyticsLabel={article.primaryCta.label}
                 analyticsLocation="hair_dryer_brush_checks_china_article_hero"
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -338,7 +338,7 @@ export function HairDryerBrushChecksChinaArticlePage() {
                 <p className="mt-3 max-w-3xl text-base leading-7 text-white/80">Share the model list, electrical and protective-device files, approved construction, reports, labels, instructions, packaging, carton map, and payment deadline. Huang Sourcing can scope a practical China-side comparison before balance payment or pickup.</p>
               </div>
               <div className="flex flex-col gap-3 lg:col-span-4">
-                <ContactAgentButton analyticsLabel="Check hair dryer brushes before shipment" analyticsLocation="hair_dryer_brush_checks_china_article_final_cta" className="hs-btn-primary min-h-12 px-6" href={whatsappHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton>
+                <ContactAgentButton analyticsLabel="Check hair dryer brushes before shipment" analyticsLocation="hair_dryer_brush_checks_china_article_final_cta" className="hs-btn-primary min-h-12 px-6" href={emailHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton>
                 <Button asChild className="min-h-12 border-white/30 bg-white text-[var(--hs-navy)] hover:bg-white/90" size="lg" variant="outline"><Link href="/before-balance-payment-qc-china">View Balance-Payment Check</Link></Button>
               </div>
             </div>

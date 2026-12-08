@@ -26,7 +26,7 @@ import { SiteBreadcrumbs } from '@/components/site/SiteBreadcrumbs'
 import { SiteFooter } from '@/components/site/SiteFooter'
 import { SiteHeader } from '@/components/site/SiteHeader'
 import { Button } from '@/components/ui/button'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 import {
   cpscYamazukiXwA19Recall,
   makeYouthAtvChecksChinaArticleJsonLd,
@@ -51,7 +51,7 @@ function BulletList({ items }: { items: string[] }) {
 
 export function YouthAtvChecksChinaArticlePage() {
   const article = youthAtvChecksChinaArticle
-  const whatsappHref = buildWhatsAppHref(article.whatsappMessage)
+  const emailHref = buildEmailHref(article.emailMessage)
 
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
@@ -88,7 +88,7 @@ export function YouthAtvChecksChinaArticlePage() {
                 analyticsLabel={article.primaryCta.label}
                 analyticsLocation="youth_atv_checks_china_article_hero"
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -456,7 +456,7 @@ export function YouthAtvChecksChinaArticlePage() {
                   analyticsLabel="Check youth ATVs before shipment"
                   analyticsLocation="youth_atv_checks_china_article_final_cta"
                   className="hs-btn-primary min-h-12 px-6"
-                  href={whatsappHref}
+                  href={emailHref}
                   size="lg"
                   variant="default"
                 >

@@ -72,7 +72,7 @@ export const mattressFlammabilityChecksChinaArticle = {
     'Use three separate gates: importer-led scope and rule review, qualified 16 CFR parts 1632 and 1633 evidence for the relevant prototype, and buyer-side comparison of sampled production with approved references. Before release, list each SKU, prototype ID, manufacture date, production lot, compressed pack, and carton range in one reconciliation. A routine inspection can document visible identity and traceability; it cannot reproduce prescribed flammability tests or certify compliance.',
   primaryCta: { label: 'Check Mattresses Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side mattress evidence and quality check before shipment.
 

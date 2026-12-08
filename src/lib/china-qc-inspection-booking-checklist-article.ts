@@ -68,7 +68,7 @@ export const chinaQcInspectionBookingChecklistArticle = {
     href: '#what-to-send',
     label: 'See what to send',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I want to book a China QC inspection and need you to review the files first.
 

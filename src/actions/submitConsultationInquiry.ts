@@ -5,6 +5,7 @@ import { z } from 'zod'
 
 import config from '@payload-config'
 import { isNextBuildPhase } from '@/lib/isNextBuildPhase'
+import { businessEmail } from '@/lib/site-links'
 
 const inquirySchema = z.object({
   sourcing: z.string().trim().min(5, 'Please add a bit more detail.').max(4000),
@@ -59,7 +60,7 @@ export async function submitConsultationInquiry(
     return {
       ok: false,
       message:
-        'We could not save your message right now. Please email directly or use WhatsApp.',
+        `We could not save your message right now. Please email ${businessEmail} directly.`,
     }
   }
 }

@@ -71,7 +71,7 @@ export const qcBeforeBalanceArticle = {
     href: '#what-to-check',
     label: 'See what to check',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I want to book QC inspection before balance payment.
 

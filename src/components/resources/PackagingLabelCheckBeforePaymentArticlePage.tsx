@@ -25,7 +25,7 @@ import {
   makePackagingLabelCheckBeforePaymentArticleJsonLd,
   packagingLabelCheckBeforePaymentArticle,
 } from '@/lib/packaging-label-check-before-payment-article'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 
 function BulletList({ items }: { items: string[] }) {
   return (
@@ -44,8 +44,8 @@ function BulletList({ items }: { items: string[] }) {
 }
 
 export function PackagingLabelCheckBeforePaymentArticlePage() {
-  const whatsappHref = buildWhatsAppHref(
-    packagingLabelCheckBeforePaymentArticle.whatsappMessage,
+  const emailHref = buildEmailHref(
+    packagingLabelCheckBeforePaymentArticle.emailMessage,
   )
 
   return (
@@ -85,7 +85,7 @@ export function PackagingLabelCheckBeforePaymentArticlePage() {
                 }
                 analyticsLocation="packaging_label_payment_article_hero"
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -450,7 +450,7 @@ export function PackagingLabelCheckBeforePaymentArticlePage() {
               }
               analyticsLocation="packaging_label_payment_article_final"
               className="relative mt-7 h-12 bg-[var(--hs-accent)] px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)] lg:mt-0"
-              href={whatsappHref}
+              href={emailHref}
               size="lg"
               variant="default"
             >

@@ -75,7 +75,7 @@ export const smallBallToyChecksChinaArticle = {
     'Use four connected gates: a qualified party determines intended age and applicable requirements; a competent laboratory evaluates the exact product under the required methods; China-side inspection compares sampled production with the approved model and files; and the buyer releases only named lots and carton ranges after mismatches close. A caliper or visual inspection can document dimensions and identity, but it cannot replace prescribed gauges, conditioning, use-and-abuse testing, certification, or importer responsibility.',
   primaryCta: { label: 'Check Toy Shipment Evidence' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side small-ball toy evidence and quality check before shipment.
 

@@ -2,9 +2,10 @@
 
 import type { FormEvent, ReactNode } from 'react'
 import { useId, useMemo, useState } from 'react'
+import { Mail } from 'lucide-react'
 import Link from 'next/link'
 
-import { WhatsAppIcon } from '@/components/site/SocialLinks'
+import { TrackedEmailLink } from '@/components/analytics/TrackedEmailLink'
 import { Button, type ButtonProps } from '@/components/ui/button'
 import {
   Dialog,
@@ -20,7 +21,6 @@ import { Textarea } from '@/components/ui/textarea'
 import {
   trackRiskCheckFormOpen,
   trackRiskCheckSubmit,
-  trackWhatsAppClick,
 } from '@/lib/analytics'
 import {
   getRiskCheckLeadFieldErrors,
@@ -30,7 +30,8 @@ import {
   type RiskCheckStage,
 } from '@/lib/risk-check-lead'
 import {
-  buildWhatsAppHref,
+  buildEmailHref,
+  businessEmail,
   huangSourcingCheckScopeArticleHref,
   privacyConfidentialityHref,
 } from '@/lib/site-links'
@@ -68,9 +69,10 @@ function getSourcePagePath() {
   return window.location.pathname
 }
 
-function makeWhatsAppHref(form: FormState) {
-  return buildWhatsAppHref(
-    `Hi Agent Huang, I just submitted a Free China Sourcing Risk Check. Stage: ${form.currentStage}. What I need checked: ${form.checkRequest}`,
+function makeEmailHref(form: FormState) {
+  return buildEmailHref(
+    `Hi Agent Huang,\n\nI just submitted a Free China Sourcing Risk Check.\n\nStage: ${form.currentStage}\nWhat I need checked: ${form.checkRequest}\n`,
+    'Free sourcing risk check - Huang Sourcing',
   )
 }
 
@@ -100,7 +102,7 @@ export function RiskCheckLeadCapture({
   const [fieldErrors, setFieldErrors] = useState<RiskCheckLeadFieldErrors>({})
   const [status, setStatus] = useState<SubmissionStatus>('idle')
 
-  const whatsAppHref = useMemo(() => makeWhatsAppHref(form), [form])
+  const emailHref = useMemo(() => makeEmailHref(form), [form])
 
   const resetForm = () => {
     setForm({
@@ -181,13 +183,6 @@ export function RiskCheckLeadCapture({
     }
   }
 
-  const trackWhatsAppFallbackClick = () => {
-    trackWhatsAppClick({
-      ctaLabel: 'Message Agent Huang on WhatsApp',
-      ctaLocation: 'risk_check_modal',
-    })
-  }
-
   return (
     <Dialog open={isOpen} onOpenChange={handleOpenChange}>
       <DialogTrigger asChild>
@@ -216,7 +211,7 @@ export function RiskCheckLeadCapture({
             <div className="mt-5 rounded-md border border-emerald-200 bg-emerald-50 p-4 text-sm font-semibold leading-6 text-emerald-950">
               <p className="font-extrabold">Need a faster review?</p>
               <p className="mt-1">
-                Send the PI, supplier link, or product photos on WhatsApp.
+                Email the PI, supplier link, or product photos to {businessEmail}.
               </p>
             </div>
 
@@ -224,15 +219,14 @@ export function RiskCheckLeadCapture({
               asChild
               className="mt-5 h-auto min-h-12 w-full whitespace-normal rounded-md bg-emerald-600 px-4 py-3 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] hover:bg-emerald-700"
             >
-              <a
-                href={whatsAppHref}
-                onClick={trackWhatsAppFallbackClick}
-                rel="noreferrer"
-                target="_blank"
+              <TrackedEmailLink
+                ctaLocation="risk_check_modal"
+                email={businessEmail}
+                href={emailHref}
               >
-                <WhatsAppIcon className="size-4 shrink-0" />
-                Message Agent Huang on WhatsApp
-              </a>
+                <Mail className="size-4 shrink-0" aria-hidden />
+                Email Agent Huang
+              </TrackedEmailLink>
             </Button>
           </div>
         ) : (
@@ -347,23 +341,22 @@ export function RiskCheckLeadCapture({
                   className="rounded-md border border-red-200 bg-red-50 p-4 text-sm font-semibold leading-6 text-red-950"
                 >
                   <p>
-                    Something went wrong. Please try again, or message Agent Huang on
-                    WhatsApp.
+                    Something went wrong. Please try again, or email Agent Huang at{' '}
+                    {businessEmail}.
                   </p>
                   <Button
                     asChild
-                    className="mt-3 h-auto min-h-11 w-full whitespace-normal rounded-md border-emerald-200 bg-white px-4 py-2.5 text-sm font-extrabold text-emerald-700 shadow-[var(--hs-shadow-sm)] hover:bg-emerald-50"
+                    className="mt-3 h-auto min-h-11 w-full whitespace-normal rounded-md border-[var(--hs-border)] bg-white px-4 py-2.5 text-sm font-extrabold text-[var(--hs-text)] shadow-[var(--hs-shadow-sm)] hover:bg-[var(--hs-bg-soft)]"
                     variant="outline"
                   >
-                    <a
-                      href={whatsAppHref}
-                      onClick={trackWhatsAppFallbackClick}
-                      rel="noreferrer"
-                      target="_blank"
+                    <TrackedEmailLink
+                      ctaLocation="risk_check_modal_error"
+                      email={businessEmail}
+                      href={emailHref}
                     >
-                      <WhatsAppIcon className="size-4 shrink-0" />
-                      Message Agent Huang on WhatsApp
-                    </a>
+                      <Mail className="size-4 shrink-0" aria-hidden />
+                      Email Agent Huang
+                    </TrackedEmailLink>
                   </Button>
                 </div>
               ) : null}

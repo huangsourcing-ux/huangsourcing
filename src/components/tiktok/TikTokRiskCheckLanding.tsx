@@ -10,6 +10,7 @@ import {
   ClipboardCheck,
   FileText,
   LockKeyhole,
+  Mail,
   PackageCheck,
   ShieldAlert,
   ShieldCheck,
@@ -25,13 +26,12 @@ import { useMemo, useRef, useState } from 'react'
 import {
   submitTikTokRiskCheckInquiry,
 } from '@/actions/submitTikTokRiskCheckInquiry'
-import { WhatsAppIcon } from '@/components/site/SocialLinks'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
-import { trackFreeRiskCheckSubmit, trackWhatsAppClick } from '@/lib/analytics'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { trackEmailClick, trackFreeRiskCheckSubmit } from '@/lib/analytics'
+import { buildEmailHref, businessEmail } from '@/lib/site-links'
 import {
   getTikTokRiskCheckFieldErrors,
   tiktokRiskCheckInquirySchema,
@@ -151,8 +151,8 @@ function TikTokRiskCheckLanding() {
   const [isSubmitting, setIsSubmitting] = useState(false)
 
   const selectedScenario = getScenario(riskScenario)
-  const whatsAppHref = useMemo(() => {
-    return buildWhatsAppHref(`Hi Agent Huang,
+  const emailHref = useMemo(() => {
+    return buildEmailHref(`Hi Agent Huang,
 
 I want a Free China Sourcing Risk Check.
 
@@ -162,7 +162,7 @@ Product / item: ${form.product}
 Payment status: ${form.paymentStatus}
 Shipment stage: ${form.shipmentStage}
 Situation: ${form.message}
-`)
+`, 'Free sourcing risk check - Huang Sourcing')
   }, [form, selectedScenario.messageLabel])
 
   const updateField = (field: keyof FormState, value: string) => {
@@ -241,18 +241,17 @@ Situation: ${form.message}
           </Link>
           <a
             className="inline-flex h-10 items-center justify-center gap-2 rounded-md border border-[var(--hs-border)] bg-white px-3 text-sm font-extrabold text-[var(--hs-text)] shadow-[var(--hs-shadow-sm)] transition-all hover:border-[var(--hs-accent)] hover:bg-[var(--hs-accent-soft)] hover:text-[var(--hs-accent-strong)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--hs-accent)] focus-visible:ring-offset-2 active:scale-[0.98] sm:px-4"
-            href={whatsAppHref}
+            href={emailHref}
             onClick={() =>
-              trackWhatsAppClick({
-                ctaLabel: 'TikTok landing header WhatsApp',
+              trackEmailClick({
+                ctaLabel: 'TikTok landing header email',
                 ctaLocation: 'tiktok_risk_check_header',
+                email: businessEmail,
               })
             }
-            rel="noreferrer"
-            target="_blank"
           >
-            <WhatsAppIcon className="size-4 shrink-0 text-emerald-600" />
-            <span>WhatsApp</span>
+            <Mail className="size-4 shrink-0 text-[var(--hs-accent)]" aria-hidden />
+            <span>Email</span>
           </a>
         </div>
       </header>
@@ -423,9 +422,9 @@ Situation: ${form.message}
             <div className="mt-8 grid gap-4">
               {[
                 {
-                  title: 'Fast response on WhatsApp',
-                  body: 'Use the WhatsApp button if you want to continue the conversation there.',
-                  Icon: WhatsAppIcon,
+                  title: 'Reply by email',
+                  body: 'Use the email button to send the details from your own inbox, so the reply comes straight back to you.',
+                  Icon: Mail,
                   className: 'text-emerald-600',
                 },
                 {
@@ -617,22 +616,21 @@ Situation: ${form.message}
               </Button>
               <Button
                 asChild
-                className="h-12 rounded-md border-slate-300 bg-white px-6 text-sm font-extrabold text-slate-950 shadow-sm transition-all hover:border-emerald-200 hover:bg-emerald-50 hover:text-emerald-700 active:scale-[0.98] sm:flex-1"
+                className="h-12 rounded-md border-slate-300 bg-white px-6 text-sm font-extrabold text-slate-950 shadow-sm transition-all hover:border-slate-400 hover:bg-slate-50 active:scale-[0.98] sm:flex-1"
                 variant="outline"
               >
                 <a
-                  href={whatsAppHref}
+                  href={emailHref}
                   onClick={() =>
-                    trackWhatsAppClick({
-                      ctaLabel: 'TikTok risk check form WhatsApp',
+                    trackEmailClick({
+                      ctaLabel: 'TikTok risk check form email',
                       ctaLocation: 'tiktok_risk_check_form',
+                      email: businessEmail,
                     })
                   }
-                  rel="noreferrer"
-                  target="_blank"
                 >
-                  <WhatsAppIcon className="size-4 shrink-0 text-emerald-600" />
-                  Send on WhatsApp
+                  <Mail className="size-4 shrink-0" aria-hidden />
+                  Send by email
                 </a>
               </Button>
             </div>

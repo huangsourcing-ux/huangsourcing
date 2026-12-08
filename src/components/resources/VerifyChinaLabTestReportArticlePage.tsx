@@ -24,7 +24,7 @@ import { SiteBreadcrumbs } from '@/components/site/SiteBreadcrumbs'
 import { SiteFooter } from '@/components/site/SiteFooter'
 import { SiteHeader } from '@/components/site/SiteHeader'
 import { Button } from '@/components/ui/button'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 import {
   makeVerifyChinaLabTestReportArticleJsonLd,
   verifyChinaLabTestReportArticle,
@@ -48,7 +48,7 @@ function BulletList({ items }: { items: readonly string[] }) {
 
 export function VerifyChinaLabTestReportArticlePage() {
   const article = verifyChinaLabTestReportArticle
-  const whatsappHref = buildWhatsAppHref(article.whatsappMessage)
+  const emailHref = buildEmailHref(article.emailMessage)
 
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
@@ -85,7 +85,7 @@ export function VerifyChinaLabTestReportArticlePage() {
                 analyticsLabel={article.primaryCta.label}
                 analyticsLocation="verify_china_lab_report_article_hero"
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -546,7 +546,7 @@ export function VerifyChinaLabTestReportArticlePage() {
                 analyticsLabel={article.primaryCta.label}
                 analyticsLocation="verify_china_lab_report_article_footer"
                 className="hs-btn-primary h-12 px-6 text-sm"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >

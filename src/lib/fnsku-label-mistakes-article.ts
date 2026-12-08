@@ -68,7 +68,7 @@ export const fnskuLabelMistakesArticle = {
     href: '#what-to-check',
     label: 'See label checks',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need FBA prep help for an FNSKU label issue in China.
 

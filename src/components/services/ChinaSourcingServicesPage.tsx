@@ -22,6 +22,7 @@ import {
   chinaSourcingInspectionPricingHref,
   chinaSourcingPartnerHref,
   contactHref,
+  freeRiskCheckPageHref,
   whatToSendBeforeChinaInspectionHref,
 } from '@/lib/site-links'
 
@@ -262,7 +263,15 @@ export function ChinaSourcingServicesPage() {
             </h2>
             <p className="hs-muted mt-3 text-base leading-7">
               Use these when you only need one decision checked. Many studios and
-              brands start here before moving to ongoing support.
+              brands start here before moving to ongoing support. Not sure which
+              check you need?{' '}
+              <Link
+                className="font-extrabold text-[var(--hs-accent)] underline-offset-4 hover:underline"
+                href={freeRiskCheckPageHref}
+              >
+                Start with a free sourcing risk check
+              </Link>
+              .
             </p>
           </Reveal>
 

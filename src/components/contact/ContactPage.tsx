@@ -2,7 +2,6 @@ import { ArrowRight, Building2, Mail, MessageCircle } from 'lucide-react'
 import Link from 'next/link'
 
 import { TrackedEmailLink } from '@/components/analytics/TrackedEmailLink'
-import { ContactAgentButton } from '@/components/home/ContactAgentButton'
 import { InquiryNextSteps } from '@/components/partnership/PartnershipBlocks'
 import { PartnershipInquiryForm } from '@/components/partnership/PartnershipInquiryForm'
 import { SiteBreadcrumbs } from '@/components/site/SiteBreadcrumbs'
@@ -55,8 +54,8 @@ function ContactPage() {
             </h1>
             <p className="hs-muted mt-5 max-w-3xl text-base leading-7 sm:text-lg sm:leading-8">
               Share your product, suppliers and timeline. Agent Huang replies
-              personally within one business day, usually with a few questions or a
-              time for a short call.
+              personally by email within one business day, usually with a few
+              questions.
             </p>
 
             <div
@@ -80,20 +79,16 @@ function ContactPage() {
             </div>
 
             <div className="hs-card bg-white p-6 shadow-[var(--hs-shadow-sm)]">
-              <h2 className="text-lg font-extrabold text-[var(--hs-text)]">Prefer to talk directly?</h2>
-              <div className="mt-4 flex flex-col gap-2 sm:flex-row lg:flex-col xl:flex-row">
-                <ContactAgentButton
-                  analyticsLabel="Contact page WhatsApp"
-                  analyticsLocation="contact_page_aside"
-                  className="h-11 rounded-md bg-[#1f7a4d] px-4 text-sm font-extrabold text-white hover:bg-[#17643e]"
-                  variant="default"
-                >
-                  WhatsApp Agent Huang
-                </ContactAgentButton>
+              <h2 className="text-lg font-extrabold text-[var(--hs-text)]">Prefer to email directly?</h2>
+              <p className="hs-muted mt-2 text-sm leading-6">
+                Send photos, a tech pack or supplier details to {companyDetails.email}.
+                All communication is by email, so every decision is in writing.
+              </p>
+              <div className="mt-4">
                 <Button
                   asChild
-                  className="h-11 rounded-md border-[var(--hs-border)] bg-white px-4 text-sm font-extrabold text-[var(--hs-text)] hover:border-[var(--hs-accent)] hover:text-[var(--hs-accent-strong)]"
-                  variant="outline"
+                  className="h-11 rounded-md bg-[var(--hs-accent)] px-4 text-sm font-extrabold text-white hover:bg-[var(--hs-accent-strong)]"
+                  variant="default"
                 >
                   <TrackedEmailLink
                     className="inline-flex items-center justify-center gap-2"
@@ -101,13 +96,13 @@ function ContactPage() {
                     email={companyDetails.email}
                   >
                     <Mail className="size-4 shrink-0" aria-hidden />
-                    Email
+                    Email Agent Huang
                   </TrackedEmailLink>
                 </Button>
               </div>
               <div className="mt-5 border-t border-[var(--hs-border)] pt-4">
                 <p className="text-xs font-extrabold uppercase text-[var(--hs-muted-soft)]">
-                  Other channels
+                  Company profile
                 </p>
                 <SocialLinks className="mt-3" showSupportingLabel />
               </div>
@@ -146,7 +141,7 @@ function ContactPage() {
               Book one service without a partnership.
             </h2>
             <p className="hs-muted mt-3 text-base leading-7">
-              Use the form above or WhatsApp, and include the details below so the
+              Use the form above or email, and include the details below so the
               check can be scoped quickly.
             </p>
           </div>

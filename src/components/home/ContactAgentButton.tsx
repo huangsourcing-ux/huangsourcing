@@ -1,11 +1,11 @@
 'use client'
 
 import type { ReactNode } from 'react'
+import { Mail } from 'lucide-react'
 
 import { Button, type ButtonProps } from '@/components/ui/button'
-import { WhatsAppIcon } from '@/components/site/SocialLinks'
-import { trackWhatsAppClick } from '@/lib/analytics'
-import { publicWhatsAppHref } from '@/lib/site-links'
+import { trackEmailClick } from '@/lib/analytics'
+import { businessEmail, businessEmailHref } from '@/lib/site-links'
 import { cn } from '@/lib/utils'
 
 type ContactAgentButtonProps = {
@@ -13,6 +13,7 @@ type ContactAgentButtonProps = {
   analyticsLocation?: string
   children: ReactNode
   className?: string
+  /** A mailto: link, usually from buildEmailHref(). Defaults to Agent Huang's address. */
   href?: string
   size?: ButtonProps['size']
   variant?: ButtonProps['variant']
@@ -23,25 +24,23 @@ function ContactAgentButton({
   analyticsLocation = 'contact_agent_button',
   children,
   className,
-  href = publicWhatsAppHref,
+  href = businessEmailHref,
   size,
   variant,
 }: ContactAgentButtonProps) {
   return (
     <Button asChild className={cn(className)} size={size} variant={variant}>
       <a
-        aria-label="Talk to Agent Huang on WhatsApp"
         href={href}
         onClick={() =>
-          trackWhatsAppClick({
+          trackEmailClick({
             ctaLabel: analyticsLabel ?? String(children),
             ctaLocation: analyticsLocation,
+            email: businessEmail,
           })
         }
-        rel="noreferrer"
-        target="_blank"
       >
-        <WhatsAppIcon className="size-4 shrink-0" />
+        <Mail className="size-4 shrink-0" aria-hidden />
         {children}
       </a>
     </Button>

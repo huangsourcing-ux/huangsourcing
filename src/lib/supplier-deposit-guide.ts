@@ -68,7 +68,7 @@ export const supplierDepositGuide = {
     href: '/free-china-sourcing-risk-check',
     label: 'Start with Free Risk Check',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need buyer-side supplier verification before sending a deposit.
 

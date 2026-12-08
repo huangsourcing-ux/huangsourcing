@@ -86,7 +86,7 @@ export const chinaFactoryProductionDelaysArticle = {
     href: '#exception-handoff',
     label: 'See Delay Decisions',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need help scoping a QC or pre-shipment check for a delayed China order.
 

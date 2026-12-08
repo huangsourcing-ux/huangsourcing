@@ -76,7 +76,7 @@ export const chinaFactorySubcontractingRiskArticle = {
     href: '#decision-table',
     label: 'See Site-Change Decisions',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need help checking which China factory is making my order.
 

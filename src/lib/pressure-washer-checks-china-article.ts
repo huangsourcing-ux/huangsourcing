@@ -90,7 +90,7 @@ export const pressureWasherChecksChinaArticle = {
     'Use four linked gates: importer-led requirements mapping, qualified evidence for the exact electrical construction, buyer-side comparison of sampled production with approved references, and traceable correction or release. Routine inspection can document identity, the presence and configuration of an integral GFCI, cord and strain-relief construction, accessories, workmanship, markings, quantities, and pack-out. It cannot prove GFCI trip performance, dielectric strength, insulation integrity, ingress protection, pressure endurance, or legal compliance.',
   primaryCta: { label: 'Check Pressure Washers Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side electric pressure washer evidence and quality check before shipment.
 

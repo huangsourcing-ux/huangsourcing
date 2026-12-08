@@ -9,15 +9,11 @@ import { useForm } from 'react-hook-form'
 
 import { submitPartnershipInquiry } from '@/actions/submitPartnershipInquiry'
 import { TrackedEmailLink } from '@/components/analytics/TrackedEmailLink'
-import { WhatsAppIcon } from '@/components/site/SocialLinks'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
-import {
-  trackPartnershipInquirySubmit,
-  trackWhatsAppClick,
-} from '@/lib/analytics'
+import { trackPartnershipInquirySubmit } from '@/lib/analytics'
 import {
   partnershipEngagementOptions,
   partnershipHelpAreas,
@@ -29,7 +25,7 @@ import {
   type PartnershipInquiryInput,
 } from '@/lib/partnership-inquiry'
 import {
-  buildWhatsAppHref,
+  buildEmailHref,
   businessEmail,
   privacyConfidentialityHref,
 } from '@/lib/site-links'
@@ -41,8 +37,9 @@ type PartnershipInquiryFormProps = {
   formLocation: string
 }
 
-const followUpWhatsAppHref = buildWhatsAppHref(
-  'Hi Agent Huang, I just sent a partnership inquiry through your website.',
+const followUpEmailHref = buildEmailHref(
+  'Hi Agent Huang,\n\nI just sent a partnership inquiry through your website.\n',
+  'Partnership inquiry - Huang Sourcing',
 )
 
 const controlClassName =
@@ -149,13 +146,10 @@ export function PartnershipInquiryForm({ className, formLocation }: PartnershipI
       setSubmittedEmail(values.email)
     } catch {
       setServerMessage(
-        'Something went wrong while sending. Please try again, or reach us on WhatsApp or by email.',
+        'Something went wrong while sending. Please try again, or email us directly.',
       )
     }
   }
-
-  const trackFollowUpWhatsApp = (ctaLocation: string) =>
-    trackWhatsAppClick({ ctaLabel: 'Partnership inquiry WhatsApp', ctaLocation })
 
   if (submittedEmail) {
     return (
@@ -177,24 +171,24 @@ export function PartnershipInquiryForm({ className, formLocation }: PartnershipI
         <p className="mt-2 text-base leading-7 text-[var(--hs-muted)]">
           Agent Huang will reply to{' '}
           <span className="font-extrabold text-[var(--hs-text)]">{submittedEmail}</span>{' '}
-          within one business day, usually with a few questions or a time for a short call.
+          within one business day, usually with a few questions.
         </p>
         <p className="mt-4 text-sm font-semibold leading-6 text-[var(--hs-muted)]">
-          Want to move faster? Send product photos, a tech pack or supplier details on WhatsApp.
+          Want to move faster? Email product photos, a tech pack or supplier details to{' '}
+          {businessEmail}.
         </p>
         <Button
           asChild
           className="mt-4 h-auto min-h-12 w-full whitespace-normal rounded-md bg-emerald-700 px-4 py-3 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] hover:bg-emerald-800 sm:w-auto"
         >
-          <a
-            href={followUpWhatsAppHref}
-            onClick={() => trackFollowUpWhatsApp(`${formLocation}_success`)}
-            rel="noreferrer"
-            target="_blank"
+          <TrackedEmailLink
+            ctaLocation={`${formLocation}_success`}
+            email={businessEmail}
+            href={followUpEmailHref}
           >
-            <WhatsAppIcon className="size-4 shrink-0" />
-            Message Agent Huang on WhatsApp
-          </a>
+            <Mail className="size-4 shrink-0" aria-hidden />
+            Email Agent Huang
+          </TrackedEmailLink>
         </Button>
       </div>
     )
@@ -406,16 +400,6 @@ export function PartnershipInquiryForm({ className, formLocation }: PartnershipI
         >
           <p>{serverMessage}</p>
           <div className="mt-3 flex flex-col gap-2 sm:flex-row">
-            <a
-              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-emerald-200 bg-white px-4 text-sm font-extrabold text-emerald-800 hover:bg-emerald-50"
-              href={followUpWhatsAppHref}
-              onClick={() => trackFollowUpWhatsApp(`${formLocation}_error`)}
-              rel="noreferrer"
-              target="_blank"
-            >
-              <WhatsAppIcon className="size-4 shrink-0" />
-              WhatsApp
-            </a>
             <TrackedEmailLink
               className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-[var(--hs-border)] bg-white px-4 text-sm font-extrabold text-[var(--hs-text)] hover:bg-[var(--hs-bg-soft)]"
               ctaLocation={`${formLocation}_error`}

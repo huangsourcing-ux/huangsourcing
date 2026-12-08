@@ -46,7 +46,7 @@ export const lithiumBatteryAirShippingChinaArticle = {
     'The 2026 rule is not one blanket “30% for every device” instruction. IATA’s public guidance makes reduced state of charge mandatory for specified lithium-ion batteries packed with equipment under PI 966, while PI 967 batteries contained in equipment have a strong recommendation rather than the same mandate. Hold pickup until a qualified dangerous-goods partner confirms the classification and the China-side shipment matches the approved release file.',
   primaryCta: { label: 'Check Battery Shipment Before Pickup' },
   secondaryCta: { href: '#release-checklist', label: 'See 2026 Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side lithium battery air-shipment check before forwarder pickup.
 

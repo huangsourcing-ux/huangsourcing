@@ -61,7 +61,7 @@ export const pullStringTeethingToyChecksChinaArticle = {
     'Use three separate gates: importer-led classification and compliance review, qualified third-party testing for the exact product, and buyer-side comparison of sampled finished goods with the approved model and evidence file. A China-side inspection can document identity, visible construction, buyer-approved dimensions, labels, packaging, quantities, and lot traceability. It cannot certify ASTM F963 compliance, replace CPSC-accepted laboratory testing, prove chemical safety, or guarantee that every unit is free of choking risk.',
   primaryCta: { label: 'Check Toys Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side pull-string teething toy evidence and quality check before shipment.
 

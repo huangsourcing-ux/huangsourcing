@@ -4,6 +4,7 @@ import { getPayload } from 'payload'
 
 import config from '@payload-config'
 import { isNextBuildPhase } from '@/lib/isNextBuildPhase'
+import { businessEmail } from '@/lib/site-links'
 import {
   getTikTokRiskCheckFieldErrors,
   riskScenarioLabels,
@@ -71,7 +72,7 @@ export async function submitTikTokRiskCheckInquiry(
     return {
       ok: false,
       message:
-        'We could not save your message right now. Please email directly or use WhatsApp.',
+        `We could not save your message right now. Please email ${businessEmail} directly.`,
     }
   }
 }

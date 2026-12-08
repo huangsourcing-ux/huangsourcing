@@ -32,7 +32,7 @@ import {
   makeRechargeableHandWarmerChecksChinaArticleJsonLd,
   rechargeableHandWarmerChecksChinaArticle,
 } from '@/lib/rechargeable-hand-warmer-checks-china-article'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 
 function BulletList({ items }: { items: string[] }) {
   return (
@@ -52,7 +52,7 @@ function BulletList({ items }: { items: string[] }) {
 
 export function RechargeableHandWarmerChecksChinaArticlePage() {
   const article = rechargeableHandWarmerChecksChinaArticle
-  const whatsappHref = buildWhatsAppHref(article.whatsappMessage)
+  const emailHref = buildEmailHref(article.emailMessage)
 
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
@@ -89,7 +89,7 @@ export function RechargeableHandWarmerChecksChinaArticlePage() {
                 analyticsLabel={article.primaryCta.label}
                 analyticsLocation="rechargeable_hand_warmer_checks_china_article_hero"
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -560,7 +560,7 @@ export function RechargeableHandWarmerChecksChinaArticlePage() {
                 analyticsLabel={article.primaryCta.label}
                 analyticsLocation="rechargeable_hand_warmer_checks_china_article_final"
                 className="hs-btn-primary h-12 px-6 text-sm"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >

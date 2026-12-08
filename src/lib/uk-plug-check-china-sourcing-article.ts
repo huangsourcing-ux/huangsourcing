@@ -47,7 +47,7 @@ export const ukPlugCheckChinaSourcingArticle = {
     'Use two connected gates. A qualified UK product-safety specialist and competent laboratory should decide the applicable regulations, standards, tests, plug construction, fuse, markings, and documentation. A China-side inspection can then compare those approved references with sampled plugs, adapters, labels, manuals, retail packs, cartons, and correction records. Hold release when the technical approval or shipment match is unclear.',
   primaryCta: { label: 'Check UK-Bound Electrical Goods' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side UK plug and electrical-product evidence check before shipment.
 

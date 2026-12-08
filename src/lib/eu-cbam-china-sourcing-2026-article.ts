@@ -98,7 +98,7 @@ export const euCbamChinaSourcingArticle = {
     href: '#cbam-checklist',
     label: 'See CBAM Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side EU CBAM supplier data check before payment or shipment.
 

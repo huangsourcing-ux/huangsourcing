@@ -75,7 +75,7 @@ export const slidePlaysetChecksChinaArticle = {
     'Use four linked gates: responsible-party requirements mapping, qualified product evidence for the exact design, buyer-side comparison of sampled production with approved references, and traceable correction or release. Routine inspection can document identity, accessible dimensions, assembly, visible openings, workmanship, hardware, labels, quantities, and pack-out. It cannot prove head-entrapment performance, structural integrity, stability, impact attenuation, chemical limits, age suitability, or legal compliance.',
   primaryCta: { label: 'Check Slide Playsets Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side slide playset evidence and quality check before shipment.
 

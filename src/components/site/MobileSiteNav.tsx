@@ -1,16 +1,15 @@
 'use client'
 
 import * as DialogPrimitive from '@radix-ui/react-dialog'
-import { ArrowRight, Menu, MessageCircle, X } from 'lucide-react'
+import { ArrowRight, Mail, Menu, MessageCircle, X } from 'lucide-react'
 import Link from 'next/link'
 import { useState } from 'react'
 
 import { type SiteActivePage, siteNavLinks } from '@/components/site/site-nav'
-import { WhatsAppIcon } from '@/components/site/SocialLinks'
 import { Button } from '@/components/ui/button'
 import { en } from '@/content/en'
-import { trackWhatsAppClick } from '@/lib/analytics'
-import { contactHref, publicWhatsAppHref } from '@/lib/site-links'
+import { trackEmailClick } from '@/lib/analytics'
+import { businessEmail, businessEmailHref, contactHref } from '@/lib/site-links'
 import { cn } from '@/lib/utils'
 
 type MobileSiteNavProps = {
@@ -89,21 +88,19 @@ function MobileSiteNav({ activePage }: MobileSiteNavProps) {
               <ArrowRight className="size-4 shrink-0" aria-hidden />
             </Link>
             <a
-              aria-label="Message Agent Huang on WhatsApp"
-              className="flex min-h-12 items-center justify-center gap-2 rounded-md border border-[var(--hs-border)] bg-white px-4 text-base font-extrabold text-[#1f7a4d] shadow-[var(--hs-shadow-sm)] transition-all hover:border-[#1f7a4d] hover:bg-emerald-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1f7a4d] focus-visible:ring-offset-2 active:scale-[0.99]"
-              href={publicWhatsAppHref}
+              className="flex min-h-12 items-center justify-center gap-2 rounded-md border border-[var(--hs-border)] bg-white px-4 text-base font-extrabold text-[var(--hs-text)] shadow-[var(--hs-shadow-sm)] transition-all hover:border-[var(--hs-accent)] hover:text-[var(--hs-accent-strong)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--hs-accent)] focus-visible:ring-offset-2 active:scale-[0.99]"
+              href={businessEmailHref}
               onClick={() => {
-                trackWhatsAppClick({
-                  ctaLabel: nav.whatsapp,
+                trackEmailClick({
+                  ctaLabel: nav.email,
                   ctaLocation: 'mobile_site_nav',
+                  email: businessEmail,
                 })
                 close()
               }}
-              rel="noreferrer"
-              target="_blank"
             >
-              <WhatsAppIcon className="size-4 shrink-0" />
-              {nav.whatsapp}
+              <Mail className="size-4 shrink-0" aria-hidden />
+              {nav.email}
             </a>
           </nav>
 

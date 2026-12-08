@@ -81,7 +81,7 @@ export const packagingLabelCheckBeforePaymentArticle = {
     href: '#release-checklist',
     label: 'See Release Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need packaging and label checks before final payment.
 

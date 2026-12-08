@@ -45,7 +45,7 @@ export const bicycleHelmetChecksChinaArticle = {
     href: "#release-checklist",
     label: "See Release Checklist"
   },
-  whatsappMessage: "Hi Agent Huang,\n\nI need a China-side bicycle helmet evidence and quality check before shipment.\n\nDestination, importer, intended age and use:\nModels, sizes, attachments, factory and production lots:\nApproved samples, drawings, component list and changes:\nComplete test reports, certification and label artwork:\nQuantities, carton map and packing status:\nKnown issues and balance-payment or pickup deadline:\n",
+  emailMessage: "Hi Agent Huang,\n\nI need a China-side bicycle helmet evidence and quality check before shipment.\n\nDestination, importer, intended age and use:\nModels, sizes, attachments, factory and production lots:\nApproved samples, drawings, component list and changes:\nComplete test reports, certification and label artwork:\nQuantities, carton map and packing status:\nKnown issues and balance-payment or pickup deadline:\n",
   quickChecks: [
     "List every model, size, intended age, intended activity, attachment, factory, production date, and lot in the order.",
     "Connect complete test records to the exact shell, liner, retention system, fit adjustment, size range, and offered configuration.",

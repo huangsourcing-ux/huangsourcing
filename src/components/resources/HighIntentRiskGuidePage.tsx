@@ -17,7 +17,7 @@ import {
   makeRiskGuideJsonLd,
   type RiskGuidePage as RiskGuidePageData,
 } from '@/lib/risk-guide-pages'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 
 type HighIntentRiskGuidePageProps = {
   page: RiskGuidePageData
@@ -37,7 +37,7 @@ function BulletList({ items }: { items: string[] }) {
 }
 
 export function HighIntentRiskGuidePage({ page }: HighIntentRiskGuidePageProps) {
-  const whatsAppHref = buildWhatsAppHref(page.ctaMessage)
+  const emailHref = buildEmailHref(page.ctaMessage)
   const jsonLd = makeRiskGuideJsonLd(page)
 
   return (
@@ -71,7 +71,7 @@ export function HighIntentRiskGuidePage({ page }: HighIntentRiskGuidePageProps) 
                 analyticsLabel={page.primaryCtaLabel}
                 analyticsLocation={`risk_guide_${page.slug}_hero`}
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsAppHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -241,7 +241,7 @@ export function HighIntentRiskGuidePage({ page }: HighIntentRiskGuidePageProps) 
               analyticsLabel={page.primaryCtaLabel}
               analyticsLocation={`risk_guide_${page.slug}_final`}
               className="relative mt-7 h-12 bg-[var(--hs-accent)] px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)] lg:mt-0"
-              href={whatsAppHref}
+              href={emailHref}
               size="lg"
               variant="default"
             >

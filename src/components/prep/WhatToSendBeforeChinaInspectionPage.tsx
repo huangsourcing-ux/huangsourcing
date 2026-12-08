@@ -30,7 +30,7 @@ import {
 } from '@/lib/inspection-booking-prep'
 import type { SeoServiceSlug } from '@/lib/seo-service-pages'
 import {
-  buildWhatsAppHref,
+  buildEmailHref,
   chinaSourcingInspectionPricingHref,
   chinaSourcingServicesHref,
   whatToSendBeforeChinaInspectionHref,
@@ -38,7 +38,7 @@ import {
 
 const freeRiskHref = '/free-china-sourcing-risk-check'
 
-const bookingPrepWhatsAppHref = buildWhatsAppHref(`Hi Agent Huang,
+const bookingPrepEmailHref = buildEmailHref(`Hi Agent Huang,
 
 I want to prepare files for a China inspection or supplier check.
 
@@ -168,7 +168,7 @@ function WhatToSendBeforeChinaInspectionPage() {
                 analyticsLabel="Talk to Agent Huang about booking prep"
                 analyticsLocation="booking_prep_hero"
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={bookingPrepWhatsAppHref}
+                href={bookingPrepEmailHref}
                 size="lg"
                 variant="default"
               >
@@ -339,7 +339,7 @@ function WhatToSendBeforeChinaInspectionPage() {
                 analyticsLabel="Talk to Agent Huang about booking prep"
                 analyticsLocation="booking_prep_final"
                 className="h-12 bg-[var(--hs-accent)] px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)]"
-                href={bookingPrepWhatsAppHref}
+                href={bookingPrepEmailHref}
                 size="lg"
                 variant="default"
               >

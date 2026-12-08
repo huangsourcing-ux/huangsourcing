@@ -101,7 +101,7 @@ export const cpscEfilingChinaImportsArticle = {
     href: '#efiling-checklist',
     label: 'See eFiling Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side CPSC eFiling evidence check before shipment.
 

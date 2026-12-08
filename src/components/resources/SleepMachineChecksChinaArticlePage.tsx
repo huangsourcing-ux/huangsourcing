@@ -17,12 +17,12 @@ import {
   sleepMachineChecksChinaArticle as article,
   makeSleepMachineChecksChinaArticleJsonLd,
 } from '@/lib/sleep-machine-checks-china-article'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 
 const sourceLinkClass = 'hs-text-link font-semibold'
 
 export function SleepMachineChecksChinaArticlePage() {
-  const whatsappHref = buildWhatsAppHref(article.whatsappMessage)
+  const emailHref = buildEmailHref(article.emailMessage)
 
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
@@ -50,7 +50,7 @@ export function SleepMachineChecksChinaArticlePage() {
                 analyticsLabel="Check sleep machine lots"
                 analyticsLocation="sleep_machine_article_hero"
                 className="hs-btn-primary min-h-12 px-6"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -226,7 +226,7 @@ export function SleepMachineChecksChinaArticlePage() {
             <h2 className="text-3xl font-extrabold">Make the hold or release scope explicit.</h2>
             <p className="mt-3 max-w-3xl text-base leading-7 text-white/80">Share the model, battery and cable identities, adapter inclusion policy, reviewed instructions, full reports, date codes, market versions and carton map. Huang Sourcing can scope a China-side comparison and document gaps before the balance-payment or pickup deadline.</p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-              <ContactAgentButton analyticsLabel="Check sleep machines before shipment" analyticsLocation="sleep_machine_article_final_cta" className="hs-btn-primary min-h-12 px-6" href={whatsappHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton>
+              <ContactAgentButton analyticsLabel="Check sleep machines before shipment" analyticsLocation="sleep_machine_article_final_cta" className="hs-btn-primary min-h-12 px-6" href={emailHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton>
               <Button asChild className="min-h-12 border-white/30 bg-white text-[var(--hs-navy)] hover:bg-white/90" size="lg" variant="outline"><Link href="/qc-inspection-china">View Inspection Service</Link></Button>
               <Button asChild className="min-h-12 border-white/30 bg-transparent text-white hover:bg-white/10" size="lg" variant="outline"><Link href="/free-china-sourcing-risk-check">Free Risk Check</Link></Button>
             </div>

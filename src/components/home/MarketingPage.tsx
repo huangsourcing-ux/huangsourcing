@@ -61,7 +61,7 @@ const singleServicePrices = [
 
 const leadFacts = [
   'Based in Shanghai, on site at factories when it matters',
-  'Works in English and Chinese, in writing and on calls',
+  'Works in English and Chinese, in writing by email',
   'The same contact from first sample to every reorder',
   'Paid only by you, never by suppliers',
 ]
@@ -88,7 +88,7 @@ export function MarketingPage() {
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
       <SiteHeader
         activePage="home"
-        topBanner="Based in Shanghai · China supply chain partner for studios and brands · Free 30-minute intro call"
+        topBanner="Based in Shanghai · China supply chain partner for studios and brands · Free first consultation by email"
       />
       <JsonLd data={homeJsonLd} />
 
@@ -117,7 +117,7 @@ export function MarketingPage() {
               />
             </div>
             <p className="mt-4 text-sm font-semibold leading-6 text-[var(--hs-muted)]">
-              Free 30-minute intro call · First project {firstProjectPrice.toLowerCase()} · No long-term contract
+              Replies within one business day · First project {firstProjectPrice.toLowerCase()} · No long-term contract
             </p>
             <div className="mt-8 grid max-w-2xl grid-cols-1 gap-3 border-y border-[var(--hs-border)] py-5 sm:grid-cols-3">
               {heroStats.map((stat) => (
@@ -449,8 +449,8 @@ export function MarketingPage() {
             <div className="relative">
               <h2 className="text-3xl font-extrabold tracking-tight">Tell us what you’re making.</h2>
               <p className="mt-3 max-w-2xl text-base leading-7 text-slate-300">
-                Share your product, suppliers and timeline. Agent Huang replies within
-                one business day with questions or a time for a short call.
+                Share your product, suppliers and timeline. Agent Huang replies by
+                email within one business day, usually with a few questions.
               </p>
             </div>
             <div className="relative mt-7 flex flex-col gap-3 sm:flex-row lg:mt-0 lg:shrink-0">
@@ -465,13 +465,13 @@ export function MarketingPage() {
                 </Link>
               </Button>
               <ContactAgentButton
-                analyticsLabel="Homepage final WhatsApp"
+                analyticsLabel="Homepage final email"
                 analyticsLocation="homepage_final_cta"
                 className="h-12 border-white/20 bg-transparent px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] hover:bg-white hover:text-[var(--hs-navy)]"
                 size="lg"
                 variant="outline"
               >
-                WhatsApp
+                Email Agent Huang
               </ContactAgentButton>
             </div>
           </Reveal>

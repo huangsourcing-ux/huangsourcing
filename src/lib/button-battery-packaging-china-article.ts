@@ -46,7 +46,7 @@ export const buttonBatteryPackagingChinaArticle = {
     'Use a two-part release gate: qualified specialists confirm which Reese’s Law, 16 CFR part 1263, packaging, labeling, and testing requirements apply; a China-side check then compares those approved references with the physical product, retail pack, loose or included batteries, manuals, cartons, and correction evidence. Hold release when either the legal reference or the shipment match is unclear.',
   primaryCta: { label: 'Check Battery Packaging Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side button or coin battery packaging check before shipment.
 

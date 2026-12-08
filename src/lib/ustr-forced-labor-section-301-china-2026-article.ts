@@ -97,7 +97,7 @@ export const ustrForcedLaborSection301ChinaArticle = {
     href: '#ustr-checklist',
     label: 'See Evidence Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side evidence check for USTR forced labor Section 301 proposal risk.
 

@@ -70,7 +70,7 @@ export const smokeCoAlarmChecksChinaArticle = {
     'Use three separate gates: importer-led product and market classification, qualified evidence for the exact alarm design, and buyer-side comparison of sampled production with approved references. A routine inspection can document identity, assembly, specified non-destructive functions, sound output under an agreed method, labels, packaging, quantities, and traceability. It cannot reproduce prescribed smoke or carbon monoxide response testing, certify compliance, or guarantee that an alarm will warn in a real emergency.',
   primaryCta: { label: 'Check Alarm Lots Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side smoke or CO alarm evidence and quality check before shipment.
 

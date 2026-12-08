@@ -99,7 +99,7 @@ export const euForcedLabourRegulationChinaArticle = {
     href: '#flr-checklist',
     label: 'See Evidence Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side EU Forced Labour Regulation supplier evidence check.
 

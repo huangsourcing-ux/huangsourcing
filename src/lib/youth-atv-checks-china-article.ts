@@ -70,7 +70,7 @@ export const youthAtvChecksChinaArticle = {
     'Use four connected gates: current market requirements, exact-model and age-category evidence, safe buyer-side comparison of sampled production, and traceable correction or release. Routine inspection can document identity, construction, visible workmanship, labels, accessories, limited static checks, quantities, and pack-out. It cannot certify an ATV, approve an action plan, prove prescribed braking or speed performance, validate rider suitability, or guarantee safe use.',
   primaryCta: { label: 'Check Youth ATVs Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side youth ATV evidence and quality check before shipment.
 

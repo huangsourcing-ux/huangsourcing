@@ -28,7 +28,7 @@ import {
   babyLoungerChecksChinaArticle,
   makeBabyLoungerChecksChinaArticleJsonLd,
 } from '@/lib/baby-lounger-checks-china-article'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 
 function BulletList({ items }: { items: string[] }) {
   return (
@@ -48,7 +48,7 @@ function BulletList({ items }: { items: string[] }) {
 
 export function BabyLoungerChecksChinaArticlePage() {
   const article = babyLoungerChecksChinaArticle
-  const whatsappHref = buildWhatsAppHref(article.whatsappMessage)
+  const emailHref = buildEmailHref(article.emailMessage)
 
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
@@ -85,7 +85,7 @@ export function BabyLoungerChecksChinaArticlePage() {
                 analyticsLabel={article.primaryCta.label}
                 analyticsLocation="baby_lounger_checks_china_article_hero"
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -598,7 +598,7 @@ export function BabyLoungerChecksChinaArticlePage() {
                   analyticsLabel="Check baby loungers before shipment"
                   analyticsLocation="baby_lounger_checks_china_article_final_cta"
                   className="hs-btn-primary min-h-12 px-6"
-                  href={whatsappHref}
+                  href={emailHref}
                   size="lg"
                   variant="default"
                 >

@@ -11,12 +11,12 @@ import {
   resourceGuideCategories,
 } from '@/lib/resource-guide-categories'
 import {
-  buildWhatsAppHref,
+  buildEmailHref,
   chinaSourcingServicesHref,
   resourceGuideHref,
 } from '@/lib/site-links'
 
-const riskCheckHref = buildWhatsAppHref(`Hi Agent Huang,
+const riskCheckHref = buildEmailHref(`Hi Agent Huang,
 
 I want a free sourcing risk check.
 

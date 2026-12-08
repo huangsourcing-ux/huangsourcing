@@ -99,7 +99,7 @@ export const euDeforestationRegulationChinaArticle = {
     href: '#eudr-checklist',
     label: 'See EUDR Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side EU Deforestation Regulation evidence check before payment or shipment.
 

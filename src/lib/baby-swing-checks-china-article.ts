@@ -65,7 +65,7 @@ export const babySwingChecksChinaArticle = {
     'Use three connected gates: importer-led classification and requirement review, qualified performance evidence for the exact swing, and a buyer-side comparison of sampled production with approved references. Routine inspection can document identity, visible construction, assembly, locks, restraints, workmanship, labels, quantities, and pack-out. It cannot reproduce mandatory stability, structural, folding, restraint, dynamic-load, or strap-accessibility tests, certify compliance, or guarantee safe use.',
   primaryCta: { label: 'Check Baby Swings Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side baby swing evidence and quality check before shipment.
 

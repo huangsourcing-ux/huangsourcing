@@ -30,7 +30,7 @@ import {
   sandFilledToyAsbestosChecksChinaArticle,
   makeSandFilledToyAsbestosChecksChinaArticleJsonLd,
 } from '@/lib/sand-filled-toy-asbestos-checks-china-article'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 
 function BulletList({ items }: { items: string[] }) {
   return (
@@ -50,7 +50,7 @@ function BulletList({ items }: { items: string[] }) {
 
 export function SandFilledToyAsbestosChecksChinaArticlePage() {
   const article = sandFilledToyAsbestosChecksChinaArticle
-  const whatsappHref = buildWhatsAppHref(article.whatsappMessage)
+  const emailHref = buildEmailHref(article.emailMessage)
 
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
@@ -87,7 +87,7 @@ export function SandFilledToyAsbestosChecksChinaArticlePage() {
                 analyticsLabel={article.primaryCta.label}
                 analyticsLocation="sand_filled_toy_asbestos_checks_china_article_hero"
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -629,7 +629,7 @@ export function SandFilledToyAsbestosChecksChinaArticlePage() {
                   analyticsLabel="Check sand-filled toys before shipment"
                   analyticsLocation="sand_filled_toy_asbestos_checks_china_article_final_cta"
                   className="hs-btn-primary min-h-12 px-6"
-                  href={whatsappHref}
+                  href={emailHref}
                   size="lg"
                   variant="default"
                 >

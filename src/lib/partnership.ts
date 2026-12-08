@@ -187,8 +187,8 @@ export type PartnershipStep = {
 
 export const partnershipSteps: PartnershipStep[] = [
   {
-    title: 'Intro call',
-    body: 'A 30-minute call about your product, suppliers and timeline. Free, with no obligation.',
+    title: 'Intro by email',
+    body: 'Tell us about your product, suppliers and timeline by email. Free, with no obligation.',
   },
   {
     title: 'First project',
@@ -317,17 +317,17 @@ export const partnershipFaqs: PartnershipFaq[] = [
   {
     question: 'Which products are not a good fit?',
     answer:
-      'We do not take on medical devices, drugs, supplements or other products that need specialist regulatory work. If your product needs a specialist, we will tell you on the first call.',
+      'We do not take on medical devices, drugs, supplements or other products that need specialist regulatory work. If your product needs a specialist, we will tell you in our first reply.',
   },
   {
     question: 'How do updates and time zones work?',
     answer:
-      'Updates are written in English, with photos and a shared tracker, so your team can read them on its own schedule. Calls can be booked in your morning or evening; China is on UTC+8.',
+      'Everything is in writing by email, in English, with photos and a shared tracker, so your team can read updates and reply on its own schedule. China is on UTC+8, and replies usually arrive within one business day.',
   },
 ]
 
 export const inquiryNextSteps = [
-  'Agent Huang replies within one business day, usually with a few questions or a time for a 30-minute call.',
-  'On the call, we look at your product, suppliers, timeline and what is not working today.',
+  'Agent Huang replies by email within one business day, usually with a few questions.',
+  'Over email, we go through your product, suppliers, timeline and what is not working today.',
   'If there is a fit, you get a short written proposal for a first project, with scope, deliverables and price.',
 ]

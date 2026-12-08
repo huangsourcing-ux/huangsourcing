@@ -1,12 +1,11 @@
 'use client'
 
-import { CheckCircle2, ShieldCheck, X } from 'lucide-react'
+import { CheckCircle2, Mail, ShieldCheck, X } from 'lucide-react'
 import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
 
-import { WhatsAppIcon } from '@/components/site/SocialLinks'
-import { trackWhatsAppClick } from '@/lib/analytics'
-import { freeRiskCheckWhatsAppHref } from '@/lib/site-links'
+import { trackEmailClick } from '@/lib/analytics'
+import { businessEmail, freeRiskCheckEmailHref } from '@/lib/site-links'
 
 const dismissKey = 'huang-sourcing-free-risk-check-dismissed-v1'
 const offerItems = ['Supplier link review', 'Risk flags', 'Next-step recommendation'] as const
@@ -151,18 +150,17 @@ function FreeRiskCheckPrompt() {
 
         <a
           className="hs-btn-primary mx-3 mb-3 inline-flex h-10 w-[calc(100%-1.5rem)] items-center justify-center gap-2 px-3 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--hs-accent)] focus-visible:ring-offset-2"
-          href={freeRiskCheckWhatsAppHref}
+          href={freeRiskCheckEmailHref}
           onClick={() =>
-            trackWhatsAppClick({
-              ctaLabel: 'Start Free on WhatsApp',
+            trackEmailClick({
+              ctaLabel: 'Start Free by Email',
               ctaLocation: 'free_risk_check_prompt_mobile',
+              email: businessEmail,
             })
           }
-          rel="noreferrer"
-          target="_blank"
         >
-          <WhatsAppIcon className="size-4 shrink-0" />
-          Start Free on WhatsApp
+          <Mail className="size-4 shrink-0" aria-hidden />
+          Start Free by Email
         </a>
       </div>
 
@@ -205,18 +203,17 @@ function FreeRiskCheckPrompt() {
 
             <a
               className="hs-btn-primary mt-3 inline-flex h-9 w-full items-center justify-center gap-2 px-3 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--hs-accent)] focus-visible:ring-offset-2 sm:w-auto"
-              href={freeRiskCheckWhatsAppHref}
+              href={freeRiskCheckEmailHref}
               onClick={() =>
-                trackWhatsAppClick({
-                  ctaLabel: 'Start Free on WhatsApp',
+                trackEmailClick({
+                  ctaLabel: 'Start Free by Email',
                   ctaLocation: 'free_risk_check_prompt',
+                  email: businessEmail,
                 })
               }
-              rel="noreferrer"
-              target="_blank"
             >
-              <WhatsAppIcon className="size-4 shrink-0" />
-              Start Free on WhatsApp
+              <Mail className="size-4 shrink-0" aria-hidden />
+              Start Free by Email
             </a>
           </div>
         </div>

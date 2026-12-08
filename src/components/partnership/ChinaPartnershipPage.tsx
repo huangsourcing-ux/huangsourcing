@@ -2,7 +2,6 @@ import { ArrowRight, Check, Mail } from 'lucide-react'
 import Link from 'next/link'
 
 import { TrackedEmailLink } from '@/components/analytics/TrackedEmailLink'
-import { ContactAgentButton } from '@/components/home/ContactAgentButton'
 import {
   BuyerSidePrinciplesGrid,
   EngagementModelCards,
@@ -143,7 +142,7 @@ export function ChinaPartnershipPage() {
           <SectionIntro
             body="Trust is earned on real work. We start with one clearly scoped project, and you decide whether to continue."
             eyebrow="How we start"
-            title="From first call to ongoing operations."
+            title="From first email to ongoing operations."
           />
           <div className="mt-9">
             <PartnershipStepsList />
@@ -241,16 +240,8 @@ export function ChinaPartnershipPage() {
               <InquiryNextSteps />
             </div>
             <div className="mt-8 rounded-lg border border-[var(--hs-border)] bg-white p-5 shadow-[var(--hs-shadow-sm)]">
-              <p className="text-sm font-extrabold text-[var(--hs-text)]">Prefer to talk directly?</p>
+              <p className="text-sm font-extrabold text-[var(--hs-text)]">Prefer to email directly?</p>
               <div className="mt-3 flex flex-col gap-2 sm:flex-row">
-                <ContactAgentButton
-                  analyticsLabel="Partnership page WhatsApp"
-                  analyticsLocation="partnership_page_discuss"
-                  className="h-11 rounded-md bg-[#1f7a4d] px-4 text-sm font-extrabold text-white hover:bg-[#17643e]"
-                  variant="default"
-                >
-                  WhatsApp
-                </ContactAgentButton>
                 <Button
                   asChild
                   className="h-11 rounded-md border-[var(--hs-border)] bg-white px-4 text-sm font-extrabold text-[var(--hs-text)] hover:border-[var(--hs-accent)] hover:text-[var(--hs-accent-strong)]"

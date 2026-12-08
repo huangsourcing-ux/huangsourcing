@@ -64,7 +64,7 @@ export const ceilingFanChecksChinaArticle = {
     'Use three linked gates: responsible-party review of destination requirements, qualified evidence for the exact fan, and a buyer-side comparison of sampled production with controlled references. Routine inspection can document identity, visible blade-to-flywheel interfaces, hardware, assembly, workmanship, labels, quantities, and pack-out. It cannot prove engineering adequacy, reproduce endurance or abnormal-condition testing, certify compliance, or guarantee that a rotating assembly will remain secure in service.',
   primaryCta: { label: 'Check Ceiling Fans Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side ceiling fan evidence and quality check before shipment.
 

@@ -74,7 +74,7 @@ export const chinaSamplesUsCustomsArticle = {
     href: '#decision-table',
     label: 'See Shipping Decisions',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need help receiving and consolidating China supplier samples for U.S. shipment.
 

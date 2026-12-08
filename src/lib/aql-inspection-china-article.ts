@@ -51,7 +51,7 @@ export const aqlInspectionChinaArticle = {
     href: '#worked-example',
     label: 'See Worked Example',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need an AQL inspection in China before shipment.
 

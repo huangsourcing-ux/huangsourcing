@@ -44,7 +44,7 @@ export const handbagChemicalChecksChinaArticle = {
     href: "#release-checklist",
     label: "See Release Checklist"
   },
-  whatsappMessage: "Hi Agent Huang,\n\nI need a China-side handbag material and shipment evidence check.\n\nDestination and importer:\nStyles, colorways, quantities and factory:\nMaterial/component list and approved references:\nComplete chemical reports and sample identities:\nMaterial changes, production lots and carton map:\nPacking status and payment or pickup deadline:\n",
+  emailMessage: "Hi Agent Huang,\n\nI need a China-side handbag material and shipment evidence check.\n\nDestination and importer:\nStyles, colorways, quantities and factory:\nMaterial/component list and approved references:\nComplete chemical reports and sample identities:\nMaterial changes, production lots and carton map:\nPacking status and payment or pickup deadline:\n",
   quickChecks: [
     "List destination, intended users, handbag style, colorway, quantity, factory, production lot, and carton range.",
     "Map the outer material, coating, lining, handles, straps, trims, and other components to controlled material references.",

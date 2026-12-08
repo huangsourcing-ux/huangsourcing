@@ -58,7 +58,7 @@ export const rechargeableHandWarmerChecksChinaArticle = {
     'Use four separate gates: qualified product-safety and battery review, buyer-side comparison of sampled finished goods with approved references, importer or marketplace compliance review, and dangerous-goods transport approval. A China-side inspection can document identity, visible construction, controls, basic buyer-approved observations, labels, quantities, and pack-out. It cannot safely improvise abuse, short-circuit, overcharge, thermal-runaway, endurance, fire, or transport testing, certify the product, or guarantee future battery performance.',
   primaryCta: { label: 'Check Hand Warmers Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side rechargeable hand warmer evidence and quality check before shipment.
 

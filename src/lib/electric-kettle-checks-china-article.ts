@@ -61,7 +61,7 @@ export const electricKettleChecksChinaArticle = {
     'Use three separate gates: qualified product-safety and test-scope review, buyer-side comparison of sampled finished goods with the approved model, and importer or marketplace compliance review. A China-side inspection can document identity, lid and handle construction, visible venting, assembly, ratings, plug and cord, markings, instructions, packaging, quantities, and low-risk buyer-approved observations. It cannot safely improvise pressure, steam-release, abnormal-operation, electrical, endurance, food-contact, or burn-hazard testing, certify the product, or guarantee that hot liquid will never escape.',
   primaryCta: { label: 'Check Kettles Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side electric kettle evidence and quality check before shipment.
 

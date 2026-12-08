@@ -76,7 +76,7 @@ export const supplierVerificationChinaLimitsArticle = {
     href: '#proof-matrix',
     label: 'See proof limits',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need help understanding what supplier verification can and cannot prove for my China supplier.
 

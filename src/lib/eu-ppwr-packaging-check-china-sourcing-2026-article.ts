@@ -43,7 +43,7 @@ export const euPpwrPackagingCheckChinaArticle = {
     href: "#ppwr-checklist",
     label: "See PPWR Checklist"
   },
-  whatsappMessage: "Hi Agent Huang,\n\nI need a China-side EU PPWR packaging evidence check before shipment.\n\nProduct / SKU count:\nEU destination country or marketplace:\nSupplier / factory location:\nOrder quantity / cartons:\nApproved packaging files:\nMaterial, label, or declaration files:\nPayment or pickup deadline:\n",
+  emailMessage: "Hi Agent Huang,\n\nI need a China-side EU PPWR packaging evidence check before shipment.\n\nProduct / SKU count:\nEU destination country or marketplace:\nSupplier / factory location:\nOrder quantity / cartons:\nApproved packaging files:\nMaterial, label, or declaration files:\nPayment or pickup deadline:\n",
   tableOfContents: [
     {
       href: "#quick-answer",
