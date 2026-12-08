@@ -41,6 +41,13 @@ type QuoteSentEvent = {
   source?: string
 }
 
+type PartnershipInquirySubmitEvent = {
+  engagement: string
+  formLocation: string
+  helpAreaCount: number
+  orderSize?: string
+}
+
 type BookingPaidEvent = {
   bookingId?: string
   currency?: string
@@ -67,6 +74,7 @@ export const analyticsEvents = {
   clickEmail: 'click_email',
   clickWhatsApp: 'click_whatsapp',
   downloadSampleReport: 'download_sample_report',
+  generateLead: 'generate_lead',
   quoteSent: 'quote_sent',
   riskCheckFormOpen: 'risk_check_form_open',
   riskCheckSubmit: 'risk_check_submit',
@@ -201,5 +209,23 @@ export function trackBookingPaid({
     currency,
     source,
     value,
+  })
+}
+
+/**
+ * GA4 recommended lead event, so it can be marked as a key event in GA4.
+ */
+export function trackPartnershipInquirySubmit({
+  engagement,
+  formLocation,
+  helpAreaCount,
+  orderSize,
+}: PartnershipInquirySubmitEvent) {
+  trackEvent(analyticsEvents.generateLead, {
+    lead_source: 'partnership_inquiry',
+    form_location: formLocation,
+    engagement,
+    help_area_count: helpAreaCount,
+    order_size: orderSize,
   })
 }

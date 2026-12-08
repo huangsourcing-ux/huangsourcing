@@ -2,8 +2,12 @@ import type { Metadata } from 'next'
 
 import { ChinaSourcingServicesPage } from '@/components/services/ChinaSourcingServicesPage'
 import { JsonLd } from '@/components/seo/JsonLd'
+import { makeEngagementModelOffers } from '@/lib/partnership-pricing'
 import { servicePricingBySlug } from '@/lib/service-pricing'
-import { chinaSourcingServicesHref } from '@/lib/site-links'
+import {
+  chinaSourcingPartnerHref,
+  chinaSourcingServicesHref,
+} from '@/lib/site-links'
 import { getAbsoluteUrl } from '@/lib/site-url'
 import {
   makeServiceJsonLd,
@@ -12,7 +16,7 @@ import {
 
 const title = 'China Sourcing Services'
 const description =
-  'Compare Huang Sourcing services by procurement stage and buyer type, from free sourcing risk checks to supplier verification, QC inspection, pre-shipment inspection, Amazon FBA prep, and sample consolidation.'
+  'China-side services for studios and brands, grouped into sourcing and product development, quality and supplier operations, and logistics coordination. Work with us as an ongoing partner or book supplier verification, QC inspection, pre-shipment inspection, sample consolidation or Amazon FBA prep on its own.'
 
 type ServiceOverviewJsonLdItem = {
   description: string
@@ -24,16 +28,11 @@ type ServiceOverviewJsonLdItem = {
 
 const serviceOverviewJsonLdItems: ServiceOverviewJsonLdItem[] = [
   {
-    name: 'Free Sourcing Risk Check',
-    href: '/free-china-sourcing-risk-check',
+    name: 'China Supply Chain Partnership',
+    href: chinaSourcingPartnerHref,
     description:
-      'A free first-pass review of supplier, product, payment, and shipment-stage risk before choosing a paid China-side service.',
-    offers: {
-      '@type': 'Offer',
-      price: '0',
-      priceCurrency: 'USD',
-      url: getAbsoluteUrl('/free-china-sourcing-risk-check'),
-    },
+      'Ongoing buyer-side supply chain partner in China for studios and brands: supplier search and management, purchase order follow-up, QC inspection, stock and reorder tracking, and shipping coordination, billed per project, as prepaid hours or monthly.',
+    offers: makeEngagementModelOffers(`${chinaSourcingPartnerHref}#pricing`),
   },
   {
     name: 'Supplier Verification China',
@@ -83,7 +82,7 @@ export const metadata: Metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Huang Sourcing China sourcing services overview',
+        alt: 'Huang Sourcing China-side services for studios and brands',
       },
     ],
   },

@@ -8,6 +8,9 @@ import { companyDetails } from '@/lib/company-details'
 import {
   businessEmail,
   chinaSourcingInspectionPricingHref,
+  chinaSourcingPartnerHref,
+  chinaSourcingServicesHref,
+  contactHref,
   linkedInProfileDisplay,
   privacyConfidentialityHref,
   refundPolicyHref,
@@ -24,15 +27,19 @@ type FooterLink = {
 }
 
 const footerServices: FooterLink[] = [
+  { href: chinaSourcingPartnerHref, title: 'China Partnership' },
+  { href: chinaSourcingServicesHref, title: 'All Services' },
+  { href: chinaSourcingInspectionPricingHref, title: 'Pricing' },
   { href: '/supplier-verification-china', title: 'Supplier Verification' },
   { href: '/qc-inspection-china', title: 'QC Inspection' },
   { href: '/china-pre-shipment-inspection', title: 'Pre-Shipment Inspection' },
-  { href: '/amazon-fba-prep-china', title: 'Amazon FBA Prep' },
   { href: '/sample-consolidation-china', title: 'Sample Consolidation' },
-  { href: chinaSourcingInspectionPricingHref, title: 'Pricing' },
+  { href: '/amazon-fba-prep-china', title: 'Amazon FBA Prep' },
 ]
 
 const footerResources: FooterLink[] = [
+  { href: '/about', title: 'About Agent Huang' },
+  { href: contactHref, title: 'Contact' },
   { href: resourceGuideHref, title: 'China Sourcing Risk Guides' },
   { href: sampleReportPageHref, title: 'Sample Inspection Report' },
   { href: privacyConfidentialityHref, title: 'Privacy Policy' },
@@ -97,17 +104,16 @@ function SiteFooter() {
               {companyDetails.displayName}
             </p>
             <p className="mt-1.5 text-sm leading-5 text-[#5F6673]">
-              Independent China-side sourcing support before payment, pickup, or
-              shipment.
+              Buyer-side China supply chain partner for studios and brands.
             </p>
             <p className="mt-1.5 text-sm leading-5 text-[#7A818C]">
-              Supplier verification · QC inspection · shipment prep
+              Sourcing · Purchase orders · QC · Stock & reorders · Shipping coordination
             </p>
             <p className="mt-2 text-sm font-semibold leading-5 text-[#1F2933]">
-              Buyer-aligned · Evidence-first · No supplier-paid recommendations
+              Buyer-aligned · Evidence-first · No supplier commissions
             </p>
             <div className="mt-2 space-y-0.5 text-xs font-medium leading-5 text-[#7A818C]">
-              <p>UK registered company. China-side execution.</p>
+              <p>UK registered company. Based in Shanghai.</p>
             </div>
           </section>
 
@@ -136,7 +142,7 @@ function SiteFooter() {
           </section>
 
           <section aria-labelledby="footer-services">
-            <FooterHeading id="footer-services">Services</FooterHeading>
+            <FooterHeading id="footer-services">Work with us</FooterHeading>
             <FooterLinkList links={footerServices} />
           </section>
 
@@ -156,8 +162,8 @@ function SiteFooter() {
             <p>Registered in England and Wales. Company No. 17241958.</p>
           </div>
           <p className="max-w-4xl">
-            We do not promise zero risk; we help buyers document visible risks
-            before payment, pickup, or shipment.
+            We do not promise zero risk; we help studios and brands document
+            visible risks before payment, pickup, or shipment.
           </p>
         </div>
       </div>

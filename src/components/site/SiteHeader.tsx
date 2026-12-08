@@ -4,25 +4,22 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 
-import { RiskCheckLeadCapture } from '@/components/risk-check/RiskCheckLeadCapture'
 import { MobileSiteNav } from '@/components/site/MobileSiteNav'
-import { en } from '@/content/en'
-import {
-  chinaSourcingServicesHref,
-  resourceGuideHref,
-  sampleReportPageHref,
-} from '@/lib/site-links'
+import { type SiteActivePage, siteNavLinks } from '@/components/site/site-nav'
 import { Button } from '@/components/ui/button'
+import { en } from '@/content/en'
+import { contactHref } from '@/lib/site-links'
 import { cn } from '@/lib/utils'
 
 type SiteHeaderProps = {
   topBanner: string | null
-  activePage: 'home' | 'about' | 'service' | 'resources' | 'contact'
+  activePage: SiteActivePage
 }
 
 const nav = en.Nav
+
 const navLinkClassName =
-  'inline-flex h-10 items-center rounded-md px-2 text-sm font-semibold transition-all hover:bg-[var(--hs-accent-soft)] hover:text-[var(--hs-accent-strong)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--hs-accent)] focus-visible:ring-offset-2 active:scale-[0.98]'
+  'inline-flex h-10 items-center rounded-md px-2 text-sm font-semibold transition-all hover:bg-[var(--hs-accent-soft)] hover:text-[var(--hs-accent-strong)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--hs-accent)] focus-visible:ring-offset-2 active:scale-[0.98] xl:px-3'
 
 export function SiteHeader({ topBanner, activePage }: SiteHeaderProps) {
   const [hasScrolled, setHasScrolled] = useState(false)
@@ -71,50 +68,27 @@ export function SiteHeader({ topBanner, activePage }: SiteHeaderProps) {
               <span className="hidden text-xs font-medium text-[var(--hs-muted)] md:block">{nav.tagline}</span>
             </div>
           </Link>
-          <nav className="hidden items-center gap-1 lg:flex lg:gap-2">
-            <Link
-              className={cn(
-                navLinkClassName,
-                activePage === 'about' ? 'text-[var(--hs-accent-strong)]' : 'text-[var(--hs-muted)]',
-              )}
-              href="/about"
-            >
-              {nav.about}
-            </Link>
-            <Link
-              className={cn(
-                navLinkClassName,
-                activePage === 'service' ? 'text-[var(--hs-accent-strong)]' : 'text-[var(--hs-muted)]',
-              )}
-              href={chinaSourcingServicesHref}
-            >
-              {nav.services}
-            </Link>
-            <Link
-              className={cn(
-                navLinkClassName,
-                activePage === 'resources' ? 'text-[var(--hs-accent-strong)]' : 'text-[var(--hs-muted)]',
-              )}
-              href={resourceGuideHref}
-            >
-              {nav.resources}
-            </Link>
+          <nav aria-label="Main navigation" className="hidden items-center gap-0.5 lg:flex xl:gap-1">
+            {siteNavLinks.map((link) => (
+              <Link
+                aria-current={activePage === link.page ? 'page' : undefined}
+                className={cn(
+                  navLinkClassName,
+                  activePage === link.page ? 'text-[var(--hs-accent-strong)]' : 'text-[var(--hs-muted)]',
+                )}
+                href={link.href}
+                key={link.href}
+              >
+                {link.label}
+              </Link>
+            ))}
             <Button
               asChild
-              className="h-10 border-[var(--hs-border)] bg-white px-4 font-extrabold text-[var(--hs-text)] shadow-[var(--hs-shadow-sm)] hover:border-[var(--hs-accent)] hover:bg-[var(--hs-accent-soft)] hover:text-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)] active:scale-[0.98]"
+              className="ml-2 h-10 rounded-md bg-[var(--hs-accent)] px-4 text-sm font-extrabold text-white shadow-[0_10px_24px_rgba(200,61,50,0.22)] transition-all hover:bg-[var(--hs-accent-strong)] hover:shadow-[0_14px_30px_rgba(200,61,50,0.28)] active:scale-[0.98]"
               size="sm"
-              variant="outline"
             >
-              <Link href={sampleReportPageHref}>{nav.sampleReport}</Link>
+              <Link href={contactHref}>{nav.cta}</Link>
             </Button>
-            <RiskCheckLeadCapture
-              buttonClassName="h-10 rounded-md bg-[#1f7a4d] px-4 text-sm font-extrabold text-white shadow-[0_10px_24px_rgba(31,122,77,0.22)] transition-all hover:bg-[#17643e] hover:shadow-[0_14px_30px_rgba(31,122,77,0.28)] active:scale-[0.98]"
-              buttonSize="sm"
-              buttonVariant="default"
-              triggerName="site_header"
-            >
-              {nav.riskCheckCta}
-            </RiskCheckLeadCapture>
           </nav>
           <MobileSiteNav activePage={activePage} />
         </div>

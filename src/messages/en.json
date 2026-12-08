@@ -1,538 +1,145 @@
 {
   "Meta": {
-    "title": "Huang Sourcing | China Sourcing, Supplier Verification & QC Inspection",
-    "description": "Huang Sourcing helps overseas buyers find suppliers, verify factories, inspect products, consolidate samples, and prepare shipments in China before money is sent or goods leave the factory."
+    "title": "Huang Sourcing | China Supply Chain Partner for Studios & Brands",
+    "description": "Huang Sourcing is a buyer-side supply chain partner in China for studios and brands: sourcing and supplier management, purchase order follow-up, QC inspection, stock and reorder tracking, and shipping coordination, from Shanghai and paid only by you."
   },
   "Nav": {
     "brand": "Huang Sourcing",
-    "tagline": "Agent Huang · China-side sourcing partner",
-    "about": "About",
-    "roadmap": "Process",
-    "trust": "Trust",
+    "tagline": "China supply chain partner for studios & brands",
+    "partnership": "Partnership",
     "services": "Services",
+    "pricing": "Pricing",
+    "about": "About",
     "resources": "Resources",
-    "reviews": "Reviews",
-    "sampleReport": "Sample report",
-    "bookFrom299": "Talk to Agent Huang",
-    "contact": "Talk to Agent Huang",
-    "riskCheckCta": "Get Free Risk Check"
-  },
-  "Home": {
-    "announcement": "China-side sourcing, supplier checks, QC inspection, and shipment prep — aligned with the buyer.",
-    "localTeamLine": "Agent Huang works for the buyer, not the factory.",
-    "g2": {
-      "jumpTo": "Jump to",
-      "starsRated": "Rated 5 out of 5"
-    },
-    "hero": {
-      "badge": "Sourcing · Supplier verification · QC inspection · Sample consolidation · FBA prep",
-      "title": "Buyer-side China sourcing support before payment, pickup, or shipment.",
-      "subtitle": "Supplier verification, QC inspection, sample consolidation, Amazon FBA prep, and pre-shipment checks for overseas buyers sourcing from China.",
-      "searchPrefix": "I need",
-      "searchExample": "a factory audit in Shenzhen before I wire 30% deposit — can you be there this week?",
-      "searchNote": "That is a real first message. Free triage → paid onsite when you are ready.",
-      "heroCtaPrimary": "Get a Free Sourcing Risk Check",
-      "heroCtaSecondary": "View Sample Report",
-      "imageAlt": "Factory floor — on-site evidence for your report",
-      "heroPanelBuyer": "Buyer satisfaction",
-      "rating": "4.9 / 5",
-      "ratingSub": "From direct buyer feedback (sample)",
-      "onTheFloor": "On the floor",
-      "onTheFloorSub": "Real photos, AQL logic, fail/pass you can show your bank."
-    },
-    "services": {
-      "title": "Choose your current sourcing risk point.",
-      "lead": "You do not need to know the service category first. Pick the stage before your next deposit, supplier decision, balance payment, pickup, or FBA shipment.",
-      "pricingNote": "Updated pricing · USD · + freight or custom where noted",
-      "entry": {
-        "heading": "The entry — free + verification",
-        "lead": "Most buyers start with a 10-minute sanity check, then go onsite before real money moves."
-      },
-      "roadmap": {
-        "heading": "The roadmap",
-        "lead": "Sourcing → samples → QC on the line → logistics & FBA. Four modules, one relationship — your team on the ground, not the factory’s."
-      },
-      "stages": {
-        "heading": "Then: samples, QC & e-com / FBA",
-        "lead": "When you are past the first supplier list, the real work is consolidation, in-line control, and getting shelf-ready without a second project manager. Again:"
-      }
-    },
-    "scope": {
-      "badge": "Clear buyer-side boundaries",
-      "title": "What we help you check, and what we do not promise.",
-      "lead": "Huang Sourcing reduces sourcing uncertainty with practical China-side evidence, while keeping the limits of each check clear before you decide.",
-      "checksTitle": "What we help you check",
-      "checks": [
-        "Supplier identity and factory/trader signals",
-        "Product condition and visible defects",
-        "Packaging, labels, carton marks, FNSKU",
-        "Shipment readiness before balance payment or pickup",
-        "Practical next steps based on photo evidence"
-      ],
-      "limitsTitle": "What we do not promise",
-      "limits": [
-        "We do not promise zero risk",
-        "We do not replace lab testing",
-        "We do not replace legal due diligence",
-        "We do not work as a supplier-side sales agent"
-      ]
-    },
-    "freeCard": {
-      "badge": "Start here — free",
-      "satisfaction": "Satisfaction — we earn the next step",
-      "includedHeading": "What's included",
-      "whyFreeHeading": "Why it's free"
-    },
-    "paidModuleUi": {
-      "recommendedBadge": "Recommended first paid step",
-      "coreGateBadge": "Core gate — QC",
-      "whenToUse": "When to use it",
-      "featuredSub": "Where most importers start paying for peace of mind",
-      "getQuote": "Get a custom quote"
-    },
-    "g2Pills": [
-      {
-        "label": "Free plan",
-        "href": "#entry"
-      },
-      {
-        "label": "Verification $249",
-        "href": "#entry"
-      },
-      {
-        "label": "Samples $99+",
-        "href": "#stages-234"
-      },
-      {
-        "label": "QC $299",
-        "href": "#stages-234"
-      },
-      {
-        "label": "FBA & logistics",
-        "href": "#stages-234"
-      }
-    ],
-    "processSteps": [
-      {
-        "step": "01",
-        "label": "Sourcing & verification",
-        "detail": "Backstop bad actors · negotiate with leverage"
-      },
-      {
-        "step": "02",
-        "label": "Sample consolidation",
-        "detail": "One hub · unbox · compare before you order big"
-      },
-      {
-        "step": "03",
-        "label": "QC & line control",
-        "detail": "AQL · timelines · on-floor disputes"
-      },
-      {
-        "step": "04",
-        "label": "E-com & FBA",
-        "detail": "Prep · DDP · private label"
-      }
-    ],
-    "heroStats": [
-      {
-        "value": "10+ yrs",
-        "sub": "China supply-chain experience"
-      },
-      {
-        "value": "24h",
-        "sub": "Standard reply target"
-      },
-      {
-        "value": "Buyer-aligned",
-        "sub": "Paid by buyers, not suppliers."
-      },
-      {
-        "value": "100%",
-        "sub": "Client-paid = client-first"
-      }
-    ],
-    "freeInsider": {
-      "title": "Free first sourcing check",
-      "slogan": "A practical first read from Agent Huang on the China side.",
-      "priceLine": "Free",
-      "whyFree": "I've spent 10 years in the system, and I'm tired of seeing honest Western buyers getting scammed or frustrated. I want to build a relationship first. If I can save you from a bad deal with a 10-minute chat, I've done my job as a friend. If you need me for an on-site audit later, you know where to find me.",
-      "included": [
-        {
-          "title": "Quick Factory Check",
-          "body": "Send me a link or a name; I will tell you if they look like a real factory or a \"bedroom\" trader in 5 minutes."
-        },
-        {
-          "title": "Cultural & Business Translator",
-          "body": "Confused by a factory's \"vague\" reply? I translate the real meaning behind their Chinese business talk."
-        },
-        {
-          "title": "General Sourcing Advice",
-          "body": "Tips on shipping, local holidays, or market trends. No strings attached."
-        }
-      ]
-    },
-    "contactAgentCta": "Talk to Agent Huang",
-    "paidModules": [
-      {
-        "id": "sourcing-verification",
-        "title": "Strategic Sourcing & Verification",
-        "integrator": "Supplier due diligence + price negotiation on the ground.",
-        "focus": "Find the right supplier, get the right price — before you send real money.",
-        "price": "$249",
-        "unit": "/ audit",
-        "whenToBook": "Before you lock terms or pay a large deposit to a new vendor.",
-        "isEntry": true,
-        "isFeatured": false,
-        "bullets": [
-          {
-            "title": "Real-world Verification",
-            "body": "I don't trust Alibaba photos. I go onsite to verify their actual production capacity and legal DNA."
-          },
-          {
-            "title": "Price Negotiation",
-            "body": "Using local knowledge and native language to cut through middleman markups and secure the best MOQs for you."
-          },
-          {
-            "title": "Factory vs. Trader",
-            "body": "I expose \"bedroom\" trading companies posing as mega-factories."
-          }
-        ]
-      },
-      {
-        "id": "sample-consolidation",
-        "title": "Smart Sample Consolidation",
-        "integrator": "Inbound sample hub + unboxing + shortlist.",
-        "focus": "Save on freight, kill bad samples early.",
-        "price": "$99",
-        "unit": "+ freight · (or per item — ask for a batch quote)",
-        "whenToBook": "When you are comparing 2+ suppliers and shipping samples from China is bleeding your margin.",
-        "isEntry": false,
-        "isFeatured": false,
-        "bullets": [
-          {
-            "title": "70% Logistics Saving",
-            "body": "Send 5 factory samples to my hub. I combine them into ONE parcel to slash your international freight costs."
-          },
-          {
-            "title": "Unboxing Reviews",
-            "body": "High-res video reviews of every sample before they leave China. If it's trash, we kill it early."
-          },
-          {
-            "title": "Quality Comparison",
-            "body": "Side-by-side analysis to help you pick the winning supplier faster."
-          }
-        ]
-      },
-      {
-        "id": "professional-qc",
-        "title": "Professional Quality Control (QC)",
-        "integrator": "Pre-shipment inspection + line monitoring + on-site dispute handling.",
-        "focus": "Reject bad goods, reject silent delays — before the 70% balance.",
-        "price": "$299",
-        "unit": "/ inspector day · China-wide",
-        "whenToBook": "Before final payment and before goods leave your supplier — every serious PO should pass this gate.",
-        "isEntry": false,
-        "isFeatured": true,
-        "bullets": [
-          {
-            "title": "On-site AQL Inspection",
-            "body": "Full check on functionality, packaging, and quantities before you pay the final 70%."
-          },
-          {
-            "title": "Timeline Monitoring",
-            "body": "I'm the \"headache\" the factory fears. I monitor production lines so they don't miss your shipping date."
-          },
-          {
-            "title": "Dispute Resolution",
-            "body": "If issues are found, I handle the rework negotiation on the factory floor, so you don't have to argue across the ocean."
-          }
-        ]
-      },
-      {
-        "id": "ecom-fba",
-        "title": "E-com Logistics & FBA Prep",
-        "integrator": "FBA prep + consolidated export + private label touches.",
-        "focus": "Shelf-ready, compliant, and branded — without a second project manager.",
-        "price": "Custom",
-        "unit": "quote (volume-based)",
-        "whenToBook": "When the PO is done and you need China-side prep + door delivery — tell me volume and channels.",
-        "isEntry": false,
-        "isFeatured": false,
-        "bullets": [
-          {
-            "title": "FBA Compliance",
-            "body": "Labeling, bagging, and palletizing that meets strict Amazon / Walmart requirements."
-          },
-          {
-            "title": "Global DDP Shipping",
-            "body": "Sea, air, or rail. We handle customs and taxes so your goods arrive shelf-ready."
-          },
-          {
-            "title": "Private Labeling",
-            "body": "Custom inserts, thank-you cards, and branded packaging to build your moat."
-          }
-        ]
-      }
-    ],
-    "trustPillars": [
-      {
-        "iconKey": "shield",
-        "title": "You pay. I work for you.",
-        "body": "Paid by buyers, not suppliers. The invoice is between you and Huang Sourcing."
-      },
-      {
-        "iconKey": "ban",
-        "title": "Buyer-side alignment",
-        "body": "Supplier incentives do not decide the recommendation. Evidence, risk flags, and buyer next steps do."
-      },
-      {
-        "iconKey": "fileDown",
-        "title": "Evidence you can use",
-        "body": "Photos, line status, and AQL logic you can forward to your CEO, bank, or lawyer."
-      },
-      {
-        "iconKey": "clock",
-        "title": "Fast, flat terms",
-        "body": "Published prices. 24-hour reporting on standard inspections so you can decide before the wire."
-      }
-    ],
-    "comparisonItems": [
-      {
-        "iconKey": "xCircle",
-        "label": "Big inspection brands",
-        "text": "Tick-box reports from people who don't understand your product or margin.",
-        "tone": "negative"
-      },
-      {
-        "iconKey": "triangleAlert",
-        "label": "\"Free\" sourcing agents",
-        "text": "Supplier-side intermediaries may avoid surfacing defects that hurt supplier interests.",
-        "tone": "negative"
-      },
-      {
-        "iconKey": "checkCircle2",
-        "label": "Huang Sourcing — Agent Huang",
-        "text": "10 years in supply-chain systems. Paid only by you. I report what risks your money — not what makes the supplier happy.",
-        "tone": "positive"
-      }
-    ],
-    "integrity": {
-      "badge": "Trust & integrity",
-      "title": "Paid by the buyer. Not by the factory.",
-      "lead": "Some platforms earn money from supplier exposure. Huang Sourcing is different: our service fee comes from the buyer, so recommendations stay aligned with your order."
-    },
-    "compareStrip": {
-      "title": "Buyer-aligned sourcing support",
-      "lead": "The service fee comes from the buyer, so recommendations stay aligned with your order."
-    },
-    "people": {
-      "title": "Talk to Agent Huang before you send money.",
-      "body": "I work on the China side for overseas buyers who need someone to check suppliers, compare quotes, inspect products, and communicate with factories before they commit.",
-      "imageAlt": "Your own photo: coffee, city street, Dongguan or Shenzhen"
-    },
-    "proof": {
-      "title": "Buyer feedback from practical cases.",
-      "lead": "Short, specific outcomes from buyers who needed supplier checks, sample comparison, or pre-shipment evidence.",
-      "verified": "Verified",
-      "channel": "WhatsApp / email"
-    },
-    "proofCards": [
-      {
-        "name": "U.S. Amazon seller",
-        "country": "United States",
-        "flag": "🇺🇸",
-        "category": "Home hardware",
-        "orderScope": "~3,200 units · <$20k balance",
-        "message": "Agent Huang checked packaging and carton-label photos before we paid the balance. One carton label was wrong, so we asked the supplier to fix it before pickup.",
-        "result": "Balance payment protected"
-      },
-      {
-        "name": "EU ecommerce importer",
-        "country": "Germany",
-        "flag": "🇩🇪",
-        "category": "Consumer electronics accessories",
-        "orderScope": "38 cartons · 1,450 pcs",
-        "message": "The factory said the order was ready for pickup. The onsite check showed missing cartons and mixed labels, so we delayed collection until the count matched the packing list.",
-        "result": "Delay caught before pickup"
-      },
-      {
-        "name": "Australian private-label buyer",
-        "country": "Australia",
-        "flag": "🇦🇺",
-        "category": "Private-label home goods",
-        "orderScope": "4 suppliers · first order under $12k",
-        "message": "We had four suppliers with similar quotes. Agent Huang compared samples, MOQ details, and factory risk notes, then showed why one supplier was safer for the first order.",
-        "result": "Supplier shortlist reduced from 4 to 1"
-      }
-    ],
-    "reviewMeta": [
-      {
-        "initials": "DR",
-        "when": "Mar 2024"
-      },
-      {
-        "initials": "SM",
-        "when": "Jan 2025"
-      },
-      {
-        "initials": "MT",
-        "when": "Nov 2024"
-      }
-    ],
-    "reportCta": {
-      "title": "See what your report will look like before you book",
-      "lead": "Photo evidence, defect notes, packaging checks, and practical decision points before paying a supplier.",
-      "button": "View sample report"
-    }
-  },
-  "Footer": {
-    "about": "Buyer-side sourcing, supplier verification, QC inspection, sample consolidation, and China-side shipment support for overseas buyers.",
-    "servicesTitle": "Services",
-    "trustTitle": "Trust",
-    "contactTitle": "Contact",
-    "region": "Based in China · Replies within 24 hours on working days",
-    "copyright": "Buyer-side support in China.",
-    "links": {
-      "aboutFounder": "About Agent Huang",
-      "freePlan": "Free plan",
-      "verification249": "Supplier verification from $249",
-      "samples": "Samples from $99 + freight",
-      "qc": "QC inspection from $299 / day",
-      "fba": "FBA & logistics (quote)",
-      "integrity": "Buyer-aligned trust",
-      "reviews": "Reviews",
-      "sampleReport": "Sample report"
-    }
+    "cta": "Discuss a Partnership",
+    "whatsapp": "WhatsApp Agent Huang",
+    "mobileNote": "Based in Shanghai · Replies within one business day"
   },
   "About": {
     "meta": {
       "title": "About Agent Huang",
-      "description": "Meet Agent Huang, your China-side sourcing partner for supplier checks, QC inspection, sample consolidation, and shipment prep before payment or pickup."
+      "description": "Meet Agent Huang, founder of Huang Sourcing: a Shanghai-based, buyer-side supply chain partner for studios and brands, managing suppliers, purchase orders, quality, stock and shipping coordination in China."
     },
-    "badge": "About Agent Huang",
-    "h1": "Your China-side sourcing partner before you pay, ship, or scale.",
-    "tagline": "Agent Huang helps overseas buyers verify suppliers, inspect products, compare quotes, and coordinate shipment prep in China — before money is sent or goods leave the factory.",
-    "locationNote": "Based in China, supporting overseas buyers with supplier checks, QC inspection, packaging evidence, sample consolidation, and shipment prep.",
-    "trustPoints": [
+    "badge": "About Huang Sourcing",
+    "h1": "A buyer-side supply chain partner in China for studios and brands.",
+    "tagline": "Huang Sourcing runs the China side for studios and brands that make products there but have no one on the ground: finding and managing suppliers, following purchase orders, checking quality, tracking stock and getting shipments out the door.",
+    "locationNote": "Based in Shanghai. Working in English and Chinese, in writing and on calls that fit your time zone.",
+    "facts": [
       {
-        "title": "Buyer-side by design",
-        "body": "Paid by the buyer, not by the factory."
+        "label": "Based in",
+        "value": "Shanghai, China"
       },
       {
-        "title": "Evidence-first reports",
-        "body": "Photos, findings, risk notes, and next steps."
+        "label": "Company",
+        "value": "Huang Sourcing Ltd, registered in England and Wales"
       },
       {
-        "title": "China-side support",
-        "body": "Supplier checks, QC inspection, samples, and shipment prep."
+        "label": "Paid by",
+        "value": "Studios and brands only, never suppliers"
+      },
+      {
+        "label": "Languages",
+        "value": "English and Chinese"
       }
     ],
-    "companyStructureTitle": "Built for international buyers. Operated where the work happens.",
+    "trustPoints": [
+      {
+        "title": "Paid only by you",
+        "body": "No supplier commissions, referral fees or markups on your goods."
+      },
+      {
+        "title": "One consistent contact",
+        "body": "You work directly with the founder, not a rotating account manager."
+      },
+      {
+        "title": "Evidence-first",
+        "body": "Photos, trackers and written updates before every key decision."
+      }
+    ],
+    "companyStructureTitle": "Built for international clients. Operated where the work happens.",
     "companyStructureBody": [
       "Huang Sourcing is operated by Huang Sourcing Ltd, a company registered in England and Wales.",
-      "Our business structure is designed to give overseas buyers the benefits of both worlds: a UK-registered company for formal communication, contracts, and client accountability, combined with China-side sourcing and inspection execution for supplier verification, factory communication, sample coordination, quality control, and shipment preparation.",
-      "We are not a supplier-side sales agent. Our role is to support buyers before payment, pickup, or shipment with evidence-based sourcing checks and practical risk notes."
+      "The structure gives overseas studios and brands a UK company for contracts and invoices, while the day-to-day work (supplier management, purchase orders, samples, quality checks, stock tracking and shipment preparation) happens in China.",
+      "We work for the buyer, not the supplier. We take no commissions from factories, and you keep the direct contracts with them."
     ],
-    "companyStructureClosing": "UK company structure. China-side execution. Buyer-side alignment.",
+    "companyStructureClosing": "UK company structure. Shanghai-based execution. Buyer-side by design.",
     "s1Title": "Who I am",
     "s1Body": [
-      "I’m Agent Huang, founder of Huang Sourcing.",
-      "I work on the China side for overseas buyers who need a real person to check suppliers, products, packaging, labels, and shipment readiness before they send money or release goods.",
-      "My work sits between sourcing, supplier verification, QC inspection, sample consolidation, and shipment prep. The goal is simple: turn unclear supplier claims into photos, findings, risks, and clear next steps."
+      "I’m Agent Huang, founder of Huang Sourcing, based in Shanghai.",
+      "I work as the China-side supply chain partner for overseas studios and brands: the person who talks to factories in Chinese, goes on site when it matters, and writes it all down in plain English.",
+      "My work covers supplier search and management, sample development, purchase order follow-up, quality checks, stock and reorder tracking, and shipment preparation. The goal is simple: fewer surprises between the design and the delivered product."
     ],
-    "s2Title": "Who I help",
+    "s2Title": "Who I work with",
     "s2Body": [
-      "I mainly help overseas buyers who do not have a trusted team on the ground in China.",
-      "This includes small importers, marketplace sellers, e-commerce brands, and first-time China buyers.",
-      "Many clients come to me when they have already found a supplier, received a quote, or approved a sample — but still need someone in China to check whether the supplier, product, packaging, or shipment is actually ready."
+      "Studios and brands that make physical products in China but don’t have anyone on the ground.",
+      "That includes independent and DTC brands, design and product studios developing products for their own label or for clients, and creative studios producing merchandise, packaging and limited runs.",
+      "The best fit is a team that orders from China more than once and wants one consistent contact for suppliers, samples, production and quality, instead of a different agent for every order."
     ],
     "s3Title": "What I do in China",
     "s3Body": [
-      "In China, I help buyers review supplier claims, compare quotes, check factory signals, inspect products, document packaging and labels, consolidate samples, and coordinate shipment handoff when needed.",
-      "The work is practical and evidence-based: real photos, real findings, risk notes, and clear recommendations before the next payment or pickup decision."
+      "Day to day, that means finding and vetting suppliers, comparing quotes and MOQs, managing sample rounds, following production timelines, checking quality before payment, and coordinating packaging, labels and forwarder pickup.",
+      "Everything is documented: photos, videos, trackers and written notes you can forward to your team."
     ],
     "workCards": [
       {
-        "title": "Supplier checks",
-        "body": "Factory signals, company background, quote sanity check, and supplier risk notes."
+        "title": "Sourcing & product development",
+        "body": "Supplier search, verification, quotes, MOQs and sample rounds."
       },
       {
-        "title": "Product inspection",
-        "body": "Appearance, simple function, packaging, labels, carton marks, and photo evidence."
+        "title": "Production follow-up",
+        "body": "Timelines, factory communication and issue handling."
       },
       {
-        "title": "Sample consolidation",
-        "body": "Collect samples from multiple suppliers before you commit to a larger order."
+        "title": "Quality control",
+        "body": "In-line and final checks of product, packaging, labels and carton marks."
       },
       {
-        "title": "Shipment prep",
-        "body": "FBA labels, carton photos, pickup handoff, logistics coordination."
+        "title": "Shipping coordination",
+        "body": "Shipment readiness, FBA labels, forwarder pickup and handoff."
       }
     ],
     "s4Title": "Why I built Huang Sourcing",
     "s4Body": [
-      "I built Huang Sourcing because many overseas buyers are asked to make payment and shipment decisions with too little visibility.",
-      "A supplier may sound confident. A quote may look attractive. A sample may look good. But before the final balance is paid or the goods leave the factory, the buyer still needs someone to check the practical details: who the supplier is, what was packed, whether labels match, whether cartons are ready, and what risks are visible.",
-      "Huang Sourcing exists to give buyers a China-side partner who is paid by the buyer, not by the factory. If something looks risky, I say so before it becomes your shipment problem."
+      "I built Huang Sourcing because many overseas studios and brands make payment, production and shipping decisions with too little visibility into what is happening at the factory.",
+      "A supplier may sound confident. A quote may look attractive. A sample may look good. But before the next payment or the goods leave the factory, someone still needs to check the practical details: who the supplier is, whether bulk matches the sample, whether labels and cartons are right, and what risks are visible.",
+      "Huang Sourcing exists to be that China-side partner, paid by the buyer and not by the factory. If something looks risky, I say so before it becomes your problem."
     ],
     "s5Title": "How I work",
     "s5Body": [
       "My work style is simple.",
-      "I do not try to make every supplier look bad. I also do not write reports just to make suppliers look good. I look for practical risks that matter to the buyer’s next decision.",
-      "Sometimes the right answer is a quick desk check. Sometimes it is a supplier verification. Sometimes it is a sample review, a packaging check, or a pre-shipment inspection. And sometimes the safest advice is to slow down before sending the next payment."
+      "I do not try to make every supplier look bad. I also do not write reports just to make suppliers look good. I look for the practical things that matter to your next decision.",
+      "Sometimes the right answer is a quick desk check. Sometimes it is a sample round, a production visit or a pre-shipment inspection. And sometimes the safest advice is to slow down before the next payment."
     ],
-    "s6Title": "How communication works",
-    "s6ChecklistTitle": "What to send Agent Huang",
+    "s6Title": "How a first conversation works",
+    "s6ChecklistTitle": "Useful to share before a first call",
     "s6Items": [
-      "Supplier name",
-      "Product details or photos",
-      "Factory location if available",
-      "Order stage",
-      "Target order value",
-      "Deadline or pickup date"
+      "Your studio or brand, and website",
+      "The product: photos, specs or a tech pack",
+      "Current suppliers, if you have any",
+      "Quantities and target timeline",
+      "What you want help with",
+      "How you would like to work"
     ],
-    "s6NextStep": "Agent Huang will suggest the safest next step: desk check, quote comparison, sample review, onsite visit, QC inspection, or shipment prep support.",
-    "s6Turnaround": "Standard inspection reports target a 24-hour turnaround after the onsite work is complete.",
+    "s6NextStep": "Agent Huang replies with questions or a time for a short call, then suggests a first project with a fixed scope and price.",
+    "s6Turnaround": "Active projects get a written update at least weekly. Standard inspection reports target a 24-hour turnaround after the onsite work is complete.",
     "scopeTitle": "Scope note",
     "scopeBody": [
-      "I help reduce sourcing and shipment risk, but no inspection can remove every risk.",
-      "Unless specifically scoped, Huang Sourcing does not replace laboratory testing, legal due diligence, customs compliance review, or full marketplace compliance approval. The purpose is to give the buyer practical evidence and a clearer decision before payment or shipment.",
-      "Client supplier details, order information, photos, documents, and reports are handled confidentially. Public sample files never include client-specific information."
+      "I help reduce sourcing, production and shipment risk, but no partner or inspection can remove every risk.",
+      "Unless specifically scoped, Huang Sourcing does not replace laboratory testing, legal due diligence, customs compliance review, or marketplace compliance approval. The purpose is to give you practical evidence and a clearer decision before payment or shipment.",
+      "Client supplier details, order information, photos, documents and reports are handled confidentially. Public sample files never include client-specific information."
     ],
     "personalNoteTitle": "A note from Agent Huang",
     "personalNoteBody": [
-      "Most sourcing problems I see are not dramatic at first. They start small: a supplier name that does not match the factory, a carton label that is slightly wrong, a sample that looks better than bulk goods, or a shipment that is rushed before the buyer has real evidence.",
+      "Most sourcing problems I see are not dramatic at first. They start small: a supplier name that does not match the factory, a carton label that is slightly wrong, a sample that looks better than bulk goods, or a shipment that is rushed before anyone has real evidence.",
       "My job is not to create fear. My job is to make the risk visible early enough for you to make a better decision.",
-      "If the supplier looks fine, I will say so. If something looks risky, I will say that too — before it becomes your shipment problem."
+      "If the supplier looks fine, I will say so. If something looks risky, I will say that too, before it becomes your problem."
     ],
     "signatureName": "— Agent Huang",
-    "signatureRole": "Founder & China-side sourcing partner",
-    "signatureCompany": "Huang Sourcing",
-    "signatureLine": "Buyer-side supplier checks · QC inspection · sample consolidation · shipment prep in China",
-    "ctaTitle": "Need a second pair of eyes before paying a Chinese supplier?",
-    "cta": "Send the supplier name, product, order stage, and deadline. Agent Huang will suggest the safest next step.",
-    "ctaWhatsapp": "Talk to Agent Huang",
-    "ctaReport": "View sample report",
+    "ctaTitle": "Making something in China? Let’s talk.",
+    "cta": "Share your product, suppliers and timeline. Agent Huang will reply within one business day.",
+    "ctaPrimary": "Discuss a Partnership",
+    "ctaWhatsapp": "WhatsApp Agent Huang",
     "backHome": "Back to Huang Sourcing",
-    "portraitAlt": "Agent Huang — founder of Huang Sourcing",
-    "contextImageAlt": "Inspection report evidence with packaging and label checks"
-  },
-  "ContactAgent": {
-    "successTitle": "Thank you. I have your context.",
-    "successDescription": "Here is the Huang Sourcing sample report so you can see the type of evidence, packaging checks, and QC notes you should expect before booking.",
-    "downloadReport": "View sample report",
-    "preferHuman": "Prefer a human channel?",
-    "email": "Email",
-    "whatsapp": "WhatsApp",
-    "beforeCallTitle": "Talk to Agent Huang",
-    "beforeCallDescription": "Send the product, supplier, and current risk. I will reply with the safest next step from the China side.",
-    "labelSourcing": "What product or supplier are you checking?",
-    "labelHeadache": "What decision do you need to make next?",
-    "placeholderSourcing": "e.g. pet accessories, MOQ 2,000 units — or paste the supplier link / company name",
-    "placeholderHeadache": "Deposit decision, sample comparison, QC before balance payment, FBA label check…",
-    "sending": "Sending",
-    "submit": "Send to Agent Huang",
-    "reachWithoutForm": "You can also reach out without the form:"
+    "portraitAlt": "Agent Huang, founder of Huang Sourcing, on a warehouse visit in China"
   }
 }
