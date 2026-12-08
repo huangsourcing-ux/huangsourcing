@@ -64,7 +64,7 @@ export const squishyToyChecksChinaArticle = {
     'Use three separate gates: importer-led classification and requirement review, qualified laboratory evidence for the exact finished toy and fill, and buyer-side comparison of sampled production with approved references. A China-side inspection can document identity, seams, visible leakage, detachable parts, workmanship, labels, quantities, and pack-out. It cannot prove microbiological or chemical safety, certify compliance, reproduce laboratory abuse tests, or guarantee every unit will remain intact in use.',
   primaryCta: { label: 'Check Squishy Toys Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side squishy toy evidence and quality check before shipment.
 

@@ -2,9 +2,11 @@ export const handbagChemicalChecksChinaArticleHref = '/handbag-chemical-checks-c
 export const bicycleHelmetChecksChinaArticleHref = '/bicycle-helmet-checks-china'
 // [!code ++] Central contact URLs (mailto bodies address Agent Huang, not a former placeholder name)
 export const businessEmail = 'agent@huangsourcing.com' as const
+export const businessEmailHref = `mailto:${businessEmail}` as const
 
 export const chinaSourcingInspectionPricingHref = '/china-sourcing-inspection-pricing'
 export const chinaSourcingServicesHref = '/china-sourcing-services'
+export const chinaSourcingPartnerHref = '/china-sourcing-partner'
 export const contactHref = '/contact'
 export const aqlInspectionChinaArticleHref =
   '/aql-inspection-china-sample-size-defect-limits'
@@ -182,13 +184,16 @@ export const supplierVerificationVsFactoryAuditArticleHref =
   '/supplier-verification-vs-factory-audit'
 export const supplierDepositGuideHref = '/how-to-verify-chinese-supplier-before-deposit'
 export const termsBookingPolicyHref = '/terms-booking-policy'
-export const publicWhatsAppHref = 'https://wa.me/15035930974' as const
+export const freeRiskCheckPageHref = '/free-china-sourcing-risk-check'
 export const publicLinkedInHref = 'https://www.linkedin.com/in/huangsourcing/' as const
 export const linkedInProfileDisplay = 'HuangSourcing' as const
-export const whatsappPhoneDisplay = '+1 503-593-0974' as const
 
-export function buildWhatsAppHref(message: string) {
-  return `${publicWhatsAppHref}?text=${encodeURIComponent(message)}` as const
+/** Opens a new email to Agent Huang with a ready-to-fill message. */
+export function buildEmailHref(
+  message: string,
+  subject = 'China sourcing inquiry - Huang Sourcing',
+) {
+  return `mailto:${businessEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`
 }
 
 const freeRiskCheckMessage = `Hi Agent Huang,
@@ -201,8 +206,10 @@ Order stage:
 Deadline:
 `
 
-export const freeRiskCheckWhatsAppHref =
-  buildWhatsAppHref(freeRiskCheckMessage)
+export const freeRiskCheckEmailHref = buildEmailHref(
+  freeRiskCheckMessage,
+  'Free sourcing risk check - Huang Sourcing',
+)
 
 const bookingBody = `Hi Agent Huang,
 
@@ -223,7 +230,7 @@ I need a quote for:
 - Destinations:
 - Label / insert needs:
 `
-export const bookingMailto = `mailto:${businessEmail}?subject=${encodeURIComponent('Book a Free Sourcing Call - Huang Sourcing')}&body=${encodeURIComponent(bookingBody)}`
+export const bookingMailto = `mailto:${businessEmail}?subject=${encodeURIComponent('Book an inspection - Huang Sourcing')}&body=${encodeURIComponent(bookingBody)}`
 export const customQuoteMailto = `mailto:${businessEmail}?subject=${encodeURIComponent('Custom Quote — FBA & Logistics')}&body=${encodeURIComponent(customQuoteBody)}`
 
 export const infantBouncerChecksChinaArticleHref = '/infant-bouncer-checks-china'

@@ -71,7 +71,7 @@ export const sampleConsolidationCompareSuppliersArticle = {
     href: '#what-to-check',
     label: 'See comparison checks',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need sample consolidation in China before choosing a factory.
 

@@ -46,7 +46,7 @@ export const usPostalInformalEntryChinaMailShipmentsArticle = {
     href: "#postal-entry-checklist",
     label: "See Dispatch Checklist"
   },
-  whatsappMessage: "Hi Agent Huang,\n\nI need a China-side U.S. mail shipment evidence check.\n\nProducts and versions:\nSupplier or warehouse:\nPostal route and tracking file:\nImporter and broker:\nCertificate evidence and open findings:\nPacking status and dispatch deadline:\n",
+  emailMessage: "Hi Agent Huang,\n\nI need a China-side U.S. mail shipment evidence check.\n\nProducts and versions:\nSupplier or warehouse:\nPostal route and tracking file:\nImporter and broker:\nCertificate evidence and open findings:\nPacking status and dispatch deadline:\n",
   quickChecks: [
     "Confirm the actual postal route, planned arrival window, importer, broker and person authorized to release the parcels.",
     "Use one parcel register linking tracking number, order line, SKU/version, quantity, invoice line and product photographs.",

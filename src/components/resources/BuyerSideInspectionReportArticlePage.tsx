@@ -24,7 +24,7 @@ import {
   buyerSideInspectionReportArticle,
   makeBuyerSideInspectionReportArticleJsonLd,
 } from '@/lib/buyer-side-inspection-report-article'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 
 function BulletList({ items }: { items: string[] }) {
   return (
@@ -40,7 +40,7 @@ function BulletList({ items }: { items: string[] }) {
 }
 
 export function BuyerSideInspectionReportArticlePage() {
-  const whatsappHref = buildWhatsAppHref(buyerSideInspectionReportArticle.whatsappMessage)
+  const emailHref = buildEmailHref(buyerSideInspectionReportArticle.emailMessage)
 
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
@@ -73,7 +73,7 @@ export function BuyerSideInspectionReportArticlePage() {
                 analyticsLabel={buyerSideInspectionReportArticle.primaryCta.label}
                 analyticsLocation="buyer_side_inspection_report_article_hero"
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -415,7 +415,7 @@ export function BuyerSideInspectionReportArticlePage() {
               analyticsLabel={buyerSideInspectionReportArticle.primaryCta.label}
               analyticsLocation="buyer_side_inspection_report_article_final"
               className="relative mt-7 h-12 bg-[var(--hs-accent)] px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)] lg:mt-0"
-              href={whatsappHref}
+              href={emailHref}
               size="lg"
               variant="default"
             >

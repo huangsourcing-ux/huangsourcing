@@ -46,7 +46,7 @@ export const euCyberResilienceActChinaArticle = {
     href: "#cra-checklist",
     label: "See Release Checklist"
   },
-  whatsappMessage: "Hi Agent Huang,\n\nI need a China-side connected-product evidence check.\n\nProduct / SKU:\nHardware / firmware / app version:\nSupplier and factory location:\nEU destination and manufacturer / brand owner:\nApproved label and product files:\nOrder quantity and pickup deadline:\nKnown version or document gaps:\n",
+  emailMessage: "Hi Agent Huang,\n\nI need a China-side connected-product evidence check.\n\nProduct / SKU:\nHardware / firmware / app version:\nSupplier and factory location:\nEU destination and manufacturer / brand owner:\nApproved label and product files:\nOrder quantity and pickup deadline:\nKnown version or document gaps:\n",
   tableOfContents: [
     {
       href: "#quick-answer",

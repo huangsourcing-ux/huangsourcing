@@ -1,8 +1,3 @@
-type WhatsAppClickEvent = {
-  ctaLabel: string
-  ctaLocation: string
-}
-
 type FreeRiskCheckSubmitEvent = {
   paymentStatus?: string
   riskScenario?: string
@@ -27,6 +22,7 @@ type SampleReportDownloadEvent = {
 }
 
 type EmailClickEvent = {
+  ctaLabel?: string
   ctaLocation: string
   email: string
 }
@@ -39,6 +35,13 @@ type ServiceViewEvent = {
 type QuoteSentEvent = {
   quoteId?: string
   source?: string
+}
+
+type PartnershipInquirySubmitEvent = {
+  engagement: string
+  formLocation: string
+  helpAreaCount: number
+  orderSize?: string
 }
 
 type BookingPaidEvent = {
@@ -65,8 +68,8 @@ declare global {
 export const analyticsEvents = {
   bookingPaid: 'booking_paid',
   clickEmail: 'click_email',
-  clickWhatsApp: 'click_whatsapp',
   downloadSampleReport: 'download_sample_report',
+  generateLead: 'generate_lead',
   quoteSent: 'quote_sent',
   riskCheckFormOpen: 'risk_check_form_open',
   riskCheckSubmit: 'risk_check_submit',
@@ -100,13 +103,6 @@ export function trackEvent(eventName: AnalyticsEventName, params: AnalyticsParam
 
   window.dataLayer = window.dataLayer || []
   window.dataLayer.push(['event', eventName, eventParams])
-}
-
-export function trackWhatsAppClick({ ctaLabel, ctaLocation }: WhatsAppClickEvent) {
-  trackEvent(analyticsEvents.clickWhatsApp, {
-    cta_label: ctaLabel,
-    cta_location: ctaLocation,
-  })
 }
 
 export function trackFreeRiskCheckSubmit({
@@ -155,8 +151,9 @@ export function trackSampleReportDownload({
   })
 }
 
-export function trackEmailClick({ ctaLocation, email }: EmailClickEvent) {
+export function trackEmailClick({ ctaLabel, ctaLocation, email }: EmailClickEvent) {
   trackEvent(analyticsEvents.clickEmail, {
+    cta_label: ctaLabel,
     cta_location: ctaLocation,
     email,
   })
@@ -201,5 +198,23 @@ export function trackBookingPaid({
     currency,
     source,
     value,
+  })
+}
+
+/**
+ * GA4 recommended lead event, so it can be marked as a key event in GA4.
+ */
+export function trackPartnershipInquirySubmit({
+  engagement,
+  formLocation,
+  helpAreaCount,
+  orderSize,
+}: PartnershipInquirySubmitEvent) {
+  trackEvent(analyticsEvents.generateLead, {
+    lead_source: 'partnership_inquiry',
+    form_location: formLocation,
+    engagement,
+    help_area_count: helpAreaCount,
+    order_size: orderSize,
   })
 }

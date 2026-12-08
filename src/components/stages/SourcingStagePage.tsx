@@ -21,7 +21,7 @@ import {
   type SourcingStagePage as SourcingStagePageData,
 } from '@/lib/sourcing-stage-pages'
 import {
-  buildWhatsAppHref,
+  buildEmailHref,
   chinaSourcingServicesHref,
   sampleReportPageHref,
 } from '@/lib/site-links'
@@ -44,7 +44,7 @@ function BulletList({ items }: { items: string[] }) {
 }
 
 export function SourcingStagePage({ page }: SourcingStagePageProps) {
-  const whatsAppHref = buildWhatsAppHref(page.ctaMessage)
+  const emailHref = buildEmailHref(page.ctaMessage)
   const jsonLd = makeSourcingStageJsonLd(page)
 
   return (
@@ -74,7 +74,7 @@ export function SourcingStagePage({ page }: SourcingStagePageProps) {
                 analyticsLabel={page.primaryCtaLabel}
                 analyticsLocation={`stage_page_${page.slug}_hero`}
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsAppHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -294,7 +294,7 @@ export function SourcingStagePage({ page }: SourcingStagePageProps) {
               analyticsLabel={page.primaryCtaLabel}
               analyticsLocation={`stage_page_${page.slug}_final`}
               className="relative mt-7 h-12 bg-[var(--hs-accent)] px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)] lg:mt-0"
-              href={whatsAppHref}
+              href={emailHref}
               size="lg"
               variant="default"
             >

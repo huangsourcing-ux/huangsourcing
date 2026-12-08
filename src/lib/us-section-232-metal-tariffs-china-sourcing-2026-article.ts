@@ -96,7 +96,7 @@ export const usSection232MetalTariffsChinaSourcingArticle = {
     href: '#section-232-checklist',
     label: 'See Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side Section 232 metal tariff evidence check before payment or shipment.
 

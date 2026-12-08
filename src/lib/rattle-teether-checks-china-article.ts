@@ -69,7 +69,7 @@ export const rattleTeetherChecksChinaArticle = {
     'A visual pass cannot prove that a connection will retain every component through foreseeable use and abuse. Use four connected gates: define the exact product and destination requirements, map qualified evidence to that construction, compare sampled production with approved references, and trace destructive samples, corrections, and release authority to the shipped lots. Routine inspection can document identity, visible assembly, dimensions, workmanship, labels, quantity, and pack-out; it cannot certify compliance or eliminate choking and ingestion risk.',
   primaryCta: { label: 'Check Rattles Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side rattle and teether evidence and quality check before shipment.
 

@@ -69,7 +69,7 @@ export const qcVsPreShipmentInspectionArticle = {
     href: '#decision-table',
     label: 'Compare QC and PSI',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need help choosing between QC inspection, pre-shipment inspection, or both.
 

@@ -113,7 +113,7 @@ export const defectiveProductsChinaSupplierDisputeArticle = {
       },
     ],
   } satisfies { sections: ArticleModuleSection[]; title: string },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I received defective products from a China supplier and want to prevent the same issue on the next order.
 

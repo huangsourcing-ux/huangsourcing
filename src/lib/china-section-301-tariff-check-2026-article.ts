@@ -98,7 +98,7 @@ export const chinaSection301TariffCheckArticle = {
     href: '#section-301-checklist',
     label: 'See Evidence Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side Section 301 tariff evidence check before payment or shipment.
 

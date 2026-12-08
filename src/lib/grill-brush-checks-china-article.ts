@@ -75,7 +75,7 @@ export const grillBrushChecksChinaArticle = {
     'For a metal wire-bristle brush, a visual pass is not enough. Use four connected gates: approve the product architecture and requirements, verify exact-model evidence, compare sampled production without damaging saleable goods, and trace any destructive testing or correction back to the shipped lots. A routine inspection can document identity, workmanship, dimensions, visible bristle condition, labels, quantities, and pack-out; it cannot prove long-term bristle retention or eliminate ingestion risk.',
   primaryCta: { label: 'Check Grill Brushes Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side grill brush evidence and quality check before shipment.
 

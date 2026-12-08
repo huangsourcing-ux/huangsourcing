@@ -25,7 +25,7 @@ import { SiteBreadcrumbs } from '@/components/site/SiteBreadcrumbs'
 import { SiteFooter } from '@/components/site/SiteFooter'
 import { SiteHeader } from '@/components/site/SiteHeader'
 import { Button } from '@/components/ui/button'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 import {
   makeUsPostalInformalEntryChinaMailShipmentsArticleJsonLd,
   usPostalInformalEntryChinaMailShipmentsArticle,
@@ -49,7 +49,7 @@ function BulletList({ items }: { items: readonly string[] }) {
 
 export function UsPostalInformalEntryChinaMailShipmentsArticlePage() {
   const article = usPostalInformalEntryChinaMailShipmentsArticle
-  const whatsappHref = buildWhatsAppHref(article.whatsappMessage)
+  const emailHref = buildEmailHref(article.emailMessage)
 
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
@@ -84,7 +84,7 @@ export function UsPostalInformalEntryChinaMailShipmentsArticlePage() {
                 analyticsLabel={article.primaryCta.label}
                 analyticsLocation="us_postal_informal_entry_article_hero"
                 className="hs-btn-primary min-h-12 px-4 text-sm whitespace-normal text-center"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -456,7 +456,7 @@ export function UsPostalInformalEntryChinaMailShipmentsArticlePage() {
               analyticsLabel={article.primaryCta.label}
               analyticsLocation="us_postal_informal_entry_article_final"
               className="relative mt-7 min-h-12 whitespace-normal bg-[var(--hs-accent)] px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)] lg:mt-0"
-              href={whatsappHref}
+              href={emailHref}
               size="lg"
               variant="default"
             >

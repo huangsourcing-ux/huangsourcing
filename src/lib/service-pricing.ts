@@ -1,4 +1,13 @@
-import { chinaSourcingInspectionPricingHref } from '@/lib/site-links'
+import {
+  engagementModels,
+  makeEngagementModelOffers,
+  partnershipTermsNote,
+  partnershipThirdPartyCostNote,
+} from '@/lib/partnership-pricing'
+import {
+  chinaSourcingInspectionPricingHref,
+  chinaSourcingPartnerHref,
+} from '@/lib/site-links'
 import { getAbsoluteUrl } from '@/lib/site-url'
 import {
   makeFaqPageJsonLd,
@@ -97,7 +106,23 @@ export const servicePricingBySlug = Object.fromEntries(
   servicePricingGuideItems.map((item) => [item.slug, item]),
 ) as Record<PricedServiceSlug, ServicePricingGuideItem>
 
+const engagementModelPriceSummary = engagementModels
+  .map((model) => `${model.name.toLowerCase()} (${model.price.replace(/^From /, 'from ')} ${model.priceUnit})`)
+  .join(', ')
+
 export const pricingGuideFaqs: PricingGuideFaq[] = [
+  {
+    question: 'How is partnership pricing different from single-service pricing?',
+    answer: `Single services are priced per check, such as one supplier verification or one inspector day. Ongoing partnership work is priced by time and scope: ${engagementModelPriceSummary}. Most studios and brands start with one project.`,
+  },
+  {
+    question: 'What is not included in partnership prices?',
+    answer: partnershipThirdPartyCostNote,
+  },
+  {
+    question: 'Is there a long-term contract?',
+    answer: partnershipTermsNote,
+  },
   {
     question: 'How much does China inspection cost?',
     answer:
@@ -114,9 +139,9 @@ export const pricingGuideFaqs: PricingGuideFaq[] = [
       'The starting point covers a standard scope. Travel-heavy factory locations, urgent timing, multiple factories, or extended onsite work may be quoted separately before work starts.',
   },
   {
-    question: 'Can I start with a free risk check?',
+    question: 'Can I ask which option fits before paying?',
     answer:
-      'Yes. If you are unsure which paid service fits, send the supplier, product, order stage, order value, and deadline first. Huang Sourcing can suggest the practical next step before you book paid work.',
+      'Yes. Send what you are making, the supplier if you have one, the order stage and your deadline. Agent Huang will suggest a project, a partnership or a single service before you book paid work.',
   },
 ]
 
@@ -124,37 +149,50 @@ export function makePricingGuideJsonLd() {
   return [
     makeWebPageJsonLd({
       type: 'CollectionPage',
-      name: 'China sourcing inspection pricing and quote guide',
+      name: 'China sourcing pricing: partnerships and single services',
       description:
-        'Starting prices and quote factors for supplier verification, QC inspection, pre-shipment inspection, sample consolidation, and Amazon FBA prep in China.',
+        'Partnership pricing for studios and brands (project, prepaid hours or monthly) plus starting prices and quote factors for supplier verification, QC inspection, pre-shipment inspection, sample consolidation, and Amazon FBA prep in China.',
       path: pricingGuideHref,
-      hasPart: servicePricingGuideItems.map((item) =>
+      hasPart: [
         makeServiceJsonLd(
           {
-            name: item.service,
-            description: item.quoteNote,
-            serviceType: item.service,
-            url: getAbsoluteUrl(item.href),
-            offers: item.priceValue
-              ? {
-                  '@type': 'Offer',
-                  price: item.priceValue,
-                  priceCurrency: item.priceCurrency ?? 'USD',
-                  url: getAbsoluteUrl(item.href),
-                }
-              : {
-                  '@type': 'Offer',
-                  priceSpecification: {
-                    '@type': 'PriceSpecification',
-                    priceCurrency: 'USD',
-                    description: item.startingPoint,
-                  },
-                  url: getAbsoluteUrl(item.href),
-                },
+            name: 'China Supply Chain Partnership',
+            description:
+              'Ongoing buyer-side supply chain partner in China for studios and brands: supplier search and management, purchase order follow-up, QC inspection, stock and reorder tracking, and shipping coordination.',
+            serviceType: 'China supply chain management: sourcing, purchase orders, quality control, stock and logistics coordination',
+            url: chinaSourcingPartnerHref,
+            offers: makeEngagementModelOffers(`${pricingGuideHref}#partnership-pricing`),
           },
           { includeContext: false },
         ),
-      ),
+        ...servicePricingGuideItems.map((item) =>
+          makeServiceJsonLd(
+            {
+              name: item.service,
+              description: item.quoteNote,
+              serviceType: item.service,
+              url: getAbsoluteUrl(item.href),
+              offers: item.priceValue
+                ? {
+                    '@type': 'Offer',
+                    price: item.priceValue,
+                    priceCurrency: item.priceCurrency ?? 'USD',
+                    url: getAbsoluteUrl(item.href),
+                  }
+                : {
+                    '@type': 'Offer',
+                    priceSpecification: {
+                      '@type': 'PriceSpecification',
+                      priceCurrency: 'USD',
+                      description: item.startingPoint,
+                    },
+                    url: getAbsoluteUrl(item.href),
+                  },
+            },
+            { includeContext: false },
+          ),
+        ),
+      ],
     }),
     makeFaqPageJsonLd(pricingGuideFaqs),
   ]

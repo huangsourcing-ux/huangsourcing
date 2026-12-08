@@ -19,12 +19,12 @@ import {
   makeRetractableGateChecksChinaArticleJsonLd,
   retractableGateChecksChinaArticle as article,
 } from '@/lib/retractable-gate-checks-china-article'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 
 const sourceLinkClass = 'hs-text-link font-semibold'
 
 export function RetractableGateChecksChinaArticlePage() {
-  const whatsappHref = buildWhatsAppHref(article.whatsappMessage)
+  const emailHref = buildEmailHref(article.emailMessage)
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
       <SiteHeader activePage="resources" topBanner={null} />
@@ -45,7 +45,7 @@ export function RetractableGateChecksChinaArticlePage() {
             <p className="hs-muted mt-5 text-base leading-7 sm:text-lg sm:leading-8">{article.intro}</p>
             <ArticleByline author={article.author} publishedDate={article.publishedDate} />
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <ContactAgentButton analyticsLabel="Check retractable gate lots" analyticsLocation="retractable_gate_article_hero" className="hs-btn-primary min-h-12 px-6" href={whatsappHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton>
+              <ContactAgentButton analyticsLabel="Check retractable gate lots" analyticsLocation="retractable_gate_article_hero" className="hs-btn-primary min-h-12 px-6" href={emailHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton>
               <Button asChild className="hs-btn-secondary min-h-12 px-6" size="lg" variant="outline"><a href="#release-checklist">See Release Checklist</a></Button>
             </div>
           </div>
@@ -159,7 +159,7 @@ export function RetractableGateChecksChinaArticlePage() {
             <h2 className="text-3xl font-extrabold">Make the hold or release scope explicit.</h2>
             <p className="mt-3 max-w-3xl text-base leading-7 text-white/80">Share the gate model, installation kit, manufacture dates, approved sample, current reports, CPC data, labels, production lots, carton map, and pickup deadline. Huang Sourcing can scope a China-side comparison and document what still needs specialist review.</p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-              <ContactAgentButton analyticsLabel="Check retractable gates before shipment" analyticsLocation="retractable_gate_article_final_cta" className="hs-btn-primary min-h-12 px-6" href={whatsappHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton>
+              <ContactAgentButton analyticsLabel="Check retractable gates before shipment" analyticsLocation="retractable_gate_article_final_cta" className="hs-btn-primary min-h-12 px-6" href={emailHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton>
               <Button asChild className="min-h-12 border-white/30 bg-white text-[var(--hs-navy)] hover:bg-white/90" size="lg" variant="outline"><Link href="/qc-inspection-china">View Inspection Service</Link></Button>
               <Button asChild className="min-h-12 border-white/30 bg-transparent text-white hover:bg-white/10" size="lg" variant="outline"><Link href="/free-china-sourcing-risk-check">Free Risk Check</Link></Button>
             </div>

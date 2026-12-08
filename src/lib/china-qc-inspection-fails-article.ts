@@ -83,7 +83,7 @@ export const chinaQcInspectionFailsArticle = {
     href: '#closeout-packet',
     label: 'Use closeout packet',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 My China QC inspection failed and I need help reviewing the next step.
 

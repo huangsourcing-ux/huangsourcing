@@ -60,7 +60,7 @@ export const tabletopFirePitChecksChinaArticle = {
     'Use three separate gates: qualified product-scope and destination review, qualified testing for the exact fuel-burning device, and buyer-side comparison of sampled finished goods with approved construction and pack-out. A China-side inspection can document identity, dimensions, assembly, reservoir condition, visible leakage or damage, stability against a buyer-approved reference, warnings, instructions, quantities, and lot mismatches. It cannot safely improvise a live-fire test, certify ASTM conformity, decide legal applicability, or guarantee that flame jetting cannot occur.',
   primaryCta: { label: 'Check Fire Pits Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side tabletop fire pit evidence and quality check before shipment.
 

@@ -31,7 +31,7 @@ export const goldenSampleChinaManufacturingArticle = {
     'Do not approve a sample with a casual chat message and expect it to control production. Record the sample version and approval date, photograph it, mark every accepted exception, retain matching buyer and factory copies when practical, and convert important attributes into measurable inspection criteria before the production deposit or bulk-production release.',
   primaryCta: { label: 'Plan Sample-Based QC' },
   secondaryCta: { href: '#approval-checklist', label: 'See Approval Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need to plan China-side QC against an approved sample.
 

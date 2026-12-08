@@ -1,10 +1,10 @@
 import {
+  ArrowRight,
   Building2,
   Camera,
   CheckCircle2,
-  FileText,
-  MapPinned,
   ShieldCheck,
+  UserRound,
 } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -17,16 +17,15 @@ import { SiteHeader } from '@/components/site/SiteHeader'
 import { en } from '@/content/en'
 import { Button } from '@/components/ui/button'
 import {
+  contactHref,
   privacyConfidentialityHref,
-  sampleReportPageHref,
   scopeLimitationsHref,
 } from '@/lib/site-links'
 
-const portraitImage = '/images/agent-huang-onsite-placeholder.webp'
-const contextImage = '/images/report-evidence.webp'
+const portraitImage = '/images/agent-huang-onsite.webp'
 
 const a = en.About
-const trustIcons = [ShieldCheck, Camera, MapPinned]
+const trustIcons = [ShieldCheck, UserRound, Camera]
 
 export function AboutAgentPage() {
   return (
@@ -49,26 +48,29 @@ export function AboutAgentPage() {
           </Reveal>
 
           <Reveal delayMs={120}>
-            <div className="grid gap-4 sm:grid-cols-[1.05fr_0.95fr]">
-              <div className="relative aspect-[4/3] overflow-hidden rounded-[var(--hs-radius)] border border-[var(--hs-border)] bg-[var(--hs-bg-soft)] shadow-[var(--hs-shadow-md)]">
+            <div className="hs-card overflow-hidden bg-white shadow-[var(--hs-shadow-md)]">
+              <div className="relative aspect-[16/9] border-b border-[var(--hs-border)] bg-[var(--hs-bg-soft)]">
                 <Image
                   alt={a.portraitAlt}
-                  className="object-cover"
+                  className="object-cover object-[40%_center]"
                   fill
                   priority
                   src={portraitImage}
-                  sizes="(max-width: 640px) 100vw, 28vw"
+                  sizes="(max-width: 1024px) 100vw, 46vw"
                 />
               </div>
-              <div className="relative aspect-[4/3] overflow-hidden rounded-[var(--hs-radius)] border border-[var(--hs-border)] bg-[var(--hs-bg-soft)] shadow-[var(--hs-shadow-md)]">
-                <Image
-                  alt={a.contextImageAlt}
-                  className="object-cover"
-                  fill
-                  src={contextImage}
-                  sizes="(max-width: 640px) 100vw, 26vw"
-                />
-              </div>
+              <dl className="grid gap-px bg-[var(--hs-border)] sm:grid-cols-2">
+                {a.facts.map((fact) => (
+                  <div className="bg-white px-4 py-3" key={fact.label}>
+                    <dt className="text-xs font-extrabold uppercase tracking-[0.06em] text-[var(--hs-muted-soft)]">
+                      {fact.label}
+                    </dt>
+                    <dd className="mt-1 text-sm font-extrabold leading-6 text-[var(--hs-text)]">
+                      {fact.value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
             </div>
             <p className="hs-card mt-3 bg-white px-4 py-3 text-sm font-semibold leading-relaxed text-[var(--hs-muted)]">
               {a.locationNote}
@@ -261,24 +263,25 @@ export function AboutAgentPage() {
             {a.cta}
           </p>
           <div className="mt-5 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:justify-center">
-            <ContactAgentButton
+            <Button
+              asChild
               className="hs-btn-primary h-12 px-6 text-base"
               size="lg"
               variant="default"
             >
-              {a.ctaWhatsapp}
-            </ContactAgentButton>
-            <Button
-              asChild
+              <Link className="inline-flex items-center justify-center gap-2" href={contactHref}>
+                {a.ctaPrimary}
+                <ArrowRight className="size-5" aria-hidden />
+              </Link>
+            </Button>
+            <ContactAgentButton
+              analyticsLocation="about_page_cta"
               className="hs-btn-secondary h-12 px-6 text-base"
               size="lg"
               variant="outline"
             >
-              <Link className="inline-flex items-center justify-center gap-2" href={sampleReportPageHref}>
-                <FileText className="size-5" />
-                {a.ctaReport}
-              </Link>
-            </Button>
+              {a.ctaEmail}
+            </ContactAgentButton>
           </div>
         </Reveal>
 

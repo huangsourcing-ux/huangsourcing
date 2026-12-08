@@ -60,7 +60,7 @@ export const verifyChinaLabTestReportArticle = {
     'A report is usable only for the decision it actually supports. For CPSC-regulated children’s products, confirm the lab was CPSC-accepted for each applicable rule when testing occurred, then connect the full report to the exact product and factory now shipping. A China-side sourcing check can document identity and production mismatches, but it cannot authenticate a report, select legal requirements, reproduce controlled testing, issue a certificate, or guarantee compliance.',
   primaryCta: { label: 'Check Report and Shipment Evidence' },
   secondaryCta: { href: '#report-checklist', label: 'See Report Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side test report and shipment evidence check before payment or pickup.
 

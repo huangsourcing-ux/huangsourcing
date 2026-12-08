@@ -88,7 +88,7 @@ export const powerBankChecksChinaArticle = {
     href: '#release-checklist',
     label: 'See Release Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side power bank quality and evidence check before shipment.
 

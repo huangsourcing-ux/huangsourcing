@@ -1,9 +1,8 @@
 import { en } from '@/content/en'
 import {
   businessEmail,
+  contactHref,
   publicLinkedInHref,
-  publicWhatsAppHref,
-  whatsappPhoneDisplay,
 } from '@/lib/site-links'
 import { companyDetails } from '@/lib/company-details'
 import { getAbsoluteUrl } from '@/lib/site-url'
@@ -92,9 +91,8 @@ export const organization = {
       '@type': 'ContactPoint',
       contactType: 'customer support',
       email: businessEmail,
-      telephone: whatsappPhoneDisplay,
       availableLanguage: ['English', 'Chinese'],
-      url: publicWhatsAppHref,
+      url: getAbsoluteUrl(contactHref),
     },
   ],
 }
@@ -317,7 +315,8 @@ export function makeAboutJsonLd() {
       '@type': 'Person',
       '@id': agentHuangJsonLdId,
       name: 'Agent Huang',
-      jobTitle: 'Founder and China-side sourcing partner',
+      jobTitle: 'Founder and China-side supply chain partner for studios and brands',
+      image: getAbsoluteUrl('/images/agent-huang-onsite.webp'),
       worksFor: {
         '@id': organizationJsonLdId,
       },
@@ -325,9 +324,15 @@ export function makeAboutJsonLd() {
       sameAs: [publicLinkedInHref],
       knowsAbout: [
         'China sourcing',
+        'Supplier search and shortlisting',
         'Supplier verification',
+        'Sample development',
+        'Purchase order management',
+        'Production follow-up',
         'QC inspection',
+        'Pre-shipment inspection',
         'Sample consolidation',
+        'Inventory and reorder coordination',
         'Amazon FBA prep in China',
       ],
     },

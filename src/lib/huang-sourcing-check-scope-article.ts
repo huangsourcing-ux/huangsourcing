@@ -70,7 +70,7 @@ export const huangSourcingCheckScopeArticle = {
     href: '#scope-map',
     label: 'View scope map',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need help deciding what Huang Sourcing can and cannot check for my China order.
 

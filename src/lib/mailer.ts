@@ -1,7 +1,21 @@
 import nodemailer from 'nodemailer'
 
+import type {
+  PartnershipInquiryContext,
+  PartnershipInquiryInput,
+} from '@/lib/partnership-inquiry'
+import {
+  formatPartnershipInquiryText,
+  getPartnershipInquiryRows,
+} from '@/lib/partnership-inquiry'
 import type { RiskCheckLeadInput } from '@/lib/risk-check-lead'
 import { normalizeRiskCheckSubmittedAt } from '@/lib/risk-check-lead'
+import type { TikTokRiskCheckInput } from '@/lib/tiktok-risk-check-schema'
+import {
+  formatTikTokRiskCheckText,
+  getTikTokRiskCheckRows,
+  riskScenarioLabels,
+} from '@/lib/tiktok-risk-check-schema'
 
 const BRAND_NAME = 'Huang Sourcing'
 
@@ -160,5 +174,179 @@ export async function sendRiskCheckEmails(data: RiskCheckLeadInput) {
     if (process.env.NODE_ENV === 'development') {
       console.warn('[risk-check auto-reply failed]', error)
     }
+  }
+}
+
+/**
+ * Sends two emails for a partnership inquiry:
+ *  1. Internal notification to the team inbox (Reply-To = the studio or brand).
+ *  2. A short auto-reply to the sender. It repeats nothing the sender typed,
+ *     so the form cannot be used to send arbitrary text to other people.
+ *
+ * Throws only if the internal notification fails.
+ */
+export async function sendPartnershipInquiryEmails(
+  data: PartnershipInquiryInput,
+  context: PartnershipInquiryContext,
+) {
+  const transporter = getTransporter()
+  const notifyTo = getEnv('LEAD_NOTIFY_TO') ?? getEnv('SMTP_USER')
+
+  if (!notifyTo) {
+    throw new Error('LEAD_NOTIFY_TO / SMTP_USER are not configured.')
+  }
+
+  const rows = getPartnershipInquiryRows(data, context)
+  const notifyHtml = `
+    <div style="font-family:system-ui,Segoe UI,Arial,sans-serif;font-size:14px;color:#111;line-height:1.6">
+      <h2 style="margin:0 0 12px">New partnership inquiry</h2>
+      <table style="border-collapse:collapse">
+        ${rows
+          .map(
+            ([label, value]) =>
+              `<tr><td style="padding:2px 12px 2px 0;color:#555;vertical-align:top">${escapeHtml(label)}</td><td>${escapeHtml(value)}</td></tr>`,
+          )
+          .join('')}
+      </table>
+      <h3 style="margin:16px 0 6px">Message</h3>
+      <div style="white-space:pre-wrap;background:#f6f6f6;border-radius:6px;padding:12px">${escapeHtml(data.message || '—')}</div>
+    </div>
+  `
+
+  await transporter.sendMail({
+    from: fromHeader(),
+    to: notifyTo,
+    replyTo: data.email,
+    subject: `New partnership inquiry — ${data.company}`,
+    text: formatPartnershipInquiryText(data, context),
+    html: notifyHtml,
+  })
+
+  const replyText = [
+    'Hi,',
+    '',
+    'Thanks for getting in touch with Huang Sourcing. Your partnership inquiry has arrived, and Agent Huang will reply personally within one business day, usually with a few questions.',
+    '',
+    'If you have a tech pack, product photos, supplier details or order quantities, reply to this email and attach them. It helps us prepare a useful first conversation.',
+    '',
+    'Best regards,',
+    'Agent Huang',
+    'Huang Sourcing — China supply chain partner for studios and brands',
+    'https://www.huangsourcing.com',
+  ].join('\n')
+
+  const replyHtml = `
+    <div style="font-family:system-ui,Segoe UI,Arial,sans-serif;font-size:15px;color:#111;line-height:1.6">
+      <p>Hi,</p>
+      <p>Thanks for getting in touch with <strong>Huang Sourcing</strong>. Your partnership inquiry has arrived, and Agent Huang will reply personally within one business day, usually with a few questions.</p>
+      <p>If you have a tech pack, product photos, supplier details or order quantities, reply to this email and attach them. It helps us prepare a useful first conversation.</p>
+      <p style="margin-top:20px">Best regards,<br/>Agent Huang<br/>
+        <span style="color:#555">Huang Sourcing — China supply chain partner for studios and brands</span><br/>
+        <a href="https://www.huangsourcing.com">huangsourcing.com</a>
+      </p>
+    </div>
+  `
+
+  try {
+    await transporter.sendMail({
+      from: fromHeader(),
+      to: data.email,
+      replyTo: notifyTo,
+      subject: 'We received your partnership inquiry — Huang Sourcing',
+      text: replyText,
+      html: replyHtml,
+    })
+  } catch (error) {
+    // The auto-reply is a courtesy; the inquiry is already in the team inbox.
+    console.warn(
+      '[partnership-inquiry] auto-reply failed:',
+      error instanceof Error ? error.message : 'unknown error',
+    )
+  }
+}
+
+/**
+ * Sends two emails for the form on /free-china-sourcing-risk-check:
+ *  1. Internal notification to the team inbox (Reply-To = the buyer).
+ *  2. A short auto-reply to the buyer. Like the partnership auto-reply, it
+ *     repeats nothing the sender typed.
+ *
+ * Throws only if the internal notification fails.
+ */
+export async function sendTikTokRiskCheckEmails(data: TikTokRiskCheckInput) {
+  const transporter = getTransporter()
+  const notifyTo = getEnv('LEAD_NOTIFY_TO') ?? getEnv('SMTP_USER')
+
+  if (!notifyTo) {
+    throw new Error('LEAD_NOTIFY_TO / SMTP_USER are not configured.')
+  }
+
+  const rows = getTikTokRiskCheckRows(data)
+  const notifyHtml = `
+    <div style="font-family:system-ui,Segoe UI,Arial,sans-serif;font-size:14px;color:#111;line-height:1.6">
+      <h2 style="margin:0 0 12px">New free risk check</h2>
+      <table style="border-collapse:collapse">
+        ${rows
+          .map(
+            ([label, value]) =>
+              `<tr><td style="padding:2px 12px 2px 0;color:#555;vertical-align:top">${escapeHtml(label)}</td><td>${escapeHtml(value)}</td></tr>`,
+          )
+          .join('')}
+      </table>
+      <h3 style="margin:16px 0 6px">Situation</h3>
+      <div style="white-space:pre-wrap;background:#f6f6f6;border-radius:6px;padding:12px">${escapeHtml(data.message?.trim() || '—')}</div>
+      <p style="margin-top:16px;color:#555">Reply to this email to answer the buyer directly.</p>
+    </div>
+  `
+
+  await transporter.sendMail({
+    from: fromHeader(),
+    to: notifyTo,
+    replyTo: data.email,
+    subject: `New free risk check — ${riskScenarioLabels[data.riskScenario]}`,
+    text: formatTikTokRiskCheckText(data),
+    html: notifyHtml,
+  })
+
+  const replyText = [
+    'Hi,',
+    '',
+    'Thanks for sending your situation to Huang Sourcing. Agent Huang will review it and reply personally within one business day, usually with a few questions and the next check worth doing.',
+    '',
+    'If you have supplier links, quotes, photos, labels or order details, reply to this email and attach them. It helps us give you a faster, more useful answer.',
+    '',
+    'Best regards,',
+    'Agent Huang',
+    'Huang Sourcing — China supply chain partner for studios and brands',
+    'https://www.huangsourcing.com',
+  ].join('\n')
+
+  const replyHtml = `
+    <div style="font-family:system-ui,Segoe UI,Arial,sans-serif;font-size:15px;color:#111;line-height:1.6">
+      <p>Hi,</p>
+      <p>Thanks for sending your situation to <strong>Huang Sourcing</strong>. Agent Huang will review it and reply personally within one business day, usually with a few questions and the next check worth doing.</p>
+      <p>If you have supplier links, quotes, photos, labels or order details, reply to this email and attach them. It helps us give you a faster, more useful answer.</p>
+      <p style="margin-top:20px">Best regards,<br/>Agent Huang<br/>
+        <span style="color:#555">Huang Sourcing — China supply chain partner for studios and brands</span><br/>
+        <a href="https://www.huangsourcing.com">huangsourcing.com</a>
+      </p>
+    </div>
+  `
+
+  try {
+    await transporter.sendMail({
+      from: fromHeader(),
+      to: data.email,
+      replyTo: notifyTo,
+      subject: 'We received your free risk check — Huang Sourcing',
+      text: replyText,
+      html: replyHtml,
+    })
+  } catch (error) {
+    // The auto-reply is a courtesy; the request is already in the team inbox.
+    console.warn(
+      '[free-risk-check] auto-reply failed:',
+      error instanceof Error ? error.message : 'unknown error',
+    )
   }
 }

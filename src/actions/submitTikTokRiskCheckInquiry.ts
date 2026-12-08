@@ -4,11 +4,15 @@ import { getPayload } from 'payload'
 
 import config from '@payload-config'
 import { isNextBuildPhase } from '@/lib/isNextBuildPhase'
+import { sendTikTokRiskCheckEmails } from '@/lib/mailer'
+import { minimumHumanFillTimeMs } from '@/lib/partnership-inquiry'
+import { businessEmail } from '@/lib/site-links'
 import {
   getTikTokRiskCheckFieldErrors,
   riskScenarioLabels,
   tiktokRiskCheckInquirySchema,
   type TikTokRiskCheckFieldErrors,
+  type TikTokRiskCheckInput,
 } from '@/lib/tiktok-risk-check-schema'
 
 export type SubmitTikTokRiskCheckInquiryResult =
@@ -18,6 +22,33 @@ export type SubmitTikTokRiskCheckInquiryResult =
       message: string
       fieldErrors?: TikTokRiskCheckFieldErrors
     }
+
+function describeError(reason: unknown) {
+  return reason instanceof Error ? reason.message : 'unknown error'
+}
+
+async function storeInquiry(data: TikTokRiskCheckInput) {
+  const payload = await getPayload({ config })
+
+  await payload.create({
+    collection: 'consultation-inquiries',
+    data: {
+      sourcing: [
+        `Free China sourcing risk check from ${data.email}`,
+        `Scenario: ${riskScenarioLabels[data.riskScenario]}`,
+        `Supplier / factory: ${data.supplier}`,
+        `Product / item: ${data.product}`,
+      ].join('\n'),
+      headache: [
+        `Payment status: ${data.paymentStatus}`,
+        `Shipment stage: ${data.shipmentStage}`,
+        `Situation: ${data.message?.trim() || 'No extra message provided.'}`,
+      ].join('\n'),
+      source: 'tiktok-risk-check',
+    },
+    depth: 0,
+  })
+}
 
 export async function submitTikTokRiskCheckInquiry(
   input: unknown,
@@ -37,41 +68,30 @@ export async function submitTikTokRiskCheckInquiry(
   }
 
   const data = parsed.data
-  const scenario = riskScenarioLabels[data.riskScenario]
-  const message = data.message?.trim() || 'No extra message provided.'
 
-  try {
-    const payload = await getPayload({ config })
-
-    await payload.create({
-      collection: 'consultation-inquiries',
-      data: {
-        sourcing: [
-          'TikTok free China sourcing risk check',
-          `Scenario: ${scenario}`,
-          `Supplier / factory: ${data.supplier}`,
-          `Product / item: ${data.product}`,
-        ].join('\n'),
-        headache: [
-          `Payment status: ${data.paymentStatus}`,
-          `Shipment stage: ${data.shipmentStage}`,
-          `Situation: ${message}`,
-        ].join('\n'),
-        source: 'tiktok-risk-check',
-      },
-      depth: 0,
-    })
-
+  // Quietly accept likely bot submissions without storing or emailing them.
+  if (data.honeypot?.trim() || data.elapsedMs < minimumHumanFillTimeMs) {
     return { ok: true }
-  } catch (error) {
-    if (process.env.NODE_ENV === 'development') {
-      console.warn('[submitTikTokRiskCheckInquiry]', error)
-    }
+  }
 
+  const [stored, emailed] = await Promise.allSettled([
+    storeInquiry(data),
+    sendTikTokRiskCheckEmails(data),
+  ])
+
+  if (stored.status === 'rejected') {
+    console.error('[free-risk-check] could not store request:', describeError(stored.reason))
+  }
+  if (emailed.status === 'rejected') {
+    console.error('[free-risk-check] could not send notification:', describeError(emailed.reason))
+  }
+
+  if (stored.status === 'rejected' && emailed.status === 'rejected') {
     return {
       ok: false,
-      message:
-        'We could not save your message right now. Please email directly or use WhatsApp.',
+      message: `We could not send your request just now. Please email ${businessEmail} directly.`,
     }
   }
+
+  return { ok: true }
 }

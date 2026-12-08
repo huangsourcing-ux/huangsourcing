@@ -61,7 +61,7 @@ export const verifyUlCertificationChinaArticle = {
     'Approve the claim only when the official record and the order describe the same certified product and authorized mark. Hold payment when the identifier is missing, the record cannot be found, the holder or category differs, the model is outside the listing, the factory relationship is unexplained, or production changed. A China-side verification can document mismatches, but it cannot grant UL certification, interpret every standard, or guarantee compliance.',
   primaryCta: { label: 'Check Supplier Evidence Before Deposit' },
   secondaryCta: { href: '#verification-checklist', label: 'See Verification Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side supplier and UL certification evidence check before deposit or production approval.
 

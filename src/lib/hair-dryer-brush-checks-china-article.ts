@@ -54,7 +54,7 @@ export const hairDryerBrushChecksChinaArticle = {
     'Use three separate gates: qualified electrical-safety and destination-rule review, buyer-side comparison of sampled finished goods with the approved model, and importer or marketplace compliance review. A China-side inspection can document identity, visible construction, plug and cord, controls, attachments, labels, packaging, quantities, and low-risk buyer-approved observations. It cannot safely improvise immersion, leakage-current, dielectric, abnormal-operation, temperature, endurance, fire, or shock testing, certify the appliance, or guarantee safe performance.',
   primaryCta: { label: 'Check Hair Dryer Brushes' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side hair dryer brush evidence and quality check before shipment.
 

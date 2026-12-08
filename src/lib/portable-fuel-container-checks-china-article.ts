@@ -75,7 +75,7 @@ export const portableFuelContainerChecksChinaArticle = {
     'Use four linked gates: importer-led product classification, qualified test and certification evidence for the exact configuration, buyer-side comparison of sampled production with approved references, and traceable correction or release. Routine inspection can document identity, capacity markings, closure and spout configuration, visible flame-mitigation components, workmanship, labels, quantities, and pack-out. It cannot prove child resistance, flame-mitigation performance, chemical compatibility, pressure behavior, or legal compliance.',
   primaryCta: { label: 'Check Fuel Containers Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side portable fuel container evidence and quality check before shipment.
 

@@ -61,7 +61,7 @@ export const childrensSleepwearChecksChinaArticle = {
     "Use three separate gates: responsible product classification, qualified testing and certification for the exact production scope, and buyer-side inspection of sampled finished goods. A China-side inspection can document measurements, construction, labels, traceability, packaging, workmanship, and lot mismatches, but it cannot perform flammability testing, issue a CPC, choose the legal route, or guarantee compliance.",
   primaryCta: { label: 'Check Sleepwear Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side children's sleepwear evidence and quality check before shipment.
 

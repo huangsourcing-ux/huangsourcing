@@ -94,7 +94,7 @@ export const usCustomsEnforcementChinaImportsArticle = {
     href: '#customs-enforcement-checklist',
     label: 'See Evidence Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side U.S. customs enforcement evidence check before shipment.
 

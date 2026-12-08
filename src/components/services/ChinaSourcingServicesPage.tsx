@@ -5,19 +5,24 @@ import {
   ClipboardCheck,
   PackageCheck,
   Search,
-  ShieldCheck,
   Truck,
 } from 'lucide-react'
 import Link from 'next/link'
 
+import { PartnershipServiceGroups } from '@/components/partnership/PartnershipBlocks'
+import { RiskCheckLeadCapture } from '@/components/risk-check/RiskCheckLeadCapture'
 import { Reveal } from '@/components/site/Reveal'
 import { SiteBreadcrumbs } from '@/components/site/SiteBreadcrumbs'
 import { SiteFooter } from '@/components/site/SiteFooter'
 import { SiteHeader } from '@/components/site/SiteHeader'
 import { Button } from '@/components/ui/button'
+import { en } from '@/content/en'
 import { servicePricingBySlug } from '@/lib/service-pricing'
 import {
   chinaSourcingInspectionPricingHref,
+  chinaSourcingPartnerHref,
+  contactHref,
+  freeRiskCheckPageHref,
   whatToSendBeforeChinaInspectionHref,
 } from '@/lib/site-links'
 
@@ -44,19 +49,7 @@ type BuyerChoice = {
   href: string
 }
 
-const freeRiskHref = '/free-china-sourcing-risk-check'
-
 const serviceOverviews: ServiceOverview[] = [
-  {
-    title: 'Free Sourcing Risk Check',
-    href: freeRiskHref,
-    stage: 'Before any paid scope',
-    startingPoint: 'Free',
-    buyerFit: 'New buyers, urgent questions, early risk triage',
-    Icon: ShieldCheck,
-    summary:
-      'Start here when you are unsure which China-side check you need. Send the supplier link, quote, product, order stage, deadline, and the decision you are trying to make. Huang Sourcing reviews the visible risk and suggests the safest next step: supplier verification, sample consolidation, QC inspection, pre-shipment inspection, FBA prep, or simply asking better questions before sending money. This first check is not a full audit or legal review. It is a practical triage step for overseas buyers who need quick clarity before deposit payment, supplier selection, balance payment, pickup, or shipment release. It also helps prevent overbuying services too early: if a simple desk check is enough, you will know; if onsite evidence is needed, you will understand why.',
-  },
   {
     title: 'Supplier Verification China',
     href: '/supplier-verification-china',
@@ -113,7 +106,7 @@ const stageChoices: StageChoice[] = [
   {
     stage: 'Before deposit',
     risk: 'Supplier identity, trader/factory signals, quote terms, payment pressure',
-    service: 'Free Risk Check + Supplier Verification',
+    service: 'Supplier Verification',
     href: '/before-deposit-china-supplier-check',
   },
   {
@@ -144,33 +137,33 @@ const stageChoices: StageChoice[] = [
 
 const buyerChoices: BuyerChoice[] = [
   {
-    type: 'First-time China buyers',
-    services: 'Free Risk Check, Supplier Verification, QC Inspection',
-    href: freeRiskHref,
+    type: 'Independent and DTC brands',
+    services: 'Monthly partnership, QC Inspection, Pre-Shipment Inspection',
+    href: chinaSourcingPartnerHref,
   },
   {
-    type: 'Amazon and ecommerce sellers',
+    type: 'Design and product studios',
+    services: 'Supplier search, Sample development, Supplier Verification',
+    href: chinaSourcingPartnerHref,
+  },
+  {
+    type: 'Creative and merch studios',
+    services: 'Sample development, QC Inspection, Pre-Shipment Inspection',
+    href: '/qc-inspection-china',
+  },
+  {
+    type: 'Amazon and ecommerce brands',
     services: 'Sample Consolidation, QC Inspection, Amazon FBA Prep',
     href: '/amazon-fba-prep-china',
   },
   {
-    type: 'Importers placing repeat orders',
-    services: 'QC Inspection, Pre-Shipment Inspection',
-    href: '/qc-inspection-china',
-  },
-  {
-    type: 'Private-label brands',
-    services: 'Supplier Verification, Sample Consolidation, FBA Prep',
-    href: '/sample-consolidation-china',
-  },
-  {
-    type: 'Small teams without China staff',
-    services: 'Free Risk Check, Supplier Verification, Pre-Shipment Inspection',
+    type: 'Brands adding a new supplier',
+    services: 'Supplier Verification, Sample Consolidation',
     href: '/supplier-verification-china',
   },
   {
-    type: 'Buyers under payment or pickup pressure',
-    services: 'QC Inspection, Pre-Shipment Inspection, Free Risk Check',
+    type: 'Teams under payment or pickup pressure',
+    services: 'QC Inspection, Pre-Shipment Inspection',
     href: '/china-pre-shipment-inspection',
   },
 ]
@@ -189,12 +182,13 @@ export function ChinaSourcingServicesPage() {
           <Reveal>
             <p className="hs-eyebrow">China sourcing services</p>
             <h1 className="mt-4 max-w-4xl text-balance text-4xl font-extrabold tracking-tight text-[var(--hs-text)] sm:text-5xl">
-            Buyer-side China sourcing support by risk stage.
+              Everything we handle on the China side, in three groups.
             </h1>
             <p className="hs-muted mt-5 max-w-3xl text-base leading-7 sm:text-lg sm:leading-8">
-            Huang Sourcing helps overseas buyers choose the right China-side check
-            before deposit, supplier selection, balance payment, pickup, or FBA shipment.
-            Start with a free risk check, then add the service that matches the decision in front of you.
+              Studios and brands use Huang Sourcing as an ongoing supply chain partner in
+              China, across suppliers, purchase orders, quality, stock and shipping, or
+              book a single service when they only need one check before a deposit,
+              balance payment, pickup or FBA shipment.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Button
@@ -203,8 +197,8 @@ export function ChinaSourcingServicesPage() {
                 size="lg"
                 variant="default"
               >
-                <Link href={freeRiskHref}>
-                  Start with Free Sourcing Risk Check
+                <Link href={contactHref}>
+                  {en.Nav.cta}
                   <ArrowRight className="size-4" aria-hidden />
                 </Link>
               </Button>
@@ -214,7 +208,7 @@ export function ChinaSourcingServicesPage() {
                 size="lg"
                 variant="outline"
               >
-                <a href="#services-overview">Compare all services</a>
+                <a href="#single-services">Single services</a>
               </Button>
               <Button
                 asChild
@@ -232,14 +226,52 @@ export function ChinaSourcingServicesPage() {
         </div>
       </section>
 
-      <section className="border-b border-[var(--hs-border)] bg-white" id="services-overview">
+      <section className="border-b border-[var(--hs-border)] bg-[var(--hs-bg)]" id="services-overview">
         <div className="hs-container hs-section">
           <Reveal className="max-w-3xl">
-            <h2 className="text-3xl font-extrabold tracking-tight text-[var(--hs-text)]">
-              Services overview
+            <p className="hs-eyebrow">Services by area</p>
+            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[var(--hs-text)]">
+              Suppliers, orders, stock and shipping, handled by one contact.
             </h2>
             <p className="hs-muted mt-3 text-base leading-7">
-              Use this overview to understand where each service fits in the sourcing process.
+              Ongoing work is billed as a project, prepaid hours or a monthly
+              partnership. Where a service can be booked on its own, its starting
+              price is shown.
+            </p>
+          </Reveal>
+          <div className="mt-8">
+            <PartnershipServiceGroups showPrices />
+          </div>
+          <Reveal className="mt-6 flex flex-col gap-3 sm:flex-row">
+            <Link
+              className="inline-flex items-center gap-2 text-sm font-extrabold text-[var(--hs-accent)] transition-colors hover:text-[var(--hs-accent-strong)]"
+              href={chinaSourcingPartnerHref}
+            >
+              How the partnership works
+              <ArrowRight className="size-4" aria-hidden />
+            </Link>
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="scroll-mt-20 border-b border-[var(--hs-border)] bg-white" id="single-services">
+        <div className="hs-container hs-section">
+          <Reveal className="max-w-3xl">
+            <p className="hs-eyebrow">Single services</p>
+            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[var(--hs-text)]">
+              Book one check at a published price.
+            </h2>
+            <p className="hs-muted mt-3 text-base leading-7">
+              Use these when you only need one decision checked. Many studios and
+              brands start here before moving to ongoing support. Not sure which
+              check you need?{' '}
+              <Link
+                className="font-extrabold text-[var(--hs-accent)] underline-offset-4 hover:underline"
+                href={freeRiskCheckPageHref}
+              >
+                Start with a free sourcing risk check
+              </Link>
+              .
             </p>
           </Reveal>
 
@@ -385,9 +417,9 @@ export function ChinaSourcingServicesPage() {
       <section className="border-b border-[var(--hs-border)] bg-white">
         <div className="hs-container hs-section">
           <Reveal className="max-w-3xl">
-            <p className="hs-eyebrow">Choose by buyer type</p>
+            <p className="hs-eyebrow">Choose by studio or brand type</p>
             <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[var(--hs-text)]">
-              Different buyers need different checkpoints.
+              Different studios and brands need different checkpoints.
             </h2>
           </Reveal>
           <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -420,7 +452,7 @@ export function ChinaSourcingServicesPage() {
           <Reveal className="max-w-3xl">
             <p className="hs-eyebrow">Service details</p>
             <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[var(--hs-text)]">
-              Six practical ways to reduce China sourcing risk.
+              Single services in detail.
             </h2>
           </Reveal>
           <div className="mt-8 grid gap-5 lg:grid-cols-2">
@@ -459,22 +491,33 @@ export function ChinaSourcingServicesPage() {
           <Reveal className="hs-cta-band px-6 py-10 text-white sm:px-10 lg:flex lg:items-center lg:justify-between lg:gap-10">
             <div className="relative">
               <h2 className="text-3xl font-extrabold tracking-tight">
-                Not sure which service fits your order?
+                Want one partner for all of it?
               </h2>
               <p className="mt-3 max-w-2xl text-base leading-7 text-slate-300">
-                Send your supplier, product, order stage, and deadline. The first step is a free risk check.
+                Tell us what you are making and where you need help. Not sure which
+                single check fits? Ask for a free quick review instead.
               </p>
             </div>
-            <Button
-              asChild
-              className="relative mt-7 h-11 rounded-md bg-[var(--hs-accent)] px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] transition-all hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)] active:scale-[0.98] lg:mt-0"
-              variant="default"
-            >
-              <Link href={freeRiskHref}>
-                Start with Free Sourcing Risk Check
-                <ArrowRight className="size-4" aria-hidden />
-              </Link>
-            </Button>
+            <div className="relative mt-7 flex flex-col gap-3 sm:flex-row lg:mt-0 lg:shrink-0">
+              <Button
+                asChild
+                className="h-11 rounded-md bg-[var(--hs-accent)] px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] transition-all hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)] active:scale-[0.98]"
+                variant="default"
+              >
+                <Link href={contactHref}>
+                  {en.Nav.cta}
+                  <ArrowRight className="size-4" aria-hidden />
+                </Link>
+              </Button>
+              <RiskCheckLeadCapture
+                buttonClassName="h-11 rounded-md border border-white/20 bg-transparent px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] transition-all hover:bg-white hover:text-[var(--hs-navy)] active:scale-[0.98]"
+                buttonSize="default"
+                buttonVariant="outline"
+                triggerName="services_page_final_cta"
+              >
+                Free quick review
+              </RiskCheckLeadCapture>
+            </div>
           </Reveal>
         </div>
       </section>

@@ -47,7 +47,7 @@ export const sturdyDresserChecksChinaArticle = {
     'Use two connected gates. The importer, product-safety specialist, and competent laboratory should decide scope, rules, tests, certification, warnings, and anti-tip requirements. A China-side inspection can then compare the approved model, dimensions, construction, interlock or drawer behavior, hardware, labels, instructions, SKU, packaging, and correction records with sampled production. Hold release when either gate is incomplete or the two versions do not match.',
   primaryCta: { label: 'Check Dresser Shipment Evidence' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side dresser evidence and shipment check before final payment or pickup.
 

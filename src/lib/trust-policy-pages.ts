@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 import {
-  freeRiskCheckWhatsAppHref,
+  freeRiskCheckEmailHref,
   privacyConfidentialityHref,
   refundPolicyHref,
   scopeLimitationsHref,
@@ -116,7 +116,7 @@ export const trustPolicyPages: Record<TrustPolicySlug, TrustPolicyPage> = {
       },
     ],
     ctaLabel: 'Send a confidential risk check',
-    ctaHref: freeRiskCheckWhatsAppHref,
+    ctaHref: freeRiskCheckEmailHref,
     ctaBody:
       'Send the supplier, order stage, and main concern. The details are used to understand your buyer-side risk and suggest the next practical China-side check.',
   },
@@ -189,7 +189,7 @@ export const trustPolicyPages: Record<TrustPolicySlug, TrustPolicyPage> = {
       },
     ],
     ctaLabel: 'Start with a scoped risk check',
-    ctaHref: freeRiskCheckWhatsAppHref,
+    ctaHref: freeRiskCheckEmailHref,
     ctaBody:
       'If you are unsure which risk can be checked practically, send the supplier, product, deadline, and decision point first.',
   },
@@ -285,7 +285,7 @@ export const trustPolicyPages: Record<TrustPolicySlug, TrustPolicyPage> = {
       },
     ],
     ctaLabel: 'Ask about booking scope',
-    ctaHref: freeRiskCheckWhatsAppHref,
+    ctaHref: freeRiskCheckEmailHref,
     ctaBody:
       'Send the product, supplier location, timing, and decision point so Huang Sourcing can suggest the right scope before you book.',
   },
@@ -381,7 +381,7 @@ export const trustPolicyPages: Record<TrustPolicySlug, TrustPolicyPage> = {
       },
     ],
     ctaLabel: 'Ask about refund scope',
-    ctaHref: freeRiskCheckWhatsAppHref,
+    ctaHref: freeRiskCheckEmailHref,
     ctaBody:
       'If your order timing, factory access, or payment decision may change, send the details before booking so Huang Sourcing can explain the practical refund and reschedule scope.',
   },

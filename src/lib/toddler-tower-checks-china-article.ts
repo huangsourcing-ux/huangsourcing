@@ -47,7 +47,7 @@ export const toddlerTowerChecksChinaArticle = {
     'Do not release from a supplier photo, generic test cover, marketplace listing, or one assembled sample. Have the importer and qualified laboratory define the product-specific tests and applicable rules, then inspect whether sampled production and cartons match the approved construction and evidence. Hold, segregate, correct, retest, or re-inspect when the platform, guard, stabilizer, joint, opening, fastener, model, lot, warning, instruction, or repair status is unresolved.',
   primaryCta: { label: 'Check Toddler Tower Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side toddler tower evidence and shipment check before final payment or pickup.
 

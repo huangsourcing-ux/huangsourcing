@@ -68,7 +68,7 @@ export const chineseSupplierDepositDecisionArticle = {
     href: '#what-to-check',
     label: 'See what to check',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need help deciding whether to pay a 30% deposit to a Chinese supplier.
 

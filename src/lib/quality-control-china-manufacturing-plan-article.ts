@@ -84,7 +84,7 @@ export const qualityControlChinaManufacturingPlanArticle = {
     href: '#decision-table',
     label: 'See Stage Decisions',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need help planning quality control for a China order.
 

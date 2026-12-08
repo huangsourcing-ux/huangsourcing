@@ -60,7 +60,7 @@ export const ziplineKitChecksChinaArticle = {
     'Use three separate gates: qualified product-scope and destination review, qualified structural and braking evidence for the exact kit, and buyer-side comparison of sampled finished goods with approved components and pack-out. A China-side inspection can document identity, cable diameter and length against buyer specifications, visible construction, component counts, markings, instructions, packaging, quantities, damage, and lot mismatches. It cannot safely improvise a loaded ride, certify a load rating, validate anchors or trees at the installation site, decide legal applicability, or guarantee that a cable, seat, turnbuckle, trolley, harness, or brake will not fail.',
   primaryCta: { label: 'Check Zipline Kits Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side zipline kit evidence and quality check before shipment.
 

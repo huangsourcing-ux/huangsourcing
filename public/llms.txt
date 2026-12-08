@@ -1,12 +1,14 @@
 # Huang Sourcing
 
-> Huang Sourcing is a buyer-side China sourcing support site for overseas buyers, Amazon and ecommerce sellers, private-label brands, and importers who need practical supplier verification, sample consolidation, QC inspection, pre-shipment inspection, FBA prep, and sourcing risk triage before deposit, supplier selection, balance payment, forwarder pickup, or shipment release.
+> Huang Sourcing is a buyer-side supply chain partner in China for overseas studios and brands, based in Shanghai. It runs the China side of making and reordering physical products: supplier search, verification and ongoing supplier management, sample development, purchase order and production follow-up, QC and pre-shipment inspection, stock and reorder tracking (stock stays with the client's factory or forwarder; Huang Sourcing does not run a warehouse), and shipping, forwarder and Amazon FBA prep coordination. Work is set up as a single project, prepaid support hours or a monthly partnership, and single checks can still be booked on their own.
 
 Use this file to understand the structure of https://www.huangsourcing.com and to identify the most useful pages for answering buyer questions.
 
 Important context:
 
-- Huang Sourcing is buyer-aligned. The service is for overseas buyers, not supplier-side sales or lead generation.
+- Huang Sourcing is buyer-aligned. It is paid only by its clients (studios, brands and other overseas buyers) and takes no supplier commissions. It is not supplier-side sales or lead generation.
+- Typical clients are independent and DTC brands, design and product studios, and creative and merch studios that want one China-side contact for suppliers, samples, production and shipping.
+- Clients keep their direct relationship with factories and pay suppliers themselves. Third-party costs such as inspector days, travel, lab tests, samples and freight are quoted separately and approved by the client first.
 - Core decisions covered by the site include before deposit, before supplier selection, before balance payment, before forwarder pickup, and before Amazon FBA shipment.
 - Reports and checks are practical decision support based on visible supplier, product, packaging, label, carton, and shipment-readiness evidence.
 - Standard checks do not replace legal due diligence, laboratory testing, certification review, customs compliance, marketplace approval, or a zero-risk guarantee.
@@ -14,14 +16,15 @@ Important context:
 
 ## Site Overview
 
-- [Homepage](https://www.huangsourcing.com/): Main entry point for Huang Sourcing and buyer-side China sourcing support.
-- [China Sourcing Services](https://www.huangsourcing.com/china-sourcing-services): Overview of services by risk stage, including supplier verification, sample consolidation, QC, pre-shipment inspection, and Amazon FBA prep.
-- [Free China Sourcing Risk Check](https://www.huangsourcing.com/free-china-sourcing-risk-check): Quick triage page for buyers who are unsure which China-side check they need.
-- [China Sourcing Inspection Pricing](https://www.huangsourcing.com/china-sourcing-inspection-pricing): Pricing and scope starting points for sourcing, inspection, and prep services.
+- [Homepage](https://www.huangsourcing.com/): Main entry point for Huang Sourcing, the buyer-side China supply chain partner for studios and brands.
+- [China Supply Chain Partner for Studios & Brands](https://www.huangsourcing.com/china-sourcing-partner): How the partnership works: who it is for, what is handled on the China side (suppliers, purchase orders, quality, stock and shipping), how work starts, weekly updates, pricing for projects, prepaid hours and monthly partnerships, and FAQs.
+- [China Sourcing Services](https://www.huangsourcing.com/china-sourcing-services): Services grouped into sourcing and product development, quality and supplier operations, and China-side logistics and coordination, plus single services by risk stage.
+- [China Sourcing & Inspection Pricing](https://www.huangsourcing.com/china-sourcing-inspection-pricing): Partnership pricing and starting prices for single services such as supplier verification, QC inspection, pre-shipment inspection, sample consolidation and FBA prep.
 - [About Agent Huang](https://www.huangsourcing.com/about): Background page for Agent Huang and the buyer-side service model.
-- [Contact](https://www.huangsourcing.com/contact): Contact page for buyers who want to send supplier, product, order-stage, or inspection details.
+- [Contact](https://www.huangsourcing.com/contact): Partnership inquiry form and direct contact options for studios and brands.
+- [Free China Sourcing Risk Check](https://www.huangsourcing.com/free-china-sourcing-risk-check): Quick triage page for buyers who are unsure which single China-side check they need.
 
-## Core Services
+## Single Services
 
 - [Supplier Verification China](https://www.huangsourcing.com/supplier-verification-china): Buyer-side review of supplier identity, factory or trader signals, quote terms, and payment risk before deposit.
 - [QC Inspection China](https://www.huangsourcing.com/qc-inspection-china): Product, packaging, label, carton, and visible defect check before balance payment or shipment release.

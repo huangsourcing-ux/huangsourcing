@@ -76,7 +76,7 @@ export const treadmillChecksChinaArticle = {
     'Use four linked gates: responsible-party requirements mapping, exact-model design and test evidence, buyer-side comparison of sampled production with approved references, and traceable correction or release. Routine inspection can document identity, assembly, accessible guards, belt tracking, controls, emergency-stop operation under a buyer-approved method, workmanship, markings, quantities, and pack-out. It cannot prove software reliability, speed accuracy under all loads, stopping performance, electrical safety, thermal endurance, structural integrity, or legal compliance.',
   primaryCta: { label: 'Check Treadmills Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side treadmill evidence and quality check before shipment.
 

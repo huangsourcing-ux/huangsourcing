@@ -82,7 +82,7 @@ export const buyerSideInspectionReportArticle = {
     href: '#report-sections',
     label: 'See report sections',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I want to understand or scope a buyer-side inspection report before payment or pickup.
 

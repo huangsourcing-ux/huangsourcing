@@ -64,7 +64,7 @@ export const amazonSellersFbaPrepChinaArticle = {
     href: '#decision-table',
     label: 'Compare prep decisions',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need help deciding whether my Amazon shipment needs FBA prep in China.
 

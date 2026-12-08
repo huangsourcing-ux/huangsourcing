@@ -5,9 +5,9 @@ import { JsonLd } from '@/components/seo/JsonLd'
 import { contactHref } from '@/lib/site-links'
 import { makeWebPageJsonLd } from '@/lib/structured-data'
 
-const title = 'Contact Huang Sourcing'
+const title = 'Contact & Partnership Inquiry'
 const description =
-  'Contact Huang Sourcing for buyer-side China sourcing support, supplier verification, QC inspection, sample coordination, and shipment preparation.'
+  'Tell Huang Sourcing what you are making. Send a partnership inquiry for China-side sourcing, samples, production follow-up, QC and shipping coordination, or book a single check.'
 
 export const metadata: Metadata = {
   title,
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Huang Sourcing buyer-side China sourcing support contact details',
+        alt: 'Contact Huang Sourcing, China supply chain partner for studios and brands',
       },
     ],
   },

@@ -68,7 +68,7 @@ export const factoryVsTradingCompanySignalsArticle = {
     href: '#what-to-check',
     label: 'See practical signals',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need supplier verification for a factory vs trading company question in China.
 

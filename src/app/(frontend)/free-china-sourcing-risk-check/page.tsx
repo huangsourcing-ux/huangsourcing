@@ -3,7 +3,6 @@ import type { Metadata } from 'next'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { SiteFooter } from '@/components/site/SiteFooter'
 import { TikTokRiskCheckLanding } from '@/components/tiktok/TikTokRiskCheckLanding'
-import { publicWhatsAppHref } from '@/lib/site-links'
 import { getAbsoluteUrl } from '@/lib/site-url'
 import {
   makeBreadcrumbJsonLd,
@@ -66,7 +65,7 @@ const jsonLd = [
     },
     availableChannel: {
       '@type': 'ServiceChannel',
-      serviceUrl: publicWhatsAppHref,
+      serviceUrl: getAbsoluteUrl(path),
       availableLanguage: ['English', 'Chinese'],
     },
     url: path,

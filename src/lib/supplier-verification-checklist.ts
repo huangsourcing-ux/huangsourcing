@@ -70,7 +70,7 @@ export const supplierVerificationChecklist = {
     href: '#stage-checklist',
     label: 'See the checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a free supplier verification risk check.
 

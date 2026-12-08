@@ -12,7 +12,7 @@ import { SiteBreadcrumbs } from '@/components/site/SiteBreadcrumbs'
 import { Button } from '@/components/ui/button'
 import {
   alibabaSupplierVerificationHref,
-  buildWhatsAppHref,
+  buildEmailHref,
   chinaSourcingInspectionPricingHref,
   factoryVsTradingCompanyChinaHref,
   fnskuLabelCheckHref,
@@ -367,7 +367,7 @@ function ServiceEnhancementSections({ enhancement }: { enhancement?: SeoServiceE
 export function SeoServicePage({ page }: SeoServicePageProps) {
   const relatedServices = seoServiceSlugs.filter((slug) => slug !== page.slug)
   const relatedLinks = serviceRelatedLinks[page.slug]
-  const whatsAppHref = buildWhatsAppHref(page.ctaMessage)
+  const emailHref = buildEmailHref(page.ctaMessage)
   const jsonLd = makeSeoServiceJsonLd(page)
   const enhancement = seoServiceEnhancements[page.slug]
 
@@ -394,7 +394,7 @@ export function SeoServicePage({ page }: SeoServicePageProps) {
                 analyticsLabel={page.ctaLabel}
                 analyticsLocation={`seo_page_${page.slug}_hero`}
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsAppHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -696,7 +696,7 @@ export function SeoServicePage({ page }: SeoServicePageProps) {
             analyticsLabel={page.ctaLabel}
             analyticsLocation={`seo_page_${page.slug}_final`}
             className="relative mt-7 h-12 bg-[var(--hs-accent)] px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)] lg:mt-0"
-            href={whatsAppHref}
+            href={emailHref}
             size="lg"
             variant="default"
           >

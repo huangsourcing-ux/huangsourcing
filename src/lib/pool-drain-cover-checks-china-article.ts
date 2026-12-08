@@ -88,7 +88,7 @@ export const poolDrainCoverChecksChinaArticle = {
     href: '#release-checklist',
     label: 'See Release Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side pool drain cover evidence and quality check before shipment.
 

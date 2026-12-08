@@ -62,7 +62,7 @@ export const miniFridgeChecksChinaArticle = {
     'Use three separate gates: buyer-approved product and market scope, qualified evidence for the exact electrical and thermal design, and sampled comparison of mass production with controlled references. A routine inspection can document identity, visible construction, adapter and input matching, safe specified functions, temperature trend, noise, workmanship, labels, packaging, quantities, and traceability. It cannot certify electrical or fire safety, reproduce abnormal-operation testing, or guarantee long-term temperature control.',
   primaryCta: { label: 'Check Mini Fridges Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side mini fridge evidence and quality check before shipment.
 

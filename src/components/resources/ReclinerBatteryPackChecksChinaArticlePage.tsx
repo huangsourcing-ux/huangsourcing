@@ -10,12 +10,12 @@ import { SiteFooter } from '@/components/site/SiteFooter'
 import { SiteHeader } from '@/components/site/SiteHeader'
 import { Button } from '@/components/ui/button'
 import { cpscReclinerBatteryRecall, manufacturerReclinerBatteryRecall, reclinerBatteryCoverage, reclinerBatteryPackChecksChinaArticle as article, makeReclinerBatteryPackChecksChinaArticleJsonLd } from '@/lib/recliner-battery-pack-checks-china-article'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 
 const sourceLinkClass = 'hs-text-link font-semibold'
 
 export function ReclinerBatteryPackChecksChinaArticlePage() {
-  const whatsappHref = buildWhatsAppHref(article.whatsappMessage)
+  const emailHref = buildEmailHref(article.emailMessage)
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
       <SiteHeader activePage="resources" topBanner={null} />
@@ -30,7 +30,7 @@ export function ReclinerBatteryPackChecksChinaArticlePage() {
             <p className="hs-muted mt-5 text-base leading-7 sm:text-lg sm:leading-8">{article.intro}</p>
             <ArticleByline author={article.author} publishedDate={article.publishedDate} />
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <ContactAgentButton analyticsLabel="Check recliner battery pack lots" analyticsLocation="recliner_battery_pack_article_hero" className="hs-btn-primary min-h-12 px-6" href={whatsappHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton>
+              <ContactAgentButton analyticsLabel="Check recliner battery pack lots" analyticsLocation="recliner_battery_pack_article_hero" className="hs-btn-primary min-h-12 px-6" href={emailHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton>
               <Button asChild className="hs-btn-secondary min-h-12 px-6" size="lg" variant="outline"><a href="#release-checklist">See Release Checklist</a></Button>
             </div>
           </div>
@@ -147,7 +147,7 @@ export function ReclinerBatteryPackChecksChinaArticlePage() {
       </section>
 
       <section className="hs-section-white" id="contact">
-        <div className="hs-container hs-section"><div className="rounded-[var(--hs-radius)] bg-[var(--hs-navy)] p-7 text-white shadow-[var(--hs-shadow-lg)] sm:p-9"><h2 className="text-3xl font-extrabold">Make the application and lot scope explicit.</h2><p className="mt-3 max-w-3xl text-base leading-7 text-white/80">Send the furniture application matrix, battery and charger references, accepted evidence, kit versions and carton map. Huang Sourcing can scope a China-side comparison and document open gaps before balance payment or pickup.</p><div className="mt-6 flex flex-col gap-3 sm:flex-row"><ContactAgentButton analyticsLabel="Check recliner battery packs before shipment" analyticsLocation="recliner_battery_pack_article_final_cta" className="hs-btn-primary min-h-12 px-6" href={whatsappHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton><Button asChild className="min-h-12 border-white/30 bg-white text-[var(--hs-navy)] hover:bg-white/90" size="lg" variant="outline"><Link href="/qc-inspection-china">View Inspection Service</Link></Button><Button asChild className="min-h-12 border-white/30 bg-transparent text-white hover:bg-white/10" size="lg" variant="outline"><Link href="/free-china-sourcing-risk-check">Free Risk Check</Link></Button></div></div></div>
+        <div className="hs-container hs-section"><div className="rounded-[var(--hs-radius)] bg-[var(--hs-navy)] p-7 text-white shadow-[var(--hs-shadow-lg)] sm:p-9"><h2 className="text-3xl font-extrabold">Make the application and lot scope explicit.</h2><p className="mt-3 max-w-3xl text-base leading-7 text-white/80">Send the furniture application matrix, battery and charger references, accepted evidence, kit versions and carton map. Huang Sourcing can scope a China-side comparison and document open gaps before balance payment or pickup.</p><div className="mt-6 flex flex-col gap-3 sm:flex-row"><ContactAgentButton analyticsLabel="Check recliner battery packs before shipment" analyticsLocation="recliner_battery_pack_article_final_cta" className="hs-btn-primary min-h-12 px-6" href={emailHref} size="lg" variant="default">Check Before Shipment</ContactAgentButton><Button asChild className="min-h-12 border-white/30 bg-white text-[var(--hs-navy)] hover:bg-white/90" size="lg" variant="outline"><Link href="/qc-inspection-china">View Inspection Service</Link></Button><Button asChild className="min-h-12 border-white/30 bg-transparent text-white hover:bg-white/10" size="lg" variant="outline"><Link href="/free-china-sourcing-risk-check">Free Risk Check</Link></Button></div></div></div>
       </section>
 
       <section className="hs-section-soft" id="sources">

@@ -81,7 +81,7 @@ export const portablePowerStationChecksChinaArticle = {
     'Use four linked gates: market and use requirements, exact-model design and test evidence, buyer-side comparison of sampled production with approved references, and traceable correction or release. Routine inspection can document identity, assembly, visible workmanship, labels, limited buyer-approved functions, accessories, quantities, and pack-out. It cannot prove cell quality, BMS protection, inverter safety, firmware reliability, thermal-runaway resistance, transport compliance, or legal compliance.',
   primaryCta: { label: 'Check Power Stations Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side portable power station evidence and quality check before shipment.
 

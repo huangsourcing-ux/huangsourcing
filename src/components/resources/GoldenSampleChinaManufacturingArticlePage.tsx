@@ -14,7 +14,7 @@ import {
   goldenSampleChinaManufacturingArticle,
   makeGoldenSampleChinaManufacturingArticleJsonLd,
 } from '@/lib/golden-sample-china-manufacturing-article'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 
 function BulletList({ items }: { items: readonly string[] }) {
   return (
@@ -31,7 +31,7 @@ function BulletList({ items }: { items: readonly string[] }) {
 
 export function GoldenSampleChinaManufacturingArticlePage() {
   const article = goldenSampleChinaManufacturingArticle
-  const whatsappHref = buildWhatsAppHref(article.whatsappMessage)
+  const emailHref = buildEmailHref(article.emailMessage)
 
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
@@ -62,7 +62,7 @@ export function GoldenSampleChinaManufacturingArticlePage() {
                 analyticsLabel={article.primaryCta.label}
                 analyticsLocation="golden_sample_article_hero"
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -329,7 +329,7 @@ export function GoldenSampleChinaManufacturingArticlePage() {
               analyticsLabel={article.primaryCta.label}
               analyticsLocation="golden_sample_article_final"
               className="relative mt-7 h-12 bg-[var(--hs-accent)] px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)] lg:mt-0"
-              href={whatsappHref}
+              href={emailHref}
               size="lg"
               variant="default"
             >

@@ -67,7 +67,7 @@ export const amazonFbaPrepArticle = {
     href: '#what-to-check',
     label: 'See FBA checks',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need an FBA prep quote in China.
 

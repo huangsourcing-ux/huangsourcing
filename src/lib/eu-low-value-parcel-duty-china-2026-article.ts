@@ -63,7 +63,7 @@ export const euLowValueParcelDutyChinaArticle = {
     'Release only after the seller reference, manufacturer reference, available standard identifier, physical variant and electronic shipment data can be reconciled. Hold unexplained code substitutions, mixed versions and untested data transfers. Huang Sourcing can compare buyer-approved product and packing evidence in China; the seller, carrier and customs specialists own legal scope, declarations, charges and customs acceptance.',
   primaryCta: { label: 'Check EU Parcel Evidence Before Shipment' },
   secondaryCta: { href: '#pid-handoff', label: 'See Product ID Handoff' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side EU parcel identity and packaging check before dispatch.
 

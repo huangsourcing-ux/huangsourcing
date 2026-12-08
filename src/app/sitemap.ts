@@ -39,6 +39,7 @@ import {
   chinaQcInspectionFailsArticleHref,
   chinaQcInspectionBookingChecklistArticleHref,
   chinaSourcingInspectionPricingHref,
+  chinaSourcingPartnerHref,
   chineseSupplierDepositDecisionArticleHref,
   contactHref,
   cpscEfilingChinaImportsArticleHref,
@@ -116,6 +117,7 @@ type SitemapEntry = {
 
 const staticRoutes: SitemapEntry[] = [
   { path: '/', changeFrequency: 'weekly', priority: 1 },
+  { path: chinaSourcingPartnerHref, changeFrequency: 'monthly', priority: 0.95 },
   { path: '/about', changeFrequency: 'monthly', priority: 0.7 },
   {
     path: '/china-sourcing-services',

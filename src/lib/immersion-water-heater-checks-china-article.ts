@@ -88,7 +88,7 @@ export const immersionWaterHeaterChecksChinaArticle = {
     href: '#release-checklist',
     label: 'See Release Checklist',
   },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side immersion water heater quality and evidence check before shipment.
 

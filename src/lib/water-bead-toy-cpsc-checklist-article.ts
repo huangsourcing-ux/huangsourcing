@@ -47,7 +47,7 @@ export const waterBeadToyCpscChecklistArticle = {
     'Use a two-part release gate. First, a CPSC-accepted laboratory and qualified compliance adviser should decide scope, sampling, testing, warnings, and certification. Then a China-side check can compare those approved references with the actual dry beads, contained-bead toys, retail packs, labels, cartons, lot records, and corrections. Hold release when the specialist decision or shipment match is unclear.',
   primaryCta: { label: 'Check Water Bead Orders Before Shipment' },
   secondaryCta: { href: '#release-checklist', label: 'See Release Checklist' },
-  whatsappMessage: `Hi Agent Huang,
+  emailMessage: `Hi Agent Huang,
 
 I need a China-side water bead toy evidence check before shipment.
 

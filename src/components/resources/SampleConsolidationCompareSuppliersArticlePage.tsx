@@ -24,7 +24,7 @@ import {
   makeSampleConsolidationCompareSuppliersArticleJsonLd,
   sampleConsolidationCompareSuppliersArticle,
 } from '@/lib/sample-consolidation-compare-suppliers-article'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 
 function BulletList({ items }: { items: string[] }) {
   return (
@@ -40,8 +40,8 @@ function BulletList({ items }: { items: string[] }) {
 }
 
 export function SampleConsolidationCompareSuppliersArticlePage() {
-  const whatsappHref = buildWhatsAppHref(
-    sampleConsolidationCompareSuppliersArticle.whatsappMessage,
+  const emailHref = buildEmailHref(
+    sampleConsolidationCompareSuppliersArticle.emailMessage,
   )
 
   return (
@@ -78,7 +78,7 @@ export function SampleConsolidationCompareSuppliersArticlePage() {
                 analyticsLabel={sampleConsolidationCompareSuppliersArticle.primaryCta.label}
                 analyticsLocation="sample_consolidation_compare_suppliers_article_hero"
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -370,7 +370,7 @@ export function SampleConsolidationCompareSuppliersArticlePage() {
               analyticsLabel={sampleConsolidationCompareSuppliersArticle.primaryCta.label}
               analyticsLocation="sample_consolidation_compare_suppliers_article_final"
               className="relative mt-7 h-12 bg-[var(--hs-accent)] px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)] lg:mt-0"
-              href={whatsappHref}
+              href={emailHref}
               size="lg"
               variant="default"
             >

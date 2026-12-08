@@ -19,7 +19,7 @@ import { SiteFooter } from '@/components/site/SiteFooter'
 import { SiteHeader } from '@/components/site/SiteHeader'
 import { Button } from '@/components/ui/button'
 import {
-  freeRiskCheckWhatsAppHref,
+  freeRiskCheckEmailHref,
   reportHref,
   scopeLimitationsHref,
 } from '@/lib/site-links'
@@ -114,7 +114,7 @@ export function SampleInspectionReportPage() {
                 analyticsLabel="Send supplier/order stage for a free risk check"
                 analyticsLocation="sample_report_page_hero"
                 className="h-auto min-h-12 w-full min-w-0 shrink whitespace-normal rounded-md bg-[var(--hs-accent)] px-5 py-3 text-sm font-extrabold leading-5 text-white shadow-[var(--hs-shadow-md)] transition-all hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-lg)] active:scale-[0.98] sm:w-auto sm:px-8"
-                href={freeRiskCheckWhatsAppHref}
+                href={freeRiskCheckEmailHref}
                 size="lg"
                 variant="default"
               >
@@ -296,7 +296,7 @@ export function SampleInspectionReportPage() {
                 analyticsLabel="Send supplier/order stage for a free risk check"
                 analyticsLocation="sample_report_page_final_cta"
                 className="relative h-auto min-h-11 w-full min-w-0 shrink whitespace-normal rounded-md bg-[var(--hs-accent)] px-5 py-2 text-sm font-extrabold leading-5 text-white shadow-[var(--hs-shadow-sm)] transition-all hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)] active:scale-[0.98] sm:w-auto sm:px-6"
-                href={freeRiskCheckWhatsAppHref}
+                href={freeRiskCheckEmailHref}
                 size="default"
                 variant="default"
               >

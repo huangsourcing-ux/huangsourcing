@@ -24,7 +24,7 @@ import { SiteBreadcrumbs } from '@/components/site/SiteBreadcrumbs'
 import { SiteFooter } from '@/components/site/SiteFooter'
 import { SiteHeader } from '@/components/site/SiteHeader'
 import { Button } from '@/components/ui/button'
-import { buildWhatsAppHref } from '@/lib/site-links'
+import { buildEmailHref } from '@/lib/site-links'
 import {
   makeUsDeMinimisSuspensionChinaArticleJsonLd,
   usDeMinimisSuspensionChinaArticle,
@@ -48,7 +48,7 @@ function BulletList({ items }: { items: readonly string[] }) {
 
 export function UsDeMinimisSuspensionChinaArticlePage() {
   const article = usDeMinimisSuspensionChinaArticle
-  const whatsappHref = buildWhatsAppHref(article.whatsappMessage)
+  const emailHref = buildEmailHref(article.emailMessage)
 
   return (
     <main className="hs-page min-h-screen overflow-x-clip antialiased">
@@ -81,7 +81,7 @@ export function UsDeMinimisSuspensionChinaArticlePage() {
                 analyticsLabel={article.primaryCta.label}
                 analyticsLocation="us_de_minimis_suspension_article_hero"
                 className="hs-btn-primary h-12 px-6 text-sm sm:px-8"
-                href={whatsappHref}
+                href={emailHref}
                 size="lg"
                 variant="default"
               >
@@ -446,7 +446,7 @@ export function UsDeMinimisSuspensionChinaArticlePage() {
               analyticsLabel={article.primaryCta.label}
               analyticsLocation="us_de_minimis_suspension_article_final"
               className="relative mt-7 h-12 bg-[var(--hs-accent)] px-6 text-sm font-extrabold text-white shadow-[var(--hs-shadow-sm)] hover:bg-[var(--hs-accent-strong)] hover:shadow-[var(--hs-shadow-md)] lg:mt-0"
-              href={whatsappHref}
+              href={emailHref}
               size="lg"
               variant="default"
             >

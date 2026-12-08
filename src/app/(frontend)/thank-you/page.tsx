@@ -41,8 +41,9 @@ export default function ThankYouPage() {
             Thank you. Agent Huang has your sourcing context.
           </h1>
           <p className="hs-muted mx-auto mt-5 max-w-2xl text-base leading-7 sm:text-lg sm:leading-8">
-            We will review the visible risk points and suggest the next practical China-side
-            check before deposit, balance payment, pickup, or shipment.
+            We will review the visible risk points and reply by email, usually within one
+            business day, with the next practical China-side check before deposit, balance
+            payment, pickup, or shipment.
           </p>
 
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
