@@ -132,7 +132,7 @@ export function MarketingPage() {
           <Reveal className="lg:col-span-6" delayMs={120}>
             <div className="relative mx-auto max-w-[34rem] lg:ml-auto">
               <figure className="relative overflow-hidden rounded-lg border border-[var(--hs-border)] bg-slate-100 shadow-[var(--hs-shadow-md)]">
-                <div className="relative aspect-[16/10]">
+                <div className="relative aspect-[16/10] lg:aspect-[2/1]">
                   <Image
                     alt="Agent Huang checking products and shipment labels in a warehouse in China"
                     className="object-cover object-[58%_center]"
@@ -146,7 +146,7 @@ export function MarketingPage() {
                   Agent Huang · on site in China
                 </figcaption>
               </figure>
-              <div className="relative -mt-10 px-3 sm:-mt-16 sm:ml-10 sm:px-0 motion-safe:animate-[hs-report-float_6s_ease-in-out_infinite]">
+              <div className="relative -mt-10 px-3 sm:-mt-16 sm:ml-10 sm:px-0 lg:-mt-[20%] motion-safe:animate-[hs-report-float_6s_ease-in-out_infinite]">
                 <ExampleWeeklyUpdateCard />
               </div>
             </div>

@@ -319,14 +319,14 @@ const statusStyles: Record<UpdateRow['status'], { Icon: typeof CircleCheck; clas
 
 export function ExampleWeeklyUpdateCard() {
   return (
-    <div className="hs-card relative overflow-hidden bg-white p-3 shadow-[var(--hs-shadow-md)] sm:p-4">
-      <div className="rounded-md border border-[var(--hs-border)] bg-[linear-gradient(180deg,#fff_0%,#fffaf4_100%)] p-4 sm:p-5">
+    <div className="hs-card relative overflow-hidden bg-white p-2 shadow-[var(--hs-shadow-md)] sm:p-2.5">
+      <div className="rounded-md border border-[var(--hs-border)] bg-[linear-gradient(180deg,#fff_0%,#fffaf4_100%)] p-4">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div className="min-w-0">
             <p className="text-xs font-extrabold uppercase tracking-[0.06em] text-[var(--hs-muted-soft)]">
               Weekly update · Bags & accessories
             </p>
-            <p className="mt-2 text-2xl font-extrabold tracking-tight text-[var(--hs-text)]">
+            <p className="mt-1.5 text-xl font-extrabold tracking-tight text-[var(--hs-text)]">
               Your China side, this week
             </p>
           </div>
@@ -334,13 +334,13 @@ export function ExampleWeeklyUpdateCard() {
             Example
           </span>
         </div>
-        <ul className="mt-4 grid gap-2.5">
+        <ul className="mt-3 grid gap-2">
           {exampleUpdateRows.map((row) => {
             const style = statusStyles[row.status]
 
             return (
               <li
-                className="grid grid-cols-[auto_1fr] gap-3 rounded-md border border-[var(--hs-border)] bg-white/90 p-3 shadow-[var(--hs-shadow-sm)]"
+                className="grid grid-cols-[auto_1fr] gap-3 rounded-md border border-[var(--hs-border)] bg-white/90 px-3 py-2.5 shadow-[var(--hs-shadow-sm)]"
                 key={row.label}
               >
                 <span
@@ -360,7 +360,7 @@ export function ExampleWeeklyUpdateCard() {
             )
           })}
         </ul>
-        <div className="mt-4 flex flex-wrap gap-2 border-t border-[var(--hs-border)] pt-4">
+        <div className="mt-3 flex flex-wrap gap-2 border-t border-[var(--hs-border)] pt-3">
           {['Photos attached', 'Tracker updated', 'Next check: Thursday'].map((tag) => (
             <span className="rounded-full bg-slate-100 px-2.5 py-1 text-xs font-extrabold text-slate-700" key={tag}>
               {tag}
